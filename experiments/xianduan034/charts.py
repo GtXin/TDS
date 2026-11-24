@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import gzip
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -85,6 +86,22 @@ def paths(x: list[Any], y: list[Any]) -> list[list[tuple[float, float]]]:
     if current:
         result.append(current)
     return result
+
+
+def tail_records(
+    bi: list[dict[str, Any]], result: dict[str, Any]
+) -> list[dict[str, Any]]:
+    """Map actual candidate T/U spans to raw endpoints without confirming them."""
+    return [
+        {
+            "id": i,
+            "start_raw": bi[a]["start_raw"],
+            "end_raw": bi[b - 1]["end_raw"],
+            "start_price": bi[a]["start_price"],
+            "end_price": bi[b - 1]["end_price"],
+        }
+        for i, (a, b) in enumerate(result.get("tail", []))
+    ]
 
 
 def render(
@@ -273,6 +290,28 @@ def render(
                         )
                     )
             proof[kind]["unmatched_ours_ids"] = ids
+            if kind == "xd" and own.get("tail"):
+                tx, ty, tids = geometry(own["tail"], "xd", a, b)
+                fig.add_trace(
+                    go.Scattergl(
+                        x=tx,
+                        y=ty,
+                        mode="lines",
+                        line={"color": "#64748b", "dash": "dash", "width": 1.5},
+                        name="candidate tail (not confirmed)",
+                    ),
+                    row=index,
+                    col=1,
+                )
+                ax.add_collection(
+                    LineCollection(
+                        paths(tx, ty),
+                        colors="#64748b",
+                        linestyles="dashed",
+                        linewidths=1.2,
+                    )
+                )
+                proof[kind]["candidate_tail_ids"] = tids
             if kind == "xd" and unavailable:
                 ax.text(
                     0.5,
@@ -314,7 +353,7 @@ def render(
     }
 
 
-def contacts(manifest: list[dict[str, Any]]) -> list[str]:
+def contacts(manifest: list[dict[str, Any]], prefix: str = "contact") -> list[str]:
     """Make readable contact sheets for exhaustive page review."""
     files = []
     for start in range(0, len(manifest), 12):
@@ -331,10 +370,86 @@ def contacts(manifest: list[dict[str, Any]]) -> list[str]:
                     f"{row['key']} [{row['start']},{row['stop']})",
                     fill="black",
                 )
-        name = f"contact-{start // 12 + 1:03}.jpg"
+        name = f"{prefix}-{start // 12 + 1:03}.jpg"
         sheet.save(DEST / name, quality=85)
         files.append(name)
     return files
+
+
+def four_mode_overview(raw: list[dict[str, Any]], kwx: dict[str, Any]) -> None:
+    """Save a shared-scale vertical overview, with default weak/weak last."""
+    modes = [
+        ("strong", "strong"),
+        ("strong", "weak"),
+        ("weak", "strong"),
+        ("weak", "weak"),
+    ]
+    if not all(
+        (DEST / f"bi-{bm}_xd-{xm}/level-xd-overview.png").exists() for bm, xm in modes
+    ):
+        return
+    combined = Image.new("RGB", (1800, 1080), "white")
+    fig = make_subplots(
+        rows=4,
+        cols=1,
+        shared_xaxes=True,
+        vertical_spacing=0.07,
+        subplot_titles=[f"Bi {bm} / XD {xm}" for bm, xm in modes],
+    )
+    for i, (bm, xm) in enumerate(modes):
+        key = f"bi-{bm}_xd-{xm}"
+        with Image.open(DEST / key / "level-xd-overview.png") as source:
+            combined.paste(source, (0, i * 270))
+        result = load(f"{key}.json.gz")
+        pens = load(f"bi-{bm}.json.gz")["records"]
+        for label, records, color, dash in (
+            ("ours confirmed", result["records"], COLORS["ours"], "solid"),
+            ("KWX", kwx["xd"], COLORS["kwx"], "dash"),
+            ("ours candidate tail", tail_records(pens, result), "#64748b", "dash"),
+        ):
+            x, y, _ = geometry(records, "xd", 0, len(raw))
+            fig.add_trace(
+                go.Scattergl(
+                    x=x,
+                    y=y,
+                    mode="lines",
+                    name=f"{key} {label}",
+                    line={"color": color, "dash": dash, "width": 1.2},
+                ),
+                row=i + 1,
+                col=1,
+            )
+        common = {signature(r, "xd") for r in kwx["xd"]}
+        x, y, _ = geometry(
+            [r for r in result["records"] if signature(r, "xd") not in common],
+            "xd",
+            0,
+            len(raw),
+        )
+        fig.add_trace(
+            go.Scattergl(
+                x=x,
+                y=y,
+                mode="lines",
+                name=f"{key} unmatched ours",
+                line={"color": COLORS["difference"], "width": 1.4},
+            ),
+            row=i + 1,
+            col=1,
+        )
+    lo, hi = min(r["low"] for r in raw), max(r["high"] for r in raw)
+    fig.update_xaxes(range=[-0.8, len(raw) - 0.2])
+    fig.update_yaxes(range=[lo - (hi - lo) * 0.06, hi + (hi - lo) * 0.06])
+    fig.update_layout(
+        title="Four-mode full Xianduan comparison — default weak/weak last",
+        width=1800,
+        height=1100,
+        template="plotly_white",
+    )
+    fig.write_html(
+        DEST / "comparison-four-modes.html", include_plotlyjs="plotly.min.js"
+    )
+    combined.save(DEST / "comparison-four-modes.png")
 
 
 def main() -> None:
@@ -354,10 +469,32 @@ def main() -> None:
         for xm in ("strong", "weak"):
             key = f"bi-{bm}_xd-{xm}"
             path = ROOT / f"{key}.json.gz"
-            xd = load(path.name)["records"] if path.exists() else []
-            own = {"mk": upstream["mk"], "fx": upstream["fx"], "bi": bi, "xd": xd}
+            if not path.exists():
+                continue
+            result = load(path.name) if path.exists() else {"records": [], "tail": []}
+            xd = result["records"]
+            own = {
+                "mk": upstream["mk"],
+                "fx": upstream["fx"],
+                "bi": bi,
+                "xd": xd,
+                "tail": tail_records(bi, result),
+            }
             folder = DEST / key
             folder.mkdir(exist_ok=True)
+            digest = hashlib.sha256(
+                json.dumps({"ours": own, "kwx": kwx}, sort_keys=True).encode()
+            ).hexdigest()
+            cache_path = folder / "mode-manifest.json"
+            if cache_path.exists():
+                cached = json.loads(cache_path.read_text())
+                if cached["digest"] == digest and all(
+                    (DEST / r["png"]).exists() and (DEST / r["html"]).exists()
+                    for r in cached["pages"]
+                ):
+                    manifest.extend(cached["pages"])
+                    print(key, "cached", flush=True)
+                    continue
             for i, bounds in enumerate(all_windows):
                 name = "overview" if i == 0 else f"page-{i:03}"
                 row = render(
@@ -394,11 +531,24 @@ def main() -> None:
             (folder / "index.html").write_text(
                 f"<h1>{key}</h1><p>Exact full-snapshot geometry clipped to windows; no window recomputation. Blue=ours, orange dashed=KWX, red=unmatched ours. Confirmation policies differ.</p><ul>{pages}</ul>"
             )
+            cache_path.write_text(
+                json.dumps(
+                    {
+                        "digest": digest,
+                        "pages": [r for r in manifest if r["key"] == key],
+                    }
+                )
+            )
     sheets = contacts(manifest)
     (DEST / "manifest.json").write_text(json.dumps(manifest))
     (DEST / "contacts.json").write_text(json.dumps(sheets))
+    four_mode_overview(raw, kwx)
     links = "".join(
-        f'<p><a href="bi-{bm}_xd-{xm}/index.html">Bi {bm} / XD {xm}</a></p>'
+        (
+            f'<p><a href="bi-{bm}_xd-{xm}/index.html">Bi {bm} / XD {xm}</a></p>'
+            if (DEST / f"bi-{bm}_xd-{xm}/index.html").exists()
+            else f"<p>Bi {bm} / XD {xm}: calculation pending</p>"
+        )
         for bm, xm in (
             ("strong", "strong"),
             ("strong", "weak"),
@@ -408,6 +558,11 @@ def main() -> None:
     )
     (DEST / "index.html").write_text(
         "<h1>Memo034 — full KWX dataset comparison</h1><p>44,375 raw bars; default weak/weak is last. Per-level overviews and complete 400-bar / 20-overlap detail windows. Counts and limitations are in the run report.</p>"
+        + (
+            '<p><a href="comparison-four-modes.html">Four-mode interactive overview</a> · <a href="comparison-four-modes.png">PNG</a></p>'
+            if (DEST / "comparison-four-modes.html").exists()
+            else "<p>Four-mode overview pending the remaining calculations.</p>"
+        )
         + links
     )
     print("completed", len(manifest), "PNG/HTML pairs", flush=True)

@@ -1,0 +1,56 @@
+{
+  "scope": "Sampled visual review; machine coordinate audit covers all 236 upstream pages",
+  "contact_sheets": [
+    {
+      "file": "charts/upstream-contact-001.jpg",
+      "sha256": "f45cd88dea838c4408609aba81fd91160ce0b888b96d84053b195ddef0e21ea2"
+    },
+    {
+      "file": "charts/upstream-contact-006.jpg",
+      "sha256": "3afcf42d106e57400d98a85044adf51538b131c63d7ec28b3da02138ecc443af"
+    },
+    {
+      "file": "charts/upstream-contact-011.jpg",
+      "sha256": "e41f8351a338f4ffd07c6589b7f2aba65e3c4a52a2aeb8a36cd0efd605308f8f"
+    },
+    {
+      "file": "charts/upstream-contact-016.jpg",
+      "sha256": "41399316613e99af6be689548751ab682454852f1e53423ed1e217b1af3598e3"
+    }
+  ],
+  "contact_pages_reviewed": 48,
+  "full_size_reviewed": [
+    "charts/smoke/first.png"
+  ],
+  "observations": "Upstream sampled review passed; final native review recorded below.",
+  "native_review": {
+    "contact_sheets": [
+      {
+        "file": "charts/contact-001.jpg",
+        "sha256": "2fe3dd8eeae739a0c11c366f9e38f1c6daf2c3ba62b92e209fb840d3b6365a57"
+      },
+      {
+        "file": "charts/contact-012.jpg",
+        "sha256": "534ad0b6845059329591ba93ef6025b1422a5e547b7ef007199325aa36d3fbe0"
+      },
+      {
+        "file": "charts/contact-022.jpg",
+        "sha256": "64a3eae7048c4a9020c92aaf7ac863069e4105956ecd500f49b6dbb151cc3f7e"
+      },
+      {
+        "file": "charts/contact-032.jpg",
+        "sha256": "cfe0bbb2ea6640ccd129412aee8fb836c723a5adf0c6e44831e4dbfb9051532c"
+      }
+    ],
+    "thumbnail_pages": 48,
+    "full_size": [
+      "charts/bi-strong_xd-strong/page-117.png",
+      "charts/bi-strong_xd-weak/page-117.png",
+      "charts/bi-weak_xd-strong/page-117.png",
+      "charts/bi-weak_xd-weak/page-117.png",
+      "charts/comparison-four-modes.png"
+    ],
+    "observations": "Shared axes, full viewport data and true cross-window endpoints are intact; native candidates are gray dashed; source differences are visible. Full overview is dense and detailed windows are the reading view.",
+    "limitation": "Sampled visual inspection; all 492 pages were machine-audited, not individually reviewed at full size."
+  }
+}

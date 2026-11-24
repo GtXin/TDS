@@ -1,0 +1,21 @@
+{
+  "all_four_complete": true,
+  "protected_input_spec_and_production_hashes": "PASS",
+  "production_baseline": "093ba2b",
+  "regression_tests": 522,
+  "experiment_tests": 7,
+  "strict_mypy_scripts": 11,
+  "chart_pairs_audited": {
+    "four_mode": 492,
+    "upstream": 236,
+    "compact_comparison": 1
+  },
+  "all_local_html_links": "PASS",
+  "memo_links_and_image_copy_bytes": "PASS",
+  "largest_artifact": {
+    "path": "roundtrip/foreign-master.csv",
+    "bytes": 10174263
+  },
+  "ordinary_generated_blobs_below_100MiB": true,
+  "next_action": "User review; no suspended calculation remains."
+}

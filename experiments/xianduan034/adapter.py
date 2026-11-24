@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import csv
 import gzip
+import hashlib
 import json
 from pathlib import Path
 from typing import Any
@@ -20,13 +21,23 @@ from chanlab.algo.kline import KlineTSeries
 
 def adapt(source: Path = INPUT, target: Path = ROOT / "adapted") -> dict[str, Any]:
     """Export a native raw input and losslessly preserve foreign feature data."""
+    if source.resolve() == target.resolve():
+        raise ValueError("adapter output must differ from source package")
     target.mkdir(parents=True, exist_ok=True)
     raw = KlineTSeries.read_csv(source / "ChanTable.csv", source / "context.csv")
-    table = ChanTable.from_source_series(raw, raw.context)
+    native_context = {
+        "memo034.adapter": "kwx_raw.v1",
+        "memo034.master_sha256": hashlib.sha256(
+            (source / "ChanTable.csv").read_bytes()
+        ).hexdigest(),
+        "memo034.kwx_source_context": json.dumps(dict(raw.context), sort_keys=True),
+    }
+    table = ChanTable.from_source_series(raw, native_context)
     table.write_csv(target / "table.csv", target / "context.csv")
     loaded = ChanTable.read_csv(target / "table.csv", target / "context.csv")
     assert tuple(loaded.source_series) == tuple(raw)
-    assert dict(loaded.context) == dict(raw.context)
+    assert dict(loaded.context) == native_context
+    assert json.loads(loaded.context["memo034.kwx_source_context"]) == dict(raw.context)
     assert not loaded.feature_series
     with (source / "ChanTable.csv").open(newline="") as stream:
         original_rows = list(csv.DictReader(stream))
@@ -66,12 +77,13 @@ def adapt(source: Path = INPUT, target: Path = ROOT / "adapted") -> dict[str, An
             json.dump(data, stream)
         with gzip.open(target / (filename + ".gz"), "rt") as stream:
             assert json.load(stream) == data
-    normalized = foreign()
+    normalized = foreign(source, target.parent)
     report = {
         "status": "PASS",
         "native_input": str(target / "table.csv"),
         "raw_rows": len(raw),
         "raw_values_and_context_equal": True,
+        "context_policy": "Original KWX context retained under memo034.kwx_source_context; foreign result_version and selected_series are not presented as native registrations.",
         "native_ChanTable_roundtrip": True,
         "foreign_feature_archive_roundtrip": True,
         "feature_policy": "Native input has NA feature columns; derive native objects from raw. Foreign features remain external comparisons, with original statuses and source graph preserved.",

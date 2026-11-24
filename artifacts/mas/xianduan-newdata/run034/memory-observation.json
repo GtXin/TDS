@@ -1,0 +1,12 @@
+{
+  "method": "vmmap -summary 23484; read-only inspection before serial scheduling",
+  "physical_footprint": "32.9G",
+  "peak_footprint": "32.9G",
+  "writable_regions": "35.4G",
+  "resident_writable": "1.7G",
+  "swapped_writable": "31.2G",
+  "total_resident": "2.0G",
+  "host_physical_memory_bytes": 25769803776,
+  "observed_before_scheduling": "2026-11-23T01:45:22-08:00",
+  "note": "vmmap footprint includes swapped/compressed pages; ru_maxrss reports resident memory and is not the full allocation footprint."
+}

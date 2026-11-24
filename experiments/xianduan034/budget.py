@@ -48,6 +48,9 @@ def seed_count(data: dict[str, Any], pens: list[Any]) -> int:
         count += sum(
             1
             for kind, turn in events
-            if kind == "gap" and turn is not None and turn < threshold and shape(b, turn)
+            if kind == "gap"
+            and turn is not None
+            and turn < threshold
+            and shape(b, turn)
         )
     return count

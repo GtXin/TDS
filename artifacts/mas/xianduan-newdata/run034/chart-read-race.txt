@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/coder/Public/EngineGit/TDS/experiments/xianduan034/charts.py", line 572, in <module>
+    main()
+  File "/Users/coder/Public/EngineGit/TDS/experiments/xianduan034/charts.py", line 464, in main
+    kwx, upstream = load("kwx-normalized.json.gz"), load("upstream.json.gz")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/coder/Public/EngineGit/TDS/experiments/xianduan034/charts.py", line 32, in load
+    return json.load(stream)
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/coder/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+                 ^^^^^^^^^
+  File "/Users/coder/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/gzip.py", line 301, in read
+    return self._buffer.read(size)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/coder/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/_compression.py", line 118, in readall
+    while data := self.read(sys.maxsize):
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/coder/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/gzip.py", line 518, in read
+    raise EOFError("Compressed file ended before the "
+EOFError: Compressed file ended before the end-of-stream marker was reached

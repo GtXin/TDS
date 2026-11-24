@@ -5,12 +5,13 @@ from __future__ import annotations
 import csv
 import gzip
 import json
+import os
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-ROOT = Path("artifacts/mas/xianduan-newdata/run034")
+ROOT = Path(os.environ.get("MEMO034_RUN_ROOT", "artifacts/mas/xianduan-newdata/run034"))
 INPUT = Path("artifacts/mas/cc-chantable-20261111-134106-27c20343")
 
 
@@ -52,18 +53,36 @@ def compare_records(
         "status_difference_on_matching_geometry": sum(
             our_map[k]["status"] != kwx_map[k]["status"] for k in common
         ),
+        "kwx_confirmed_geometry_matches": sum(
+            kwx_map[k]["status"] == "confirmed" for k in common
+        ),
+        "kwx_provisional_geometry_matches": sum(
+            kwx_map[k]["status"] == "provisional" for k in common
+        ),
+        "our_geometry_extent": (
+            [ours[0]["start_raw"], ours[-1]["end_raw"]]
+            if ours and kind in ("bi", "xd")
+            else None
+        ),
+        "kwx_geometry_extent": (
+            [kwx[0]["start_raw"], kwx[-1]["end_raw"]]
+            if kwx and kind in ("bi", "xd")
+            else None
+        ),
     }
 
 
-def foreign() -> dict[str, list[dict[str, Any]]]:
+def foreign(
+    source_dir: Path = INPUT, target: Path = ROOT
+) -> dict[str, list[dict[str, Any]]]:
     """Extract KWX geometry using native endpoint timestamps and mapped ranges."""
-    with (INPUT / "ChanTable.csv").open(newline="") as stream:
+    with (source_dir / "ChanTable.csv").open(newline="") as stream:
         rows = list(csv.DictReader(stream))
     timestamps = {
         int(datetime.fromisoformat(row["timestamp"]).timestamp()): i
         for i, row in enumerate(rows)
     }
-    data = json.loads((INPUT / "features.json").read_text())
+    data = json.loads((source_dir / "features.json").read_text())
     result: dict[str, list[dict[str, Any]]] = {}
     for series in data["series"]:
         kind = series["kind"]
@@ -109,10 +128,15 @@ def foreign() -> dict[str, list[dict[str, Any]]]:
                 row["mapping_span_differs_from_geometry"] = (
                     row["raw_start"],
                     row["raw_stop"],
-                ) != (row["native_structural_start_raw"], row["native_structural_end_raw"] + 1)
+                ) != (
+                    row["native_structural_start_raw"],
+                    row["native_structural_end_raw"] + 1,
+                )
             result[kind].append(row)
-    with gzip.open(ROOT / "kwx-normalized.json.gz", "wt") as stream:
+    temporary = target / f".kwx-normalized-{os.getpid()}.json.gz"
+    with gzip.open(temporary, "wt") as stream:
         json.dump(result, stream)
+    temporary.replace(target / "kwx-normalized.json.gz")
     return result
 
 

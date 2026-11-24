@@ -1,0 +1,105 @@
+{
+  "raw_native_archive_equality": 44375,
+  "unavailable_group_cells_checked": 221875,
+  "upstream_reference": {
+    "merged_records": 21424,
+    "complete_fractal_windows": 21422,
+    "fractal_records": 11184
+  },
+  "foreign_mappings": {
+    "mk": {
+      "cells_checked": 133125,
+      "mismatches": [],
+      "scalar_cells_checked": 44375,
+      "scalar_mismatches": []
+    },
+    "fx": {
+      "cells_checked": 177500,
+      "mismatches": [],
+      "scalar_cells_checked": 44375,
+      "scalar_mismatches": []
+    },
+    "bi": {
+      "cells_checked": 133125,
+      "mismatches": [],
+      "scalar_cells_checked": 44375,
+      "scalar_mismatches": []
+    },
+    "xd": {
+      "cells_checked": 133125,
+      "mismatches": [],
+      "scalar_cells_checked": 44375,
+      "scalar_mismatches": []
+    },
+    "zs": {
+      "cells_checked": 133125,
+      "mismatches": [],
+      "scalar_cells_checked": 88750,
+      "scalar_mismatches": []
+    },
+    "zou": {
+      "cells_checked": 133125,
+      "mismatches": [],
+      "scalar_cells_checked": 44375,
+      "scalar_mismatches": []
+    }
+  },
+  "modes": {
+    "bi-weak": {
+      "bi_selected_pair_checks": 2587,
+      "xd_shape_checks_including_tail": 0,
+      "actual_successor_bindings": 0
+    },
+    "bi-weak_xd-weak": {
+      "bi_selected_pair_checks": 2587,
+      "xd_shape_checks_including_tail": 289,
+      "actual_successor_bindings": 288
+    },
+    "bi-weak_xd-strong": {
+      "bi_selected_pair_checks": 2587,
+      "xd_shape_checks_including_tail": 248,
+      "actual_successor_bindings": 247
+    },
+    "bi-strong": {
+      "bi_selected_pair_checks": 1862,
+      "xd_shape_checks_including_tail": 0,
+      "actual_successor_bindings": 0
+    },
+    "bi-strong_xd-weak": {
+      "bi_selected_pair_checks": 1862,
+      "xd_shape_checks_including_tail": 209,
+      "actual_successor_bindings": 208
+    },
+    "bi-strong_xd-strong": {
+      "bi_selected_pair_checks": 1862,
+      "xd_shape_checks_including_tail": 182,
+      "actual_successor_bindings": 181
+    }
+  },
+  "all_41_columns_checked_cells": 1819375,
+  "feature_cells_checked_including_unavailable": 1375625,
+  "ordered_foreign_fractal_position_alignment": true,
+  "published_receipt_hashes": {
+    "cc_native_snapshot.json": "PASS",
+    "ChanTable.csv": "PASS",
+    "context.csv": "PASS",
+    "features.json": "PASS",
+    "import_report.json": "PASS"
+  },
+  "kwx_bi_native_rule_comparison": {
+    "weak": {
+      "failed_pairs": 6,
+      "reason_counts": {
+        "whole_interval_extreme": 6
+      }
+    },
+    "strong": {
+      "failed_pairs": 10,
+      "reason_counts": {
+        "center_distance": 4,
+        "whole_interval_extreme": 6
+      }
+    }
+  },
+  "protected_inputs_specs_unchanged": true
+}

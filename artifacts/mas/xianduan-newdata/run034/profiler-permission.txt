@@ -1,0 +1,3 @@
+py-spy dump --pid 23484 --locals: This program requires root on OSX.
+sudo -n py-spy dump --pid 23484 --locals: sudo: a password is required
+No stack or local values were obtained; computation unchanged. No password requested.

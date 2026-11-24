@@ -1,0 +1,27 @@
+{
+  "native_figures": 4,
+  "paired_figures": 4,
+  "four_mode_native_strips": 1,
+  "full_raw_coverage": {
+    "bi-strong_xd-strong": 200,
+    "bi-strong_xd-weak": 200,
+    "bi-weak_xd-strong": 200,
+    "bi-weak_xd-weak": 200
+  },
+  "every_layer_coordinates": "PASS",
+  "paired_coordinates_unchanged": "PASS",
+  "png_files": "PASS",
+  "frozen_inputs_unchanged": {
+    "artifacts/mas/xianduan-newdata/run034/roundtrip/raw.csv": "a42391e017c208e6af3ea0187fa701cdf7b435894c15a8858a8d5bf8c9bd3ffa",
+    "artifacts/mas/xianduan-newdata/run034/upstream.json.gz": "94ea37e99df6e98e113146ca359c6c2cf89ccea051fa9b12a1f2ae8e44dc94e3",
+    "artifacts/mas/xianduan-newdata/run034/kwx-normalized.json.gz": "615dc7b0345ae2045080320c3f303fa535ee23df951b631d84c39056e333dc15",
+    "artifacts/mas/xianduan-newdata/run034/bi-strong.json.gz": "381236c9878134742ba39e3aab9b260fce6ed77852dc7bf4231a30f5cb751215",
+    "artifacts/mas/xianduan-newdata/run034/bi-weak.json.gz": "08b912a2000d86f3d2673118dc7d2c78c1a610ee5678f1c12564d54532ba7829",
+    "artifacts/mas/xianduan-newdata/run034/bi-strong_xd-strong.json.gz": "bd7a1aaf20b751e9f4012babee142d3927b61976f140ae98b1de576090159df6",
+    "artifacts/mas/xianduan-newdata/run034/bi-strong_xd-weak.json.gz": "29c8f1532188a010172462b0851b02b47956870babb6f7aa3e140c08ea255bd5",
+    "artifacts/mas/xianduan-newdata/run034/bi-weak_xd-strong.json.gz": "97e9aec4c03915630dc8c655070487fafd9146c51c5f01d6c146679469f04523",
+    "artifacts/mas/xianduan-newdata/run034/bi-weak_xd-weak.json.gz": "b8c80e39f7e5bd29cdb6bc265833baf5dd3bf4899b394d705f7f2b71031560b0",
+    "experiments/zhongshu033/render.py": "06cc154e98ff1713c3241ee1505f93579d13b6bc83ff9dadf8c66c242b35dd86"
+  },
+  "sample_only": true
+}

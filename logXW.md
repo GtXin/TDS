@@ -936,3 +936,29 @@ This is an agent-maintained record, not an automatic filesystem watcher. Record 
 - **2026-11-23T00:22:22-08:00 | Codex | 背驰概念示意图** — 按用户请求以KWX012／WX024定义绘制三个聊天示例：趋势背驰、盘整背驰后返回、盘整背驰后留在中枢外。新增 `artifacts/beichi-examples/beichi-examples.html`；力度100/60明确为人工假设，折线省略次级别内部结构，虚线为可能后续。完成标签／闭合结构及概念边界检查，未声称真实行情验证；未修改memo或算法。
 
 - **2026-11-23T00:28:41-08:00 | Codex | Memo024范围引用KWX012** — 按用户要求在000范围明确版本一定义采用KWX012的001，增加[19]及References对应链接；编辑前完整备份 `docs/memo/backups/memoWX_024_Chan_beichi__20261123_002841_035700.md`。备份一致及001至附录不变检查通过；沿用既有1–18编号，未改定义或算法。
+
+- **2026-11-23T01:15:35-08:00 | Codex | Memo034 execution progress** — 用户授权执行，随后明确生产Python不改、允许独立adapter并提高上限。读取Python Pro1.1.0；新增独立实验／adapter／比较／绘图／验证脚本和任务。原始44,375条与CC原生快照逐值一致；原格式特征附件不兼容native context，adapter原始ChanTable及外部档案往返通过；843,125映射单元核对无差异。重算21,424MK／11,184FX／弱2587强1862Bi，独立规则检查通过；522回归通过。初次脚本字段误用已纠正；默认递归、600万及弱弱4000万状态失败证据保留，运行上限测算／四组合继续中。临时工具环境安装于/private/tmp，未改项目依赖或生产代码。034先备份 `docs/memo/backups/memoWX_034_xiamduan_newData__20261123_011535_841928.md` 后更新003进度；源数据及029/030哈希保持。
+
+- **2026-11-23T01:25:24-08:00 | Codex | Memo034 higher-budget runs and upstream atlas** — 两档弱笔XD及强笔弱XD均触及4000万状态预算，按用户授权将独立重试预算提高至2亿；生产文件未改。精确初始化状态数30715773/24469395/12814090/10226747，增加只读计数监视。236对raw至Bi PNG/HTML全覆盖，逐HTML坐标和PNG文件检查通过；抽查4张联系图共48页及首窗全尺寸。7项实验测试通过；新脚本静态检查修正局部参数重名。更新运行README及项目记忆；观察到工作期间HEAD由其他操作更新至9534d37、旧冲突已解决，保留当前记忆／日志内容，不回滚该操作；未由本执行任务提交或推送。XD计算及最终报告仍进行中。
+
+- **2026-11-23T01:38:03-08:00 | Codex | Memo034 strong-Bi modes completed** — 强强181段（473.9秒、4000万预算）及强弱208段（694.4秒、2亿预算、48125584记录）全量计算与native主表/context往返通过；对应246对PNG/HTML已生成。独立HTML坐标／覆盖审计已通过首个123页及上游236页，后续最终全量审计待四组合齐备。adapter将外部context命名空间化，保留原文避免把KWX result_version误标为native结果；早期输出补入同等来源元数据并重验。034编辑前备份 `docs/memo/backups/memoWX_034_xiamduan_newData__20261123_013803_996727.md`，仅更新实际进度；两档弱笔仍运行，生产源文件未改。
+
+- **2026-11-23T01:45:22-08:00 | Codex | Memo034 memory scheduling** — vmmap实际观察弱弱进程占用32.9GiB、换出31.2GiB，机器物理内存24GiB。为减少最后两组竞争，临时SIGSTOP本任务弱强进程24336，保留状态，让弱弱23484继续；弱弱退出后必须SIGCONT恢复24336。算法／范围不改，未终止或丢弃计算；记录在run034/scheduling.json。
+
+- **2026-11-23T01:51:19-08:00 | Codex | Memo034 full-column checks and read-only diagnostics** — 增加7个方向／种类／边界标量列及5个不可用列的核对，均与外部sidecar／NA约定一致；与19个ID列及10个raw列合计覆盖41列。串行后观察23484 CPU约81.6%、24336保持Ts，进度保留。临时安装py-spy0.4.4尝试读取本任务栈；macOS要求root，sudo -n要求密码，未取得栈且未索要密码，运算不变。保存内存观测和权限诊断；弱弱完成后仍须恢复24336。
+
+- **2026-11-23T01:53:42-08:00 | Codex | Memo034 default completed and remaining run resumed** — 弱弱全量288段，132039206条记录，单次derive墙钟2200.2秒，native往返通过；完成后立即SIGCONT恢复24336弱强计算，暂停时长写入scheduling.json。41列共1819375单元独立核对通过（含1375625特征／不可用单元），KWX原生规则差异仍为弱6／强10对；生产代码与原始数据未改。
+
+- **2026-11-23T02:03:40-08:00 | Codex | Memo034 full execution and report completed** — 四组合181/208/247/288段全量计算、native主表／context／trace／tail往返和来源元数据通过；41列1819375单元、4449独立Bi对、924确认相邻绑定／928含尾Shape通过。492四组合及236上游PNG/HTML和四组总览全部坐标／覆盖审计通过；4张native＋4张upstream联系图及四组末窗／总览目视抽查已披露，未声称全页人工检查。522回归、7实验测试、strict mypy11文件、Black/Ruff通过。生成两张memo伴随图片并核对字节；编辑前备份034至 `docs/memo/backups/memoWX_034_xiamduan_newData__20261123_020340_346568.md`、索引至 `docs/memo/backups/README__20261123_020340_346568.md`，写回003结果及004/005边界、更新索引标题、README／任务／记忆。辅助步骤并发读写中间gzip曾EOF，改原子替换后绘图重跑通过；默认缓存／进程诊断权限和脚本类型／格式问题已记录并修复。临时暂停24336已恢复且两组均完成，无暂停进程遗留。生产源与093ba2b无差异，029/030及原始包哈希保持；未由本任务提交或推送。最终链接／空白／文件尺寸核验随后记录。
+
+- **2026-11-23T02:04:50-08:00 | Codex | Memo034 final preservation and navigation audit** — final-summary四组完成标记、源包／029/030／production哈希、522＋7测试输出核对通过；729组已审计图对（492＋236＋1）及所有本运行HTML本地链接通过，最大生成文件10174263字节，均低于100MiB。记录11脚本哈希和final-checks.json，更新记忆日期；memo链接／伴随图字节与索引已核对。生产baseline093ba2b无差异及范围空白检查复核命令紧随执行；无提交／推送。
+
+- **2026-11-23T02:05:20-08:00 | Codex | Memo034 final commands passed** — `git diff --exit-code 093ba2b -- src/chanlab` 与本轮文件范围 `git diff --check` 实际通过；弱弱、弱强、强弱重试及最终图集进程均返回exit0，确认没有遗留暂停的计算。报告／图集／任务结果完成。
+
+- **2026-11-23T03:25:43-08:00 | Codex | Memo034 presentation redraw in progress** — 按用户要求读取033生成器／renderer、006和项目上下文，新增view033任务及独立绘图／审计脚本；直接复用033静态renderer（仅运行时切换输出目录），用已冻结normalized结果生成native单轴叠图及独立KWX上下同轴对照，200根／重叠20根，四组合默认弱弱末行。首窗4native＋4paired样图及四组合条图经坐标检查和目视查看通过；新脚本初次mypy动态模块属性／集合类型问题已修正，未改生产或033源码，未重算算法。全量渲染进行中，后续保存数据／文件／覆盖审计及memo更新待完成。
+
+- **2026-11-23T03:33:07-08:00 | Codex | Memo034 two033-style atlases completed** — 完成独立native叠图992对及KWX上下同轴对照992对PNG/HTML，200根／重叠20根，全44,375raw覆盖；另248张native四组合条图和1张八行对照。直接复用033 renderer，所有raw/MK/FX/Bi/XD/tail及保存HTML坐标／双图轴／黑色差异端点／PNG文件审计通过，最大HTML15444285字节。目视查看两套各12页联系样本及首窗／中段／末段／总览；发现总览FX遮挡后仅缩小总览标记并把XD置顶，保留全部点，重验通过。新增两个绘图／审计脚本strict mypy、Black/Ruff通过（动态模块及颜色typing／import排序问题已修正）。034编辑前备份 `docs/memo/backups/memoWX_034_xiamduan_newData__20261123_033307_954387.md`，复制3张新命名伴随图并校验字节；更新003入口／嵌图／e说明、run入口／README、任务和记忆，旧图保留；所有新增HTML及memo链接通过，冻结计算文件和033源hash保持，未重算／未改生产算法。最终生产diff及空白检查紧随核对。
+
+- **2026-11-23T03:34:08-08:00 | Codex | Memo034 redraw final checks passed** — 实际执行production baseline093ba2b差异检查及本轮文件空白检查均exit0；最终链接／伴随图／冻结输入审计通过，两套各992对图完成，未重算算法，无提交／推送。
+
+- **2026-11-23T06:10:23-08:00 | Codex | Memo034 sharp native vector export** — 用户要求放大清晰：从原已审计坐标导出992 SVG，保留文字／矢量形状、零嵌入位图，248四组合vector HTML复用SVG，native入口新增链接；另默认首窗5100×2280 PNG。全部SVG解析／<100MiB／源geometry哈希／新链接通过，Black/Ruff/strict mypy通过；同renderer300dpi局部目视通过，QuickLook sandbox失败、browser本地file策略阻止直接SVG预览，未绕过。更新README／任务／记忆；未修改生产或重算算法。

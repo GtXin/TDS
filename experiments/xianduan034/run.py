@@ -25,7 +25,7 @@ from chanlab.algo.merged_kline import MergedKlineSeries
 from chanlab.algo.xianduan import XianduanSeries
 from chanlab.data.fenxing_table import plain
 
-ROOT = Path("artifacts/mas/xianduan-newdata/run034")
+ROOT = Path(os.environ.get("MEMO034_RUN_ROOT", "artifacts/mas/xianduan-newdata/run034"))
 INPUT = Path("artifacts/mas/cc-chantable-20261111-134106-27c20343")
 
 
@@ -162,9 +162,9 @@ def main() -> None:
     budget = int(os.environ.get("MEMO034_STATE_LIMIT", "40000000"))
     xd_module.solve = functools.partial(xd_module.solve, limit=budget)
     adapt()
-    raw = ChanTable.read_csv(
+    raw = KlineTSeries.read_csv(
         ROOT / "adapted/table.csv", ROOT / "adapted/context.csv"
-    ).source_series
+    )
     timings: dict[str, float] = {}
     start = time.perf_counter()
     merged = MergedKlineSeries.derive_from(raw, {"initialization": "UP"}, "memo015")

@@ -1,0 +1,24 @@
+{
+  "python": "3.11.16 (main, Aug 25 2026, 13:50:51) [Clang 22.1.3 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "host_physical_memory_bytes": 25769803776,
+  "tools": {
+    "plotly": "7.1.0",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0",
+    "pytest": "9.2.0",
+    "mypy": "2.4.1",
+    "black": "26.10.1",
+    "ruff": "0.17.6",
+    "py-spy": "0.4.4"
+  },
+  "production_source_baseline": "093ba2b",
+  "memo_specs": "memo029 fixed snapshot; memo030 XD030-E",
+  "runtime_recursion_limit": 20000,
+  "selection_budgets": [
+    6000000,
+    40000000,
+    200000000
+  ],
+  "timing_note": "Single wall-clock observations; retries ran concurrently and weak/strong includes the pause recorded in scheduling.json. These are not controlled benchmark medians."
+}

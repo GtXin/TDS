@@ -11,6 +11,10 @@
       "provisional": 1
     },
     "status_difference_on_matching_geometry": 21423,
+    "kwx_confirmed_geometry_matches": 21422,
+    "kwx_provisional_geometry_matches": 1,
+    "our_geometry_extent": null,
+    "kwx_geometry_extent": null,
     "only_ours": 1,
     "only_kwx": 1
   },
@@ -25,13 +29,17 @@
       "confirmed": 11184
     },
     "status_difference_on_matching_geometry": 11184,
+    "kwx_confirmed_geometry_matches": 11184,
+    "kwx_provisional_geometry_matches": 0,
+    "our_geometry_extent": null,
+    "kwx_geometry_extent": null,
     "only_ours": 0,
     "only_kwx": 0
   },
   "bi-weak": {
     "ours": 2587,
     "kwx": 1802,
-    "exact_geometry_matches": 902,
+    "exact_geometry_matches": 1390,
     "status_ours": {
       "unconfirmed": 2587
     },
@@ -39,14 +47,84 @@
       "confirmed": 1801,
       "provisional": 1
     },
-    "status_difference_on_matching_geometry": 902,
-    "only_ours": 1685,
-    "only_kwx": 900
+    "status_difference_on_matching_geometry": 1390,
+    "kwx_confirmed_geometry_matches": 1389,
+    "kwx_provisional_geometry_matches": 1,
+    "our_geometry_extent": [
+      6,
+      44368
+    ],
+    "kwx_geometry_extent": [
+      6,
+      44359
+    ],
+    "only_ours": 1197,
+    "only_kwx": 412
+  },
+  "bi-weak_xd-weak": {
+    "ours": 288,
+    "kwx": 217,
+    "exact_geometry_matches": 95,
+    "status_ours": {
+      "confirmed": 288
+    },
+    "status_kwx": {
+      "confirmed": 215,
+      "provisional": 2
+    },
+    "status_difference_on_matching_geometry": 0,
+    "kwx_confirmed_geometry_matches": 95,
+    "kwx_provisional_geometry_matches": 0,
+    "our_geometry_extent": [
+      6,
+      44160
+    ],
+    "kwx_geometry_extent": [
+      89,
+      44311
+    ],
+    "independent_geometry": {
+      "bi_selected_pair_checks": 2587,
+      "xd_shape_checks_including_tail": 289,
+      "actual_successor_bindings": 288
+    },
+    "only_ours": 193,
+    "only_kwx": 122
+  },
+  "bi-weak_xd-strong": {
+    "ours": 247,
+    "kwx": 217,
+    "exact_geometry_matches": 75,
+    "status_ours": {
+      "confirmed": 247
+    },
+    "status_kwx": {
+      "confirmed": 215,
+      "provisional": 2
+    },
+    "status_difference_on_matching_geometry": 0,
+    "kwx_confirmed_geometry_matches": 75,
+    "kwx_provisional_geometry_matches": 0,
+    "our_geometry_extent": [
+      6,
+      44060
+    ],
+    "kwx_geometry_extent": [
+      89,
+      44311
+    ],
+    "independent_geometry": {
+      "bi_selected_pair_checks": 2587,
+      "xd_shape_checks_including_tail": 248,
+      "actual_successor_bindings": 247
+    },
+    "only_ours": 172,
+    "only_kwx": 142
   },
   "bi-strong": {
     "ours": 1862,
     "kwx": 1802,
-    "exact_geometry_matches": 1123,
+    "exact_geometry_matches": 1714,
     "status_ours": {
       "unconfirmed": 1862
     },
@@ -54,8 +132,78 @@
       "confirmed": 1801,
       "provisional": 1
     },
-    "status_difference_on_matching_geometry": 1123,
-    "only_ours": 739,
-    "only_kwx": 679
+    "status_difference_on_matching_geometry": 1714,
+    "kwx_confirmed_geometry_matches": 1713,
+    "kwx_provisional_geometry_matches": 1,
+    "our_geometry_extent": [
+      6,
+      44359
+    ],
+    "kwx_geometry_extent": [
+      6,
+      44359
+    ],
+    "only_ours": 148,
+    "only_kwx": 88
+  },
+  "bi-strong_xd-weak": {
+    "ours": 208,
+    "kwx": 217,
+    "exact_geometry_matches": 109,
+    "status_ours": {
+      "confirmed": 208
+    },
+    "status_kwx": {
+      "confirmed": 215,
+      "provisional": 2
+    },
+    "status_difference_on_matching_geometry": 0,
+    "kwx_confirmed_geometry_matches": 109,
+    "kwx_provisional_geometry_matches": 0,
+    "our_geometry_extent": [
+      6,
+      44160
+    ],
+    "kwx_geometry_extent": [
+      89,
+      44311
+    ],
+    "independent_geometry": {
+      "bi_selected_pair_checks": 1862,
+      "xd_shape_checks_including_tail": 209,
+      "actual_successor_bindings": 208
+    },
+    "only_ours": 99,
+    "only_kwx": 108
+  },
+  "bi-strong_xd-strong": {
+    "ours": 181,
+    "kwx": 217,
+    "exact_geometry_matches": 103,
+    "status_ours": {
+      "confirmed": 181
+    },
+    "status_kwx": {
+      "confirmed": 215,
+      "provisional": 2
+    },
+    "status_difference_on_matching_geometry": 0,
+    "kwx_confirmed_geometry_matches": 103,
+    "kwx_provisional_geometry_matches": 0,
+    "our_geometry_extent": [
+      6,
+      44060
+    ],
+    "kwx_geometry_extent": [
+      89,
+      44311
+    ],
+    "independent_geometry": {
+      "bi_selected_pair_checks": 1862,
+      "xd_shape_checks_including_tail": 182,
+      "actual_successor_bindings": 181
+    },
+    "only_ours": 78,
+    "only_kwx": 114
   }
 }

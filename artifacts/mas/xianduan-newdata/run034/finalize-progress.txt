@@ -1,0 +1,155 @@
+{
+  "raw": 44375,
+  "mk": 21424,
+  "fx": 11184,
+  "modes": {
+    "bi-strong_xd-strong": {
+      "initial_attempt": {
+        "bi": 1862,
+        "xd": 181,
+        "seconds": 473.89148275000116,
+        "tail": [
+          [
+            1847,
+            1850
+          ]
+        ],
+        "native_roundtrip": "PASS; raw, selected XD, tail and trace equal"
+      },
+      "retry": {},
+      "status": "complete",
+      "bi": 1862,
+      "xd": 181,
+      "export": {
+        "status": "PASS",
+        "raw": 44375,
+        "xd": 181,
+        "source_context_namespaced": true,
+        "source_raw_and_xd_trace_tail_equal": true
+      },
+      "seconds": 473.89148275000116,
+      "state_budget": 40000000
+    },
+    "bi-strong_xd-weak": {
+      "initial_attempt": {
+        "bi": 1862,
+        "status": "incomplete",
+        "error": "Explicit pair-state budget 40000000 exceeded during selection",
+        "seconds": 294.2358805829972,
+        "peak_rss_bytes": 8327643136
+      },
+      "retry": {
+        "bi": 1862,
+        "state_budget": 200000000,
+        "recursion_limit": 20000,
+        "initial_states": 12814090,
+        "state_records": 48125584,
+        "state_digest": "b90054380b402a0713ff206ffd20e822901af066a9535df1d4ae651f5c3d8333",
+        "status": "complete",
+        "xd": 208,
+        "seconds": 694.4395241249986,
+        "peak_rss_bytes": 4238966784,
+        "tail": [
+          [
+            1852,
+            1857
+          ]
+        ],
+        "native_roundtrip": "PASS"
+      },
+      "status": "complete",
+      "bi": 1862,
+      "xd": 208,
+      "export": {
+        "status": "PASS",
+        "raw": 44375,
+        "xd": 208,
+        "source_context_namespaced": true,
+        "source_raw_and_xd_trace_tail_equal": true
+      },
+      "seconds": 694.4395241249986,
+      "state_budget": 200000000
+    },
+    "bi-weak_xd-strong": {
+      "initial_attempt": {
+        "bi": 2587,
+        "status": "incomplete",
+        "error": "Explicit pair-state budget 40000000 exceeded during selection",
+        "seconds": 239.6256757500014,
+        "peak_rss_bytes": 8327643136
+      },
+      "retry": {
+        "bi": 2587,
+        "state_budget": 200000000,
+        "recursion_limit": 20000,
+        "initial_states": 24469395,
+        "state_records": 84644418,
+        "state_digest": "871c69020f2a1b4ef7995cca0657f8fd77a142fedd33f02f930f6a07bb7287a5",
+        "status": "complete",
+        "xd": 247,
+        "seconds": 1985.0138872079988,
+        "peak_rss_bytes": 9987276800,
+        "tail": [
+          [
+            2569,
+            2572
+          ]
+        ],
+        "native_roundtrip": "PASS"
+      },
+      "status": "complete",
+      "bi": 2587,
+      "xd": 247,
+      "export": {
+        "status": "PASS",
+        "raw": 44375,
+        "xd": 247,
+        "source_context_namespaced": true,
+        "source_raw_and_xd_trace_tail_equal": true
+      },
+      "seconds": 1985.0138872079988,
+      "state_budget": 200000000
+    },
+    "bi-weak_xd-weak": {
+      "initial_attempt": {
+        "bi": 2587,
+        "status": "incomplete",
+        "error": "Explicit pair-state budget 40000000 exceeded during selection",
+        "seconds": 181.1689574999982,
+        "peak_rss_bytes": 6727467008
+      },
+      "retry": {
+        "bi": 2587,
+        "state_budget": 200000000,
+        "recursion_limit": 20000,
+        "initial_states": 30715773,
+        "state_records": 132039206,
+        "state_digest": "51949a1bb30c01359d4c0bb3b9cab98f63c25b952bf58b6bd06dfb575fcf4392",
+        "status": "complete",
+        "xd": 288,
+        "seconds": 2200.1762887079967,
+        "peak_rss_bytes": 9812393984,
+        "tail": [
+          [
+            2574,
+            2581
+          ]
+        ],
+        "native_roundtrip": "PASS"
+      },
+      "status": "complete",
+      "bi": 2587,
+      "xd": 288,
+      "export": {
+        "status": "PASS",
+        "raw": 44375,
+        "xd": 288,
+        "source_context_namespaced": true,
+        "source_raw_and_xd_trace_tail_equal": true
+      },
+      "seconds": 2200.1762887079967,
+      "state_budget": 200000000
+    }
+  },
+  "all_four_complete": true
+}

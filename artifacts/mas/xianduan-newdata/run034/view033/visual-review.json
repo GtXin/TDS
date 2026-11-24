@@ -1,0 +1,22 @@
+{
+  "native_contact_sheets": [
+    "contacts/native-1.jpg",
+    "contacts/native-2.jpg"
+  ],
+  "paired_contact_sheets": [
+    "contacts/comparison-1.jpg",
+    "contacts/comparison-2.jpg"
+  ],
+  "pages_per_set": 12,
+  "coverage_of_sample": "Four modes at first, middle and final windows",
+  "full_size_reviewed": [
+    "ours/four-modes-overview.png",
+    "kwx-comparison/four-modes-overview.png",
+    "kwx-comparison/bi-weak_xd-weak/page-124.png",
+    "ours/bi-weak_xd-weak/page-246.png",
+    "ours/bi-weak_xd-weak/page-247.png"
+  ],
+  "sample_first_window_also_reviewed": true,
+  "observations": "033 overlay layout and IDs retained; overview markers reduced with all points preserved; purple/orange XD visible above dense FX. Paired scales align. The last window legitimately has no selected XD/candidate crossing; page246 shows the tail transition.",
+  "limitation": "Sampled visual review; complete saved-data/file/coverage checks cover both992-figure sets."
+}

@@ -1,0 +1,19 @@
+{
+  "bi": 2587,
+  "state_budget": 200000000,
+  "recursion_limit": 20000,
+  "initial_states": 30715773,
+  "state_records": 132039206,
+  "state_digest": "51949a1bb30c01359d4c0bb3b9cab98f63c25b952bf58b6bd06dfb575fcf4392",
+  "status": "complete",
+  "xd": 288,
+  "seconds": 2200.1762887079967,
+  "peak_rss_bytes": 9812393984,
+  "tail": [
+    [
+      2574,
+      2581
+    ]
+  ],
+  "native_roundtrip": "PASS"
+}

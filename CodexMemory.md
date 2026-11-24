@@ -1,8 +1,11 @@
 # TDS project memory
-Updated: 2026-11-18
+Updated: 2026-11-23
 ## Purpose
 Bring KWX and WX together for a three-day Chan theory feasibility sprint, establishing a reusable algorithm foundation with a Python backend and static website.
 ## Confirmed decisions
+- Memo034 native atlas now adds992 lossless SVGs and248 four-mode vector HTML pages for sharp enlarged viewing; choose SVG links rather than PNG previews. Frozen geometry unchanged, no algorithm rerun; [audit](artifacts/mas/xianduan-newdata/run034/view033/vector-audit.json).
+- Memo034已按033重画为两套独立入口：[我们的叠图](artifacts/mas/xianduan-newdata/run034/view033/ours/index.html)、[KWX同轴对照](artifacts/mas/xianduan-newdata/run034/view033/kwx-comparison/index.html)。各992对PNG/HTML，200根／重叠20根，另248四组条图及1八行对照总览；所有层坐标／差异端点／覆盖通过，首中末样本已目视查看。总览缩小FX标记并把XD置顶，全部点保留；仅重画，181/208/247/288及生产／033源码不变。034嵌图和主入口已更新，旧图保留。下一步用户查看两套新图。
+- Memo034全量执行完成：KWX44,375raw→21,424MK→11,184FX；强强181／强弱208／弱强247／弱弱288已确认XD。独立adapter保留外部对象，native往返及41列1819375单元核对通过；522回归／7实验测试、strict mypy／Black／Ruff通过。492四组合＋236上游PNG/HTML及四组合总览坐标／覆盖通过，目视抽查范围已披露。生产源093ba2b、029/030与原数据不改；实验预算提高至2亿，弱弱132039206记录，内存／交换压力及500秒调度暂停已记录，两进程均恢复完成。[报告](docs/memo/memoWX_034_xiamduan_newData.md)、[证据](artifacts/mas/xianduan-newdata/run034/README.md)。下一步用户审阅差异；对象交换协议统一／算法优化另议。
 - Memo024已补000范围，并在001版本一原样收录KWX012的通用／趋势／盘整背驰定义；KWX原件、024算法空模板及附录保持。下一步按用户指示讨论力度与比较段规则。[memo024](docs/memo/memoWX_024_Chan_beichi.md)。
 - Memo033实现与验收完成：共享Zhongshu领域／表／绘图，522测试、99%覆盖、10000随机×四组合、64长输入及有限枚举通过；真实四组合与022逐字段一致。228单组合PNG/HTML逐页检查，57比较图；默认Z0缺左交点诊断沿用022。[结果](docs/memo/memoWX_033_zhongshuFamily.md)，[证据](artifacts/mas/zhongshu-family/run033/README.md)。下一步用户审阅，范围仍为固定快照线段中枢。
 - GitHub size repair: memo032 documents gzip storage for two oversized memo030 results, local originals ignored, staged/outgoing blob guard and local commit hook. Recovery bundle: `/private/tmp/TDS-before-size-fix-54a2f1a.bundle`; latest unpublished commit is to be amended; no shared-history rewrite or push.
