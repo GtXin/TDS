@@ -962,3 +962,5 @@ This is an agent-maintained record, not an automatic filesystem watcher. Record 
 - **2026-11-23T03:34:08-08:00 | Codex | Memo034 redraw final checks passed** — 实际执行production baseline093ba2b差异检查及本轮文件空白检查均exit0；最终链接／伴随图／冻结输入审计通过，两套各992对图完成，未重算算法，无提交／推送。
 
 - **2026-11-23T06:10:23-08:00 | Codex | Memo034 sharp native vector export** — 用户要求放大清晰：从原已审计坐标导出992 SVG，保留文字／矢量形状、零嵌入位图，248四组合vector HTML复用SVG，native入口新增链接；另默认首窗5100×2280 PNG。全部SVG解析／<100MiB／源geometry哈希／新链接通过，Black/Ruff/strict mypy通过；同renderer300dpi局部目视通过，QuickLook sandbox失败、browser本地file策略阻止直接SVG预览，未绕过。更新README／任务／记忆；未修改生产或重算算法。
+
+- **2026-11-23T09:25:34-08:00 | Codex | Publish KWX013 and KWX014 to main** — Added the two current TDS_CN memos and their three embedded JPEGs on main at 9534d375. Exact source bytes were retained, with memo index, project memory and publication task updates. The source review verified the five files and reference scope. Existing local references are listed in the task. Direct Git transport timed out; the Windows-enabled loopback proxy restored GitHub access.
