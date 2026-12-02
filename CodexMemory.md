@@ -3,6 +3,7 @@ Updated: 2026-11-18
 ## Purpose
 Bring KWX and WX together for a three-day Chan theory feasibility sprint, establishing a reusable algorithm foundation with a Python backend and static website.
 ## Confirmed decisions
+- 2026-12-02 用户指定将 TDS_CN 的 [KWX020 牙买加股市交易指南与流动性判断](docs/memo/memoKWX_020_JamaicaStockMarket.md) 直接更新到 main。正文及六张半年日 K 截图采用源稿版本。
 - 2026-11-29 已按用户授权，将 TDS_CN 最新 [KWX010 中枢](docs/memo/memoKWX_010_Chan_zhongshu.md)、六张新增 CC 实盘图与直接复核记录发布至 main。发布内容提交 `d226de5`，源文件字节一致、独立复核及两项大小检查通过；[发布结果](mas/tasks/20261128-publish-kwx010.md)。源定义及待议事项保持原样。
 - Memo024已补000范围，并在001版本一原样收录KWX012的通用／趋势／盘整背驰定义；KWX原件、024算法空模板及附录保持。下一步按用户指示讨论力度与比较段规则。[memo024](docs/memo/memoWX_024_Chan_beichi.md)。
 - Memo033实现与验收完成：共享Zhongshu领域／表／绘图，522测试、99%覆盖、10000随机×四组合、64长输入及有限枚举通过；真实四组合与022逐字段一致。228单组合PNG/HTML逐页检查，57比较图；默认Z0缺左交点诊断沿用022。[结果](docs/memo/memoWX_033_zhongshuFamily.md)，[证据](artifacts/mas/zhongshu-family/run033/README.md)。下一步用户审阅，范围仍为固定快照线段中枢。
