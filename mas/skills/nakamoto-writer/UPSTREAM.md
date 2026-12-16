@@ -1,0 +1,11 @@
+# Nakamoto Writer source
+- Source: local skill folder `/Users/coder/Public/EngineGit/obisidianCodex2MD/.claude/skills/nakamoto-writer/` (not a public repository; no commit pinned).
+- Installed: 2026-12-09 by Claude Code at the user's request, by direct copy into `mas/skills/nakamoto-writer/`.
+- Files copied unchanged: `SKILL.md`, `log.md`, `references/writer-profile.md`.
+- SHA-256 at installation, source and copy identical:
+  - `SKILL.md` 133fa5cfb7951affc01a6099b96bb9a55aed54f034b9696104374b09c6fb0b1e
+  - `log.md` f32d12cffca6931ab3fade78fa172fdc3a6333dc4d03b5e7b911ab4f16a99c79
+  - `references/writer-profile.md` 34dddee76830bc7c8b74c168ffdba1a6c99b170468b7a1e7ca4021b862716501
+- Discovery: Codex through `.agents/skills`; Claude Code through `.claude/skills`, both relative links to `mas/skills`.
+- Usage: only when the user explicitly invokes it. Read `references/writer-profile.md` in full before writing. Memo 006 still governs memo naming, sections, backups and the index.
+- Style changes belong in the source workspace's `/writer-skill-maker` run; this copy does not update itself.
