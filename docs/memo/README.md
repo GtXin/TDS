@@ -48,5 +48,7 @@ WX and KWX use separate three-digit sequences. Keep assigned numbers stable.
 | KWX 012 | [背驰](memoKWX_012_Chan_beichi.md) |
 | KWX 013 | [买卖点](memoKWX_013_Chan_buysellpoint.md) |
 | KWX 014 | [区间套](memoKWX_014_Chan_intervalNesting.md) |
+| KWX 020 | [牙买加股市交易指南与流动性判断](memoKWX_020_JamaicaStockMarket.md) |
+| KWX 026 | [TDS下一步工作与未来展望](memoKWX_026_TDS下一步工作与未来展望.md) |
 
 For new or revised memos, follow [the writing guide](memoWX_006_memoWritingGuide.md).
