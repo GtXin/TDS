@@ -1,8 +1,9 @@
 # TDS project memory
-Updated: 2026-12-16
+Updated: 2026-12-18
 ## Purpose
 Bring KWX and WX together for a three-day Chan theory feasibility sprint, establishing a reusable algorithm foundation with a Python backend and static website.
 ## Confirmed decisions
+- 2026-12-18 [Memo023](docs/memo/memoWX_023_Chan_zoushi.md) Appendix A reorganised in memo022 format (“出处：file，lines。[n]”, lesson order) and extended from 14 to 19 original passages (added lessons 21, 29, 39, 40, 99 and two compiler figures). Main sections 000–005 still empty; Appendix B text unchanged except citation renumbering ([14]–[21]→[19]–[26]).
 - 2026-12-16 [Memo037](docs/memo/memoWX_037_ChanBacktest.md) backtests the three kinds of buy and sell point bar by bar on the only two price sets here (soybean meal 15m, coking coal 1m and 5m). No evidence of stable profit; few first- and second-kind signals; more data needed (5+ years, contract codes). Code and results stay in `artifacts/mas/memo037-chan-backtest/`, not in `src/`. The rules are Claude Code’s choices in `plan.md`, not user decisions.
 - 2026-12-16 [Memo036](docs/memo/memoWX_036_ChanTheoryOverview.md) gives the English overview of the whole theory from the 108 lessons. Source gaps found: the local book lacks the lesson text of 86, 87, 90, 91, 93, 98 and 103–108 and parts of 88, 99 and 102; the links are in its reference 2. Open for the specification (its section 013), not yet decided by the user: where the count of a center starts and whether the leaving segment enters DD/GG, since these two choices decide trend or larger center on the same boxes.
 - 2026-12-16 用户确认 [KWX026《TDS下一步工作与未来展望》](docs/memo/memoKWX_026_TDS下一步工作与未来展望.md)，并要求直接发布到 main。正文记录五项下一步工作和三项未来展望。
