@@ -1,0 +1,9 @@
+300 2640 50 7 0
+800 2640 134 17 4
+1200 2640 210 27 22
+1300 2640 228 28 32
+1900 2640 318 40 118
+2100 2640 340 41 169
+2400 2640 396 49 271
+jm5 segments 8876 {'1': 1, '2': 0, '3': 7} {'trades': 7, 'gross': np.float64(-0.3382032076162813), 'net': np.float64(-0.3446892278225982), 'win': 0.14285714285714285, 'gross_log': np.float64(-0.33865815279576433), 'gross_bars': np.float64(-0.3425124827364686)}
+{'order321': {'trades': 7, 'gross': np.float64(-0.3382032076162813), 'net': np.float64(-0.3446892278225982), 'win': 0.14285714285714285, 'gross_log': np.float64(-0.33865815279576433), 'gross_bars': np.float64(-0.3425124827364686)}, 'skip_dead': {'trades': 7, 'gross': np.float64(-0.3382032076162813), 'net': np.float64(-0.3446892278225982), 'win': 0.14285714285714285, 'gross_log': np.float64(-0.33865815279576433), 'gross_bars': np.float64(-0.3425124827364686)}, 'reenter': {'trades': 7, 'gross': np.float64(-0.3382032076162813), 'net': np.float64(-0.3446892278225982), 'win': 0.14285714285714285, 'gross_log': np.float64(-0.33865815279576433), 'gross_bars': np.float64(-0.3425124827364686)}, 'only1': {'trades': 1, 'gross': np.float64(-0.01700318809776835), 'net': np.float64(-0.017917781543498885), 'win': 0.0, 'gross_log': np.float64(-0.017149402072954463), 'gross_bars': np.float64(-0.01708696957151612)}, 'only2': {'trades': 0, 'gross': 0, 'net': 0, 'win': None, 'gross_log': 0, 'gross_bars': 0}, 'only3': {'trades': 5, 'gross': np.float64(-0.3208393779535046), 'net': np.float64(-0.32550221301780646), 'win': 0.2, 'gross_log': np.float64(-0.32115445488208), 'gross_bars': np.float64(-0.3277869267820642)}}

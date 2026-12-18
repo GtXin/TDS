@@ -1,0 +1,549 @@
+# Chan Theory: An Overview from the Original Lessons
+
+<img src="memoWX_036_ChanTheoryOverview/Eyegorithm_logo_crop.png" width="220" alt="Eyegorithm logo">
+
+## 000 — Background
+Chan theory (缠论) is a set of rules for dividing a price chart into parts. Its author, who signed as 缠中说禅, published it as 108 blog lessons between June 2006 and August 2008 under the title 《教你炒股票》. This memo explains the whole theory in English for an engineer who has never met it. It starts from ordinary price bars and ends with three kinds of buy and sell point, and with a list of what the lessons leave open.
+
+![Tree of the memo: the main question, the sections, and what each one hands to the next](memoWX_036_ChanTheoryOverview/f01_memo_tree.svg)
+
+**Figure 1.** The memo as a tree. Sections 002 to 006 build one object on top of another. Sections 007 to 009 show how the objects are used. Sections 010 to 013 ask how far the results can be trusted.
+
+The answer in short:
+- A chart is cut into parts by fixed rules. Three overlapping parts make a center (中枢), and centers make a movement type (走势类型), which is either a trend or a consolidation.
+- The same rule is applied again to the finished parts, so the chart gets levels (级别), from small to large.
+- Buying and selling are considered only where a part ends. The lessons name three kinds of such points.
+- The geometry is well defined up to a short list of gaps. The measure of strength is not, and no lesson proves that the method is profitable.
+
+What to read first:
+1. Section 001 gives the whole idea on one picture.
+2. Sections 003 and 006 hold the two ideas that everything else depends on, the center and the three points.
+3. Section 010 separates what is claimed from what is shown.
+
+### Sources and how they are cited
+The main source is the local copy of the lessons [1]. It lacks the lesson text of 86, 87, 90, 91, 93, 98 and 104 to 108, has another article in place of 103, opens 88 and 102 in the middle, and shortens 99. The author's own blog still holds these texts, except 87, an anecdote without theory [2].
+- `[1, L17:45]` means lesson 17, line 45 of the local file.
+- `R` in place of `L` means a comment or a reply by the author, which is weaker evidence.
+- `[2, W91:10]` means paragraph 10 of lesson 91 on the author's blog.
+
+Four words carry the weight of the evidence:
+- "Defines" marks a definition in the lessons.
+- "Argues" marks a statement given with some reasoning.
+- "Claims" marks a statement given without proof.
+- "This memo" marks our own inference or arithmetic.
+
+This memo describes a theory and gives no trading advice.
+
+## 001 — The Theory on One Chart
+A price chart is a long line of ups and downs with no obvious parts. Two people can look at the same chart and disagree about where a fall began, whether it is over, and which of the small moves matter. Chan theory tries to remove that disagreement with three ideas.
+
+1. **Build the parts by rule.** Bars are joined into strokes (笔) and strokes into segments (线段). A segment is the smallest piece that the rest of the theory uses.
+2. **Repeat one rule upward.** Where three pieces in a row share a price range, that shared range is a center (中枢), a zone where buyers and sellers keep meeting. A stretch built around centers is a movement type (走势类型). Finished movement types then act as the pieces for the next larger level (级别).
+3. **Act only where a part ends.** A place where a part ends, or where a center is left for good, is a buy or sell point (买卖点). Everywhere else there is nothing to do at that level.
+
+### One example, used in the whole memo
+Figure 2 shows a made-up price path. It falls from 100 to 52 and then rises to 88. Every corner of the line is the end of a segment. The prices have no unit, and the number of bars in each segment was chosen by us.
+
+![Price path from 100 down to 52 and up to 88, with two centers and the points marked](memoWX_036_ChanTheoryOverview/f02_one_chart.svg)
+
+**Figure 2.** The worked example. The fall has two centers, A and B. The three kinds of buy point come after it, at 52, 57 and 76.
+
+- The price falls from 100 to 80, then swings between 80 and 92. The zone shared by those swings is center A.
+- It drops from 92 to 66 and swings again between 66 and 76. That is center B, entirely below A. Two centers, one below the other, make a falling trend (趋势).
+- It drops once more, from 76 to 52. This last drop is weaker than the drop before it. The theory calls that divergence (背驰), and the low at 52 is the first kind of buy point.
+- The price rises to 70 and falls back to 57. The end of that first pullback is the second kind.
+- It rises to 80 and falls back only to 76, which is still above center B. The old center has been left upward, and 76 is the third kind.
+
+### The view behind it
+The author's view of the market is to classify, not to predict. He writes that nothing can be predicted, but that the possible forms can be listed with clear borders, and that the trader lets the market choose among them [1, L45:28].
+
+He also splits the theory into two parts [1, L72:35]. Morphology (形态学) is the geometry: strokes, segments, centers and movement types. Dynamics (动力学) is everything that compares strength, which includes divergence [1, L72:47]. He says that the geometry needs no assumption about the market, and that dynamics needs two [1, L72:39]. Trades must stand once they are made, and traders must not all make the same trade at the same moment [1, L30:27] [1, L30:35].
+
+This split matters later. The geometry can be checked like a drawing. The dynamics cannot, as long as strength has no exact measure.
+
+## 002 — From Bars to Segments
+A bar (K线) gives four prices, and the theory keeps only two of them, the high and the low [1, L62:28]. The aim of this section is a clean zigzag of segments (线段), built in three steps: fractals, strokes, segments.
+
+### Merging bars and finding fractals
+The problem with raw bars is that one bar often lies inside its neighbour, and such a pair has no direction. The lessons call this inclusion (包含关系) and define a merge [1, L62:38].
+- When the move is up, the merged bar takes the higher high and the higher low.
+- When the move is down, it takes the lower high and the lower low.
+- The direction comes from the bar before the pair [1, L65:37], and bars are merged one by one from left to right [1, L65:33].
+- One equal end is enough for inclusion [1, R75:80].
+
+Take four bars, written as [low, high]: [10, 14], [12, 18], [13, 16], [11, 15]. The third lies inside the second, and the second is higher than the first, so the direction is up and the pair becomes [13, 18]. With a downward direction it would have become [12, 16].
+
+Once no inclusion is left, three neighbouring bars can show a turn. A top fractal (顶分型) is three merged bars in which the middle one has both the highest high and the highest low. A bottom fractal (底分型) is the mirror image [1, L62:32]. The bars [10, 14], [13, 18], [11, 15] form a top fractal, and its top is 18. The word has nothing to do with the fractals of mathematics, which are 分形 in Chinese [1, L82:28].
+
+![Four raw bars, the merged bar, and the top fractal they form](memoWX_036_ChanTheoryOverview/f03_inclusion_fractal.svg)
+
+**Figure 3.** Inclusion and merging. Left, the four raw bars, with the third inside the second. Right, the three merged bars, which form a top fractal at 18.
+
+### Strokes
+A stroke (笔) joins a neighbouring top and bottom, and the moves between them are ignored [1, L62:36]. Two fractals that sit too close together would produce strokes from noise, so a minimum distance is needed. The lessons give two versions.
+- **Old stroke.** At least one merged bar between the two fractals belongs to neither of them [1, L77:49].
+- **New stroke.** The two fractals share no bar, and at least three original bars lie between the highest and the lowest bar [1, L81:117].
+
+Both stay in use. The author recommends the new one to readers, since bar counts differ less between software packages, and says he keeps the old one himself [1, R81:171].
+
+![The smallest old stroke and the smallest new stroke side by side](memoWX_036_ChanTheoryOverview/f04_stroke.svg)
+
+**Figure 4.** Two smallest strokes. Left, the old rule, with one free bar between the fractals. Right, a pair that passes only the new rule. It has no free bar, but three original bars lie between the extremes.
+
+If several tops follow each other, a higher later top replaces the earlier one [1, L77:65]. The author argues from these rules that the strokes of a given chart are unique [1, L77:59].
+
+### Segments and how they end
+A segment (线段) has at least three strokes, and its first three strokes must share a price range [1, L65:61]. The number of strokes is odd, so a segment that starts upward also ends upward [1, L77:73].
+
+A single stroke against the segment does not end it. Only another segment does [1, L64:39]. The exact test looks at the strokes that run against the segment, which form its feature sequence (特征序列) [1, L67:20]. In an upward segment these are the downward strokes. Each of them is treated like a bar, with a low and a high, and the sequence is searched for a top fractal. Two cases follow.
+- **Case 1, no gap.** The first two elements of the fractal overlap. The segment ends at the top [1, L67:30].
+- **Case 2, gap.** The first two elements do not overlap. The segment ends at the top only if the upward strokes after the top form a bottom fractal of their own [1, L67:34]. They are the feature sequence of a possible downward segment.
+
+Case 2 exists since a gap means that the turn against the old move is weak, and the lessons ask for a second sign before they call the old move over [1, L78:66].
+
+![Two small price paths showing case 1 without a gap and case 2 with a gap](memoWX_036_ChanTheoryOverview/f05_segment_end.svg)
+
+**Figure 5.** The two ways a segment ends. Left, case 1 ends at 22. Right, case 2 has a gap from 16 to 18 and ends at 24 only when the second sequence turns. The horizontal spacing is schematic.
+
+- Case 1 uses the strokes 10→18→14→22→16→20→12. The downward strokes are [14, 18], [16, 22] and [12, 20]. The first two overlap, the middle one is highest, and the segment ends at 22.
+- Case 2 uses 10→16→13→24→18→22→15→20→16→23. The first three downward strokes are [13, 16], [18, 24] and [15, 22], with a gap between 16 and 18. The upward strokes after 24 are [18, 22], [15, 20] and [16, 23], and the middle one is lowest. That second fractal confirms the end at 24.
+
+In practice a turning point is assumed first and then tested against the two cases. If neither holds, the old segment goes on [1, L71:50]. Two rules on merging complete the test. Bars of the sequence are not merged across the assumed turning point [1, L71:54], but the second sequence of case 2 is merged strictly [1, L78:66].
+
+The extreme price of a segment can lie inside it and not at its end. Before segments are used as pieces, each one is standardized, so that its low and its high sit at its two ends [1, L78:70]. The result is one broken line like the one in Figure 2.
+
+## 003 — The Center
+A center (中枢) is the price range shared by at least three consecutive movement types (走势类型) of the next lower level (级别) [1, L17:45]. At the lowest level the pieces are segments (线段) [1, L63:23], and we use segments in this section.
+
+The center is the idea the rest of the theory hangs on. It marks where price was held, and every later statement is about a piece entering it, staying around it or leaving it.
+
+### Its edges
+Three overlapping segments fix the center. The second one lies between the first and the third, so only the first and the third matter for the edges. The lessons call the segments that run in the direction in which the center formed the Z segments. The n-th one has the low $d_n$ and the high $g_n$ [1, L20:66]. The edges are
+
+$$ZD = \max(d_1, d_2), \qquad ZG = \min(g_1, g_2)$$
+
+and the center is the interval [ZD, ZG] [1, L20:68]. Two more numbers describe how far price has swung around it, taken over all Z segments, DD for the lowest low and GG for the highest high.
+
+Center B in the example has the segments 66→74, 74→68 and 68→76. The Z segments are the two upward ones, [66, 74] and [68, 76]. The letters are the book's own names. This gives ZD = 68, ZG = 74, DD = 66 and GG = 76. Center A, from 80→90→82→92, gives ZD = 82, ZG = 90, DD = 80 and GG = 92.
+
+![Center B with its three segments and the four levels ZD, ZG, DD, GG](memoWX_036_ChanTheoryOverview/f06_center_anatomy.svg)
+
+**Figure 6.** The parts of center B. The filled box is [68, 74]. The dashed lines at 66 and 76 mark the full swing. The entering segment 92→66 is drawn in grey and is not counted.
+
+Which segment comes first matters. In a fall we start counting with the first upward segment, so 92→66 belongs to the drop and not to the center. The lessons do not state this rule. We infer it from one count by the author [1, R102:332]. If the count started with 92→66, the edges of B would stay at 68 and 74, but GG would rise from 76 to 92.
+
+### What can happen next
+The interval [ZD, ZG] is fixed by the first three segments. After that, only three things can happen [1, L70:26].
+1. **Extension (延伸).** Later Z segments still touch [ZD, ZG], and the center goes on [1, L20:70].
+2. **New center (新生).** The price leaves, and a new center of the same size forms without touching the swing range of the old one [1, L20:36].
+3. **Expansion (扩展).** A second center forms, but its swing range touches that of the first. The two become part of one center of the next level [1, L20:72].
+
+![Three small paths: extension, a new center, and expansion](memoWX_036_ChanTheoryOverview/f07_center_futures.svg)
+
+**Figure 7.** Three futures of a center. The test between the second and the third compares the full swing ranges, not the boxes. The horizontal spacing is schematic, as it is in Figures 8 and 12.
+
+A center ends when one piece leaves it and the next piece, coming back, does not return inside [1, L18:64]. In the example the fall 76→58 leaves center B, the return 58→64 stops below 68, and B is finished.
+
+There is a second road to a larger center. An extension cannot grow without limit at one level. Six more pieces after the first three make nine, and nine pieces count as a center of the next level [1, L33:16]. They are grouped three by three, and each group is treated as one line with one low and one high [1, L57:44]. Different groupings can give different edges for the same chart, as the author shows in lesson 54 [1, L54:61] [1, L54:65].
+
+### Touching the edge
+A return that stops exactly at the edge needs a rule. Lesson 20 counts it as outside, since the low only has to be "not below ZG" [1, L20:74]. A worked case in lesson 54 counts it as still inside [1, L54:31]. We use the later reading, so a return must stay strictly outside to end the center.
+
+## 004 — Movement Types and Levels
+A center (中枢) alone does not say where price is going. The number of centers does. A movement type (走势类型) is a finished stretch of price, and there are two sorts.
+- A consolidation (盘整) contains exactly one center [1, L17:51].
+- A trend (趋势) contains two or more centers in one direction [1, L17:53]. A rising trend is called 上涨 and a falling one 下跌.
+
+The centers of a trend must be truly apart. Their full swing ranges may not touch at all [1, L20:36]. For a fall, the later GG must lie below the earlier DD [1, L20:72]. In the example GG of B is 76 and DD of A is 80, so the stretch from 100 to 52 is a falling trend.
+
+![A consolidation with one center, a falling trend with two, and a case where the swing ranges touch](memoWX_036_ChanTheoryOverview/f08_movement_types.svg)
+
+**Figure 8.** One center makes a consolidation, two separate centers make a trend, and two centers whose swing ranges touch make one larger center.
+
+The counting start from section 003 decides this result. With 92→66 counted into B, GG would be 92, the swing ranges would touch, and the same prices would give a larger center in place of a trend.
+
+A consolidation is not a sideways market. Price could fall from 10,000 to 0 and still be in one consolidation, as long as only one center lies on the way [1, L89:65].
+
+### Two principles and two theorems
+1. Every movement type must end (走势终完美) [1, L17:29], and then it turns into another type [1, L17:43].
+2. Every finished movement type contains at least one center [1, L17:59].
+3. Any movement can be divided into consolidations, rises and falls of one level [1, L17:63].
+4. Any movement type consists of at least three pieces of the next lower level [1, L17:65].
+
+The lessons argue the second from the fact that up, down and up again always share a price range at some level [1, L17:57]. The proofs of the two theorems are left to the reader [1, L17:67].
+
+### Levels by repetition
+The definitions look circular. Centers are made of movement types, and movement types are made of centers. The answer is the level (级别) [1, L35:14]. The smaller pieces are finished first, the larger ones are built from them, and the process starts at a lowest level that is defined separately. Lesson 84 writes this as two functions [1, L84:65].
+- $f_1(a_0) = a_1$ turns the raw start into the lowest center and movement type. Bars, fractals (分型), strokes (笔) and segments (线段) belong here.
+- $f_2(a_n) = a_{n+1}$ turns finished movement types of level n into centers and movement types of level n+1. It is the same at every step.
+
+The author says that $f_1$ can be replaced, as long as it gives one unique division of the chart [1, L84:63].
+
+![A staircase from bars to segments by f1, then repeated steps by f2](memoWX_036_ChanTheoryOverview/f09_levels.svg)
+
+**Figure 9.** How levels grow. The first stair is built once. Every later stair repeats the same rule, three overlapping finished pieces make one center.
+
+The levels have names like 1-minute, 5-minute and 30-minute [1, L63:23]. These are names for steps of the ladder and not statements about time. The chart on the screen is like a microscope, and the center is the thing seen through it [1, L63:21]. A movement could run for a hundred years without growing to a higher level [1, L84:71].
+
+All pieces in our example are segments, so A and B are centers of the lowest level.
+
+## 005 — Divergence
+A trend (趋势) must end at some point, and the geometry alone cannot say which new low is the last one. The theory adds a comparison of strength. Divergence (背驰) means that the last drop of a falling trend reaches a new low with less strength than the drop before it.
+
+### The structure comes first
+The lessons write a finished trend with two centers as a + A + b + B + c. Capital letters are centers (中枢), small letters are the moves that connect them, and the plus sign means one after the other. In the example a is 100→80, b is 92→66, and c is 76→58→64→52. Before any strength is compared, four conditions must hold.
+1. A and B are centers of the same level (级别), so the whole is a trend [1, L37:18].
+2. c contains a third-kind point of B, which means that B has really been left [1, L37:20].
+3. b is not of a higher level than c [1, L37:20].
+4. c makes a new extreme, a new low in a fall [1, L37:22].
+
+All four hold here. The return to 64 stays below the edge of B at 68, and 52 is below 66.
+
+### Comparing strength
+The lessons compare b and c with an indicator called MACD, the moving average convergence/divergence. It is built from two smoothed averages of the closing price, a fast one over 12 bars and a slow one over 26. DIF is the fast average minus the slow one. DEA is a 9-bar smoothing of DIF. The histogram is DIF minus DEA, drawn as bars above and below zero. A strong fall pulls DIF down fast and leaves a large area of histogram bars below zero.
+
+The main test compares that area for b and for c [1, L24:24]. The height of the histogram and the depth of DIF are also named as signs [1, L25:34]. Each value below is taken only from the bars inside the move.
+
+| Measure below zero | Move b, 92→66 | Move c, 76→52 | c weaker |
+|---|---|---|---|
+| Histogram area | 8.07 | 7.88 | yes, by about 2% |
+| Greatest histogram height | 2.03 | 1.02 | yes, by about half |
+| Lowest DIF | −4.69 | −4.14 | yes |
+
+![Price with moves b and c marked, and the MACD histogram below](memoWX_036_ChanTheoryOverview/f10_divergence_macd.svg)
+
+**Figure 10.** Divergence in the example. Move c reaches a lower price than b, with a smaller histogram area and half the height.
+
+The averages react late. DIF goes on falling for two bars after b has ended, to −5.25, and the histogram stays below zero for six more bars. A rule for where the measurement stops is therefore part of the test, and the lessons do not give one. The area test also passes only just. With averages of 24 and 52 bars in place of 12 and 26, the area becomes 3.80 for b and 4.91 for c, and the test fails on the same prices. The bar counts are our own choice, so these values show how the test works and prove nothing about markets.
+
+The author calls MACD an aid that is convenient but not exact [1, L24:14]. The order of work is fixed: centers first, then the two moves to compare, and the indicator last [1, L50:20]. We found no exact measure of strength in any lesson.
+
+The same comparison can be made around one single center. A move that leaves the center with less strength than an earlier one tends to fall back into it. This weaker form is called consolidation divergence (盘整背驰) [1, L27:16].
+
+### Narrowing the point
+Divergence of a large move says only that the end lies somewhere in c. Interval nesting (区间套) narrows it. Inside c, the theory looks for the last weaker move of the next lower level, then inside that one again, down to the lowest level [1, L27:42]. The number of levels is limited, so the result is a small range and never one exact point [1, L27:46].
+
+Lesson 61 carries this through on an index chart with numbered turning points [1, L61:40] [1, L61:44].
+1. The rise from point 65 is weaker than the rise from 55 to 60.
+2. Inside it, the rise from 69 is weaker than the one from 65 to 66.
+3. Inside that, the rise from 71 is weaker than the one from 69 to 70.
+4. Inside the rise from 71, its own last push is weaker again.
+
+All four end at point 72, and the author takes that as the exact divergence point [1, L61:46].
+
+![Four nested brackets that start at points 65, 69, 71 and inside 71 and all end at point 72](memoWX_036_ChanTheoryOverview/f11_nesting.svg)
+
+**Figure 11.** Interval nesting in lesson 61. Each bracket is the weaker last move inside the one above it. All four close at point 72.
+
+In our example one more step is possible. Inside c, the leg 64→52 has a histogram area of 1.52 against 3.96 for the leg 76→58. Below the lowest level this is only a likeness of divergence, which the lessons call 类背驰 [1, L65:107].
+
+## 006 — The Three Kinds of Buy and Sell Point
+The parts are now defined, and their ends can be named. The theory has three kinds of buy and sell point (买卖点). We describe the buy side in a fall that turns up, and the sell side is the mirror image.
+
+| Kind | Where it is | In the example |
+|---|---|---|
+| First (第一类) | at the divergence (背驰) that ends a falling trend (趋势) [1, L101:22] | 52 |
+| Second (第二类) | at the end of the first pullback after the first kind [1, L101:24] | 57 |
+| Third (第三类) | at the end of the first return that stays outside the center (中枢) after price has left it [1, L20:74] | 76 |
+
+Each kind answers a different question. The first says that the old trend has run out of strength. The second gives a second chance, and it also serves when the first kind never appeared. The third says that a center is finished.
+
+### The third kind in detail
+- One piece of the next lower level must leave the center, and one piece must return [1, L58:36].
+- Only the first return counts [1, L20:76].
+- The test uses the nearest center of that level [1, L58:36].
+- What follows is either a new center further on or a larger center, and the point alone does not say which [1, L21:30].
+
+In the example the rise 57→80 leaves upward, and the pullback 80→76 stays above 74, the upper edge of B. On the way down there were two third-kind sell points, at 74 for center A and at 64 for center B.
+
+### The second kind has three cases
+Lesson 101 separates the cases by strength.
+- **Strongest.** The first rise goes straight through the last center, and the pullback stays above it. The second and the third kind are then one and the same point [1, L101:30].
+- **General.** The three points rise one after the other, as 52, 57 and 76 do [1, L101:40].
+- **Weakest.** The pullback goes below the first point. This is allowed, and the pullback then normally shows consolidation divergence (盘整背驰) [1, L101:34].
+
+![Three paths after the low at 52: general, strongest and weakest case of the second-kind point](memoWX_036_ChanTheoryOverview/f12_three_points.svg)
+
+**Figure 12.** The three kinds of buy point and the three cases of the second kind. Left, the worked example. Middle, the second and third kind fall together at 76. Right, the second point at 49 lies below the first at 52.
+
+The first and the third kind can never be the same point, since one lies below the center and the other above it [1, L21:40].
+
+### One kind underneath
+The author says that all three kinds are first-kind points, only at different levels (级别) [1, L53:28]. The pullback from 70 to 57 is itself a small fall, and its end is a first-kind point of some lower level. Three names are kept so that a trader can stay on one level and still see all the turns.
+
+He also claims that the list is complete. Every point from which the market must yield a profit is one of the three [1, L21:52], and every rise and every fall begins and ends at one of them [1, L21:56]. The support is a list of cases. Section 010 comes back to it.
+
+## 007 — After a Turn
+A first-kind point, the end of a trend (趋势) by divergence (背驰), says that the old movement is over. It does not say what comes next, and the lessons are more careful here than their tone suggests.
+
+### What a divergence leads to
+Lesson 29 states three outcomes for a trend that ends by divergence [1, L29:35]:
+1. the last center (中枢) grows into a larger one;
+2. a consolidation (盘整) of a higher level follows;
+3. a trend in the opposite direction follows, of the same or a higher level.
+
+What is argued to be certain is much less, namely a minimum return. After a fall, the rebound must at least reach DD, the lowest point of the swings around the last center [1, L29:41]. Although some lessons say more loosely that price returns "into" the last center, a later comment again names its swing range as the minimum [1, R88:170], and that reading is used here.
+
+The argument can be followed with the example. The last center is B, and its DD is 66. Suppose that the rebound from 52 had stopped at 63. The moves 58→64, 64→52 and 52→63 would then share the range 58 to 63, with a highest point of 64. This would be a third center, entirely below B, so B would not have been the last center, as was assumed. A rebound to 70 raises no such difficulty.
+
+![Two panels: the rebound reaches 70, or stops at 63 and leaves a third center](memoWX_036_ChanTheoryOverview/f13_minimum_return.svg)
+
+**Figure 13.** Why the rebound must reach the last center's range. Left, it passes 66. Right, it stops at 63, and a third separate center appears.
+
+It should be noted that the argument begins with "B is the last center". While the chart is still running, that is exactly what is not known.
+
+### The stage in between
+Between the end of the old movement and the clear start of a new one there is an undecided stage. The author names it 中阴, a Buddhist word for the state between death and rebirth, and it is called the in-between stage here [2, W88:4]. It always takes the form of an oscillation around some part of the old movement [1, L88:50].
+- Lesson 99 claims that a finished movement is always followed by a center at least one level (级别) higher [1, L99:41].
+- The stage ends at a third-kind point, where the shape of the new movement is first established [1, L88:28].
+- The outcome is open. The new movement may reverse the old one or continue it [1, L88:54].
+
+In the example the swings after 52 join center B to the center from 58 to 64, whose highest point of 70 reaches into the range of B. The larger center therefore consists partly of the old fall and partly of the rebound. The stage runs from 52 to the third-kind point at 76, and lesson 108 defines a bottom as just this interval [2, W108:1]. A bottom is thus known only when it is complete (Figure 14).
+
+![The stage between the first and the third kind of point, with center B and the center after it](memoWX_036_ChanTheoryOverview/f14_in_between.svg)
+
+**Figure 14.** The stage in between. It is the shaded part, from 52 to 76. The swings after 52 reach back into the range of center B, and only the third-kind point at 76 ends the stage.
+
+Where the larger center lies is taken as a sign of health. If it stays at the last center of the old movement, the old direction is still healthy. If it reaches back to the center before that, the old direction is in danger [1, L99:43] [1, L99:45].
+
+### Watching an oscillation
+Lesson 92 offers a simple monitor. Each swing has a midpoint, $m_n = (d_n + g_n)/2$, and the center has the midpoint $m = (ZD + ZG)/2$. Swings with $m_n$ above $m$ count as strong and those below as weak [1, L92:36].
+
+| Swing around B, with m = 71 | Midpoint | Against [68, 74] |
+|---|---|---|
+| 66→74 | 70 | inside |
+| 74→68 | 71 | inside |
+| 68→76 | 72 | inside |
+| 76→58 | 67 | below |
+| 58→64 | 61 | below; 64 is the third-kind sell point |
+| 80→76 | 78 | above; 76 is the third-kind buy point |
+
+At a third-kind point the whole swing lies outside the center, and its midpoint must then lie outside as well, although the converse does not hold [1, L92:42]. The swing 76→58 has its midpoint below 68, yet it starts above the center and crosses all of it. The monitor may therefore warn, but it cannot confirm.
+
+### When no divergence appears
+A large movement sometimes turns without any divergence of its own level, after a divergence on a much smaller one. This is called small-to-large turning (小转大). Lesson 44 gives only a necessary condition, an opposite third-kind point at the last center of the next lower level [1, L44:28], and says plainly that no sufficient condition exists [1, L44:34]. The remedy offered is the second-kind point, since no first-kind point of that level exists in such a case [1, L53:30].
+
+## 008 — One Chart, Several Readings
+The same chart can often be divided in more than one legal way. The lessons accept this and try to limit it.
+
+### Regrouping
+Pieces can be joined in different groups, as long as their order in time stays the same. The author compares this with the associative law, (A + B) + C = A + (B + C), and adds that the pieces cannot be swapped [1, L35:24]. Several readings (多义性) are views of one chart under exact rules. They are not a license to divide at will [1, L37:18].
+
+The worked example has two such readings.
+- **First reading.** The path 100→52 is a finished falling trend (趋势), and a new movement starts at 52.
+- **Second reading.** The path 100→66 is finished. Center (中枢) B and everything after it belong to one growing larger center.
+
+![The same path divided in two ways, at 52 and at 66](memoWX_036_ChanTheoryOverview/f15_two_readings.svg)
+
+**Figure 15.** Two readings of the same prices. The upper brackets divide the chart at 52, the lower ones at 66.
+
+Lesson 43 treats a case of this shape in the same two ways [1, L43:46]. A later center that overlaps the last one joins it in a larger center, but a person who stays on the small level divides the chart at the divergence (背驰) point. Where a general rule is needed, lesson 99 gives a priority: secure the center first, then give the connecting moves the most complete shape [1, L99:37].
+
+### One level at a time
+Same-level decomposition (同级别分解) removes the choice. One level (级别) is fixed, the whole chart is cut into movement types (走势类型) of that level, and nothing above it is considered [1, L38:28]. Extension is not used. Six pieces are then two consolidations (盘整) in a row and not one extended center [1, L38:24]. The author claims that this division is unique and mechanical [1, L38:20].
+
+### Several levels at once
+The opposite approach looks at three levels together and lists the possible next change on each. Lesson 100 does this for the Shanghai index in February 2008 [1, L100:35] [1, L100:45].
+
+| Level | State at that time | What could change it |
+|---|---|---|
+| 30-minute | swinging around the last center | a third-kind sell point of that center |
+| 5-minute | leaving its first center downward | a return that fails, or one that gets back in |
+| 1-minute | a fall already formed | a divergence that ends it |
+
+The smallest level must change first. The list is complete, so every outcome has a prepared answer, and no forecast is needed [1, L100:31].
+
+### A simpler code for one chart
+Lesson 91 describes any chart, at any time, with two numbers [2, W91:10]. The first is the direction of the current stroke (笔), 1 for up and −1 for down. The second is 1 while the stroke is extending and 0 while a fractal (分型) is forming at its end.
+
+| State | Meaning | Can be followed by |
+|---|---|---|
+| (1, 1) | upward stroke extending | (1, 0) |
+| (1, 0) | top fractal forming | (1, 1) or (−1, 1) |
+| (−1, 1) | downward stroke extending | (−1, 0) |
+| (−1, 0) | bottom fractal forming | (−1, 1) or (1, 1) |
+
+![The four states of a stroke and the links between them](memoWX_036_ChanTheoryOverview/f16_states.svg)
+
+**Figure 16.** The four states. From an extending stroke there is one way on. From a forming fractal there are two.
+
+Only the states with a 0 leave a choice [2, W91:12]. Three chart periods together give 4 × 4 × 4 = 64 combined states [2, W91:21].
+
+## 009 — How the Author Uses It
+This section reports the author's own rules. They are not advice, and this memo has not tested them.
+
+**Choose one level.** The chart is given, but the level (级别) at which a person works is a choice [1, L35:28]. Smaller levels offer more turns. Trading costs, delays and settlement rules set a lower limit [1, L35:30].
+
+**Act at points only.** Buy at buy points and sell at sell points (买点买、卖点卖) [1, L41:15]. Between them, hold or stay out.
+
+**Use the position against the last center.** Lesson 49 sorts every moment into five cases.
+
+| Price is | Third-kind point so far | What the author does |
+|---|---|---|
+| inside the center (中枢) | – | usually nothing [1, L49:36] |
+| below | no sell point yet | compares strength with an earlier drop and looks for a buy point [1, L49:38] |
+| below | sell point has appeared | stays out until a new structure is complete [1, L49:42] |
+| above | no buy point yet | waits [1, L49:44] |
+| above | buy point has appeared | may enter near it; waits once a weaker push shows [1, L49:44] |
+
+**Treat the two situations differently.** Profit comes either from a center that moves or from swings around a center that stays [1, L73:19]. While the center moves up, the author holds the full position. While price swings, he holds less above the center and more below it, and stops buying back after a third-kind sell point [1, L49:54].
+
+**Set the exit before the entry.** The conditions for leaving are part of the plan [1, L94:40]. A position is closed when the reason for it has failed, whatever the profit or loss at that moment [1, L13:18].
+
+**Protect the capital.** The money must be free of time pressure, with nothing borrowed [1, L31:16] [1, L26:72]. The author first brings the cost of a position down to zero, and only then tries to gain more shares [1, L31:22]. This memo adds a caution: a cost of zero is bookkeeping about the past, and it does not change the risk of the shares that are still held.
+
+**Be mechanical about the list.** Lesson 105 calls this mechanical operation. Any rule for sorting the cases will do, as long as the list is complete [2, W105:4]. It means that each case has an answer prepared in advance. It does not mean an automatic signal.
+
+### Side tools
+Some lessons add simple aids. They are not needed for the construction in sections 002 to 006, and the author presents them as helpers.
+
+| Tool | What it does | What is not given |
+|---|---|---|
+| Classes of a trading day [1, L46:25] | Sorts a day by its eight 30-minute bars into days with one, two or no overlap zones | Whether one bar may belong to two zones |
+| Narrowing Bollinger bands [2, W90:8] | Hints that an in-between stage is ending; a 5-minute stage is read on the 30-minute bands | Band settings and a measure of "narrow" |
+| MACD zero line [2, W103:7] | A filter for beginners: stay away while both MACD lines are below zero | – |
+| Classes by moving averages [2, W106:14] | Sorts stocks into nine classes by the shortest of eight averages (5, 13, 21, 34, 55, 89, 144, 233) that a rebound has not yet conquered | What exactly counts as "conquered" |
+| Sector strength index [2, W106:20] | The mean class number of the stocks in a sector, from 1 to 9 | Weights of the stocks |
+| Handling a rebound [2, W107:10] | A rebound of one level is worked in the rhythm of the level below | – |
+
+The sector index compares where stocks stand. It is not the missing measure of strength in a divergence (背驰).
+
+## 010 — What Is Claimed and What Is Shown
+The lessons speak with great certainty. The theory is called a complete mathematical axiom system [1, L30:41] and the three kinds of points "100% safe" [1, L21:18]. There is little doubt that the construction is more exact than most chart reading. How much of the certainty is actually carried by an argument is a separate question, and the answer differs from one statement to the next.
+
+| Statement | Where | Support in the lessons |
+|---|---|---|
+| The strokes (笔) of a chart are unique | [1, L77:51] | argued, if the set of valid fractals (分型) is fixed |
+| The segments (线段) are unique | [1, L77:99] | "not hard to prove"; no proof |
+| Any movement has exactly one division | [1, L101:54] | claimed |
+| Every movement type (走势类型) must end | [1, L17:29] | taken as a principle, without a time limit |
+| Three kinds of points are complete | [1, L21:52] | argued by cases |
+| Every divergence (背驰) makes a buy or sell point | [1, L24:18] | proof postponed [1, L24:20]; none found later |
+| Price returns to the last center (中枢) | [1, L29:41] | outline of a proof, if the center was the last |
+| A larger center follows every finished movement | [1, L99:41] | claimed, with one example |
+
+No test on data was found in the lessons. Where success rates are quoted, the cases behind them are not given, and such rates are therefore left out here.
+
+### Certainty moves into the premise
+Most of the strong statements are conditional. If the fall is finished, then the rebound reaches a known price. The second half may well be sound, but a person at the screen needs the first half, and the theory hands that back to judgment. The author says so himself: the technique is exact, and the question is whether the operator judges correctly [1, L24:42].
+
+Two live cases show how this works.
+
+**The index at 2245, August 2007.** The author wrote that, as long as the correcting stroke did not fall below 2245, a structure like a third-kind buy point would form on the monthly chart [1, L69:45]. A note by the editor of the local copy records that the index later fell to 1664 [1, L69:47]. The sentence was conditional and the condition failed, so the statement itself is not refuted. It did not protect anyone who read it as an expectation, either.
+
+**The index at 2990, July 2008.** The author wrote that, once the fall from 6124 was finally finished, the theory guaranteed a rebound above 2990 [1, R105:599]. He allowed in general for a third large center [1, R105:597]. He still judged that the fall then running was the last one, and a bracket in the local copy, perhaps his own, puts this at 99% rather than 100% [1, R105:609]. The editor records that the index did not get back to 2990 and that a third center formed [1, R105:599]. Again the theorem survives, whereas the judgment that its condition held appears to have been wrong.
+
+It is argued here that this is the normal situation and not an accident. A statement that can never fail, whatever the chart does, places all of the risk in the premise.
+
+### Geometry says nothing about profit
+The author writes that the geometric part needs no condition at all, and that even one person trading alone with himself could not escape it [1, L72:39]. This is a strong point in favor of the geometry as a description. It is also a limit. If a division fits every possible price path, then the fact that it fits cannot tell us anything about which path comes next. Any claim about profit has to come from dynamics (动力学), and there the measure of strength is not defined exactly.
+
+Statements that something "must eventually" happen have a similar weakness. A third-kind point will appear if the time is long enough [1, L54:67], yet an extension may go on without end [1, L18:40]. With no time limit, no finite chart can contradict either sentence.
+
+None of this shows that the method is useless. It shows what would be needed to judge it: a fixed choice for every open rule, a numerical definition of strength, a record of each signal at the moment it became known, and results that include costs.
+
+## 011 — How the Book Changed Its Own Rules
+The lessons were written over about two years, and they correct themselves as they go. A reader who takes a definition from an early lesson may therefore hold a rule that the author later replaced. Figure 17 shows the main turns, and the table lists the versions used in this memo.
+
+![Timeline of the lessons with the five main changes](memoWX_036_ChanTheoryOverview/f17_timeline.svg)
+
+**Figure 17.** The main changes along the 108 lessons. The largest are lesson 17, where the center replaces moving averages, and lessons 62 to 67, where exact segments replace overlapping bars.
+
+| Topic | Earlier version | Version used here |
+|---|---|---|
+| Rise and fall | last two highs and lows [1, L15:32] | number and direction of centers (中枢) [1, L17:53] |
+| Lowest center | three overlapping bars [1, L17:47] | three overlapping segments (线段) [1, L63:23] |
+| End of a segment | any three overlapping strokes break it [1, L65:63] | feature sequence (特征序列) with two cases [1, L67:40] |
+| Smallest stroke (笔) | one free merged bar [1, L77:49] | both versions allowed [1, R81:171] |
+| Touching the edge of a center | counts as outside [1, L20:74] | counts as inside [1, L54:31] |
+| Strength in a divergence (背驰) | area between two averages [1, L15:50] | structure first, MACD as an aid [1, L37:18] [1, L50:20] |
+| Second point below the first | not settled in the early lessons | one of three named cases [1, L101:34] |
+| After a divergence | three outcomes [1, L29:35] | the same, with a larger center first [1, L99:41] |
+| Start of the recursion | one function and a free start [1, R65:189] | two functions, f1 and f2 [1, L84:65] |
+
+Two of the changes deserve a comment.
+- The segment rule is the clearest gain. Before lesson 67 the end of a segment was partly a matter of judgment, and the author says himself that the earlier wording was not strict [1, L72:77].
+- The phrase 走势必完美 keeps its name and changes its meaning. In lesson 17 it says that every movement type (走势类型) must end. In lesson 101 it says that every movement has exactly one division [1, L101:54]. These are different claims, and support for one is not support for the other.
+
+On the whole the geometry became sharper with time, while the comparison of strength did not. Lesson 104 announces a treatment of energy and structure, but it contains no rule, and the continuation it promises does not appear among the remaining lessons [2, W104:9].
+
+## 012 — What TDS Has Built
+TDS, the repository that holds this memo, turns part of the theory into code. The state below comes from memo 035, a reading of the repository on 2026-12-09 at commit 6a3ba99 [3]. It was not checked again for this memo. WX and KWX are the prefixes of the two memo series.
+
+| Concept | Rule memo | Code | State on 2026-12-09 |
+|---|---|---|---|
+| Merged bar (包含) | WX 015 [4] | `merged_kline.py` | implemented |
+| Fractal (分型) | WX 019 [5] | `fenxing.py` | implemented |
+| Stroke (笔) | WX 029 [6] | `bi.py` | implemented, strong and weak mode |
+| Segment (线段) | WX 030 [7] | `_xianduan_events.py`, `_xianduan_select.py` | implemented, costly on long inputs |
+| Center (中枢) | WX 022 [8] | `_zhongshu_scan.py` | implemented for the lowest level (级别) only |
+| Movement type (走势类型) | WX 023 [9] | none | memo only |
+| Divergence (背驰) | WX 024 [10], KWX 012 [11] | none | memo only |
+| Buy and sell points (买卖点) | WX 025 [12], KWX 013 [13] | none | memo only |
+| Interval nesting (区间套) | KWX 014 [14] | none | memo only |
+
+Four points matter when the code is compared with the sections above.
+- The code divides a fixed set of bars, all at once. It does not update bar by bar, and it makes no promise about what a live chart will show later [3].
+- The strong stroke mode keeps the old distance rule. The weak mode is a project choice and not the author's new stroke [6].
+- The definition sections of WX 023 and WX 025 were still empty when this memo was written. KWX 012 and KWX 013 hold definitions of divergence and of the three points.
+- The center rule is the strict one, so a return that touches the edge counts as inside. Three segments that share a single price also make a center, with zero height [8].
+
+On one 15-minute sample of 10,060 bars, memo 035 reports 6,200 merged bars, 3,027 fractals, 480 strokes, 53 segments and 8 centers with the strong settings [3]. Eight centers leave very little to build higher levels from, so work on levels will need longer data.
+
+## 013 — Open Questions for the Specification
+Code needs one answer where the lessons leave two or none. The list holds the questions that change a result.
+
+1. **Where does the count of a center (中枢) start?** The worked example is a trend if the entering segment is left out, and a larger center if it is counted. WX 022 takes the earliest three overlapping segments [8], and this memo leaves the entering segment out.
+2. **Which prices enter DD and GG?** Segment ends, standardized ends or every bar can give different values. DD and GG decide between a trend (趋势) and a larger center.
+3. **What are the edges of a larger center?** Two legal groupings can give two intervals, and with them different third-kind points.
+4. **What is strength?** Area, height and DIF can disagree, and the result can change with the averages, as section 005 shows. A specification must name one measure and its settings.
+5. **How many lower centers must move c contain?** Lesson 37 says at least two [1, L37:24], and lesson 44 says at least one [1, L44:22].
+6. **When is a point known?** A third-kind point is confirmed only when the return has ended. Code should store the price and time of the point and, separately, the time at which it was confirmed.
+7. **Which stroke (笔) is official?** The old and the new rule give different strokes, and every later object inherits the difference.
+8. **How large must a price gap be to count as a segment (线段)?** Lesson 64 treats a sudden gap against the move as a full segment, without a threshold [1, L64:39].
+9. **Where does a division start?** Uniqueness holds for a given start, and the lessons say little more than to begin at a recent high or low [1, L78:36].
+10. **In which direction are the first two bars of a chart merged?** The lessons compare with the bar before, and here there is none.
+
+Questions 1, 2 and 3 come first. They decide what counts as a trend, and divergence (背驰) and all three kinds of points are defined on top of it.
+
+## Terms
+| English | Chinese | Pinyin | Meaning |
+|---|---|---|---|
+| merged bar | 包含处理后的K线 | bāohán chǔlǐ hòu de K xiàn | bar left after neighbours that contain each other are joined |
+| inclusion | 包含关系 | bāohán guānxì | one bar lies within the price range of its neighbour |
+| fractal | 分型 | fēnxíng | three merged bars that show a local top or bottom |
+| stroke | 笔 | bǐ | line between a neighbouring top and bottom |
+| segment | 线段 | xiànduàn | at least three overlapping strokes; smallest piece for centers |
+| feature sequence | 特征序列 | tèzhēng xùliè | strokes that run against a segment |
+| center | 中枢 | zhōngshū | price range shared by three consecutive pieces |
+| extension, new center, expansion | 延伸、新生、扩展 | yánshēn, xīnshēng, kuòzhǎn | three futures of a center |
+| movement type | 走势类型 | zǒushì lèixíng | finished stretch, a trend or a consolidation |
+| trend | 趋势 | qūshì | two or more separate centers in one direction |
+| rise, fall | 上涨、下跌 | shàngzhǎng, xiàdiē | upward trend, downward trend |
+| consolidation | 盘整 | pánzhěng | movement type with one center |
+| level | 级别 | jíbié | step in the repeated construction, not a length of time |
+| divergence | 背驰 | bèichí | a new extreme reached with less strength |
+| consolidation divergence | 盘整背驰 | pánzhěng bèichí | the same comparison around one center |
+| interval nesting | 区间套 | qūjiān tào | search for the end of a move inside smaller and smaller moves |
+| buy and sell points, three kinds | 第一、二、三类买卖点 | dì yī, èr, sān lèi mǎimài diǎn | end of a trend, end of the first pullback, first return that stays outside |
+| in-between stage | 中阴 | zhōngyīn | undecided stretch after a turn |
+| small-to-large turning | 小转大 | xiǎo zhuǎn dà | large turn started by a divergence of a smaller level |
+| same-level decomposition | 同级别分解 | tóng jíbié fēnjiě | division of a chart at one fixed level |
+| several readings | 多义性 | duōyìxìng | more than one legal division of the same chart |
+| morphology, dynamics | 形态学、动力学 | xíngtàixué, dònglìxué | the geometry, and the comparison of strength |
+
+## References
+1. 缠中说禅. 《教你炒股票》, lessons 1–108, local copy with editor's notes. [references/chan_theory/](../../references/chan_theory/)
+2. 缠中说禅. Lessons missing or incomplete in the local copy, author's blog, 2007–2008. Accessed December 16, 2026. Lessons [86](https://blog.sina.com.cn/s/blog_486e105c01000e7a.html), [88](https://blog.sina.com.cn/s/blog_486e105c01000edy.html), [90](https://blog.sina.com.cn/s/blog_486e105c01000eor.html), [91](https://blog.sina.com.cn/s/blog_486e105c01007wc1.html), [93](https://blog.sina.com.cn/s/blog_486e105c0100869y.html), [98](https://blog.sina.com.cn/s/blog_486e105c01008c13.html), [99](https://blog.sina.com.cn/s/blog_486e105c01008gz2.html), [102](https://blog.sina.com.cn/s/blog_486e105c01008lt8.html), [103](https://blog.sina.com.cn/s/blog_486e105c01008pri.html), [104](https://blog.sina.com.cn/s/blog_486e105c01008rxy.html), [105](https://blog.sina.com.cn/s/blog_486e105c01008xip.html), [106](https://blog.sina.com.cn/s/blog_486e105c01009tb9.html), [107](https://blog.sina.com.cn/s/blog_486e105c0100a847.html), [108](https://blog.sina.com.cn/s/blog_486e105c0100abkx.html). Lesson 87 is available only in an [archive copy](https://chzhshch.blog/stocks/087).
+3. [memoWX_035_repoScanLearnings.md](memoWX_035_repoScanLearnings.md)
+4. [memoWX_015_Chan_mergedkline.md](memoWX_015_Chan_mergedkline.md)
+5. [memoWX_019_Chan_fenxing.md](memoWX_019_Chan_fenxing.md)
+6. [memoWX_029_Chan_bi.md](memoWX_029_Chan_bi.md)
+7. [memoWX_030_Chan_xianduan.md](memoWX_030_Chan_xianduan.md)
+8. [memoWX_022_Chan_zhongshu.md](memoWX_022_Chan_zhongshu.md)
+9. [memoWX_023_Chan_zoushi.md](memoWX_023_Chan_zoushi.md)
+10. [memoWX_024_Chan_beichi.md](memoWX_024_Chan_beichi.md)
+11. [memoKWX_012_Chan_beichi.md](memoKWX_012_Chan_beichi.md)
+12. [memoWX_025_Chan_buysellpoint.md](memoWX_025_Chan_buysellpoint.md)
+13. [memoKWX_013_Chan_buysellpoint.md](memoKWX_013_Chan_buysellpoint.md)
+14. [memoKWX_014_Chan_intervalNesting.md](memoKWX_014_Chan_intervalNesting.md)
