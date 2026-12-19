@@ -1,0 +1,11 @@
+ex1 022 on s1.. (original start): [(1, 5, 15, 20), (7, None, -3, 2)]
+ex2 Zn: C1 gn [18, 16, 30] dn [12, 13, 15] GG1 30 DD1 12
+ex2 Zn: C2 gn [35, 26] dn [20, 21] GG2 35 DD2 20
+ex2 ZG1=min(g1,g2)= 16 ZD1= 13  ZG2= 26 ZD2= 21
+ex4 base   : [(0, 6, 15, 18), (7, None, 21, 24)]
+ex4 strict(touch closes): [(0, 4, 15, 18), (5, None, 21, 22)]
+ex5 window 0 core [10, 10]
+ex5 window 1 core [6, 10]
+ex5 window 2 core [6, 8]
+ex3 members 0 .. 13 count 14 ; 9th member counted from s1 is s9; from s0 is s8
+ex3 per-member contact with [15,20]: [(0, True), (1, True), (2, True), (3, True), (4, True), (5, True), (6, True), (7, True), (8, True), (9, True), (10, True), (11, True), (12, True), (13, True)]
