@@ -41,6 +41,7 @@ WX and KWX use separate three-digit sequences. Keep assigned numbers stable.
 | WX 035 | [Repository scan learnings](memoWX_035_repoScanLearnings.md) |
 | WX 036 | [Chan theory overview](memoWX_036_ChanTheoryOverview.md) ([PDF](memoWX_036_ChanTheoryOverview.pdf)); [Chinese edition](memoWX_036_ChanTheoryOverview_CN.md) ([PDF](memoWX_036_ChanTheoryOverview_CN.pdf)) |
 | WX 037 | [缠论三类买卖点回测](memoWX_037_ChanBacktest.md) ([PDF](memoWX_037_ChanBacktest.pdf), [逐笔窗口图](memoWX_037_ChanBacktest/memoWX_037_windows.pdf)) |
+| WX 038 | [中枢定义差异分析：memo022 与缠论原文](memoWX_038_zhongshuGapAnalysis.md) ([PDF](memoWX_038_zhongshuGapAnalysis.pdf)) |
 | KWX 001 | [cc project folder structure](memoKWX_001_文件夹结构.md) |
 | KWX 002 | [Guide to WX001–018](memoKWX_002_memoWX001-018导读.md) |
 | KWX 003 | [TDS synchronization and Chinese localization](memoKWX_003_sync_en2cn.md) |
