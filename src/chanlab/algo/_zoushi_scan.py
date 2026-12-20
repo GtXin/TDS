@@ -82,8 +82,9 @@ def outer_range(
     if members is not Members.WITH_TERMINAL and center.terminal is not None:
         stop = center.terminal
     chosen = segments[first:stop]
-    if not chosen:  # INNER on a three-segment center keeps at least the core
-        return Outer(index, first, stop, center.low, center.high, open_center)
+    # memo022 guarantees e >= s+2 and an open center has N >= s+3, so every
+    # policy keeps at least one segment.
+    assert chosen, "memo022 center with fewer member segments than expected"
     return Outer(
         index,
         first,

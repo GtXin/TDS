@@ -91,8 +91,11 @@ def draw(ax, segments, title, members=Members.BEFORE_TERMINAL, numbers=False):
         f"{title}    相邻关系: {rel}" if numbers else title,
         fontsize=9,
         loc="left",
-        pad=22,
+        pad=34 if numbers else 22,
     )
+    if numbers:
+        low, high = ax.get_ylim()
+        ax.set_ylim(low, high + 0.18 * (high - low))
     ax.tick_params(labelsize=7)
     return res
 

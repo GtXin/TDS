@@ -63,7 +63,7 @@ def summarize(result: Any) -> dict[str, Any]:
 def stability(segments: tuple[Segment, ...]) -> dict[str, int]:
     """Do completed trend types of a prefix survive unchanged in the full run?"""
     full = scan_zoushi(segments, scan_zhongshus(segments).centers)
-    final = {(z.kind, z.first_segment, z.stop_segment) for z in full.zoushi}
+    final = {(z.kind, z.centers, z.first_segment, z.stop_segment) for z in full.zoushi}
     checked = revised = 0
     for count in range(len(segments) + 1):
         part = segments[:count]
@@ -72,7 +72,12 @@ def stability(segments: tuple[Segment, ...]) -> dict[str, int]:
         for z in res.zoushi:
             if z.completed:
                 checked += 1
-                revised += (z.kind, z.first_segment, z.stop_segment) not in final
+                revised += (
+                    z.kind,
+                    z.centers,
+                    z.first_segment,
+                    z.stop_segment,
+                ) not in final
     return {
         "prefixes": len(segments) + 1,
         "completed_checked": checked,

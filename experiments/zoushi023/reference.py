@@ -1,4 +1,8 @@
-"""Independent check of memo023 grouping: enumerate maximal same-direction runs."""
+"""Separately coded check of memo023 grouping (default members only).
+
+It shares the memo022 scanner and the same left-to-right rule, so it checks the
+outer-range and grouping code, not the rule itself.
+"""
 
 from __future__ import annotations
 

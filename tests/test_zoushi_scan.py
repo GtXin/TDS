@@ -114,3 +114,33 @@ def test_random_paths_match_reference_cover_and_stay_stable(seed: int) -> None:
         for z in part.zoushi:
             if z.completed:
                 assert (z.kind, z.centers, z.first_segment, z.stop_segment) in keys
+
+
+def test_equal_outer_edges_are_overlap() -> None:
+    # Z0 outer [10,13]; Z1 dips to exactly 13 so 前.GG == 后.DD.
+    prices = UP3[:5] + [13] + UP3[6:]
+    _, result = run(prices)
+    assert result.outers[0].high == result.outers[1].low == 13
+    assert result.relations[0].kind == "overlap"
+
+
+def test_all_policies_keep_member_segments() -> None:
+    for members in Members:
+        _, result = run(UP3, members)
+        assert all(o.stop > o.first for o in result.outers)
+
+
+@pytest.mark.parametrize("seed", range(200))
+def test_memo022_closed_centers_are_stable_under_appending(seed: int) -> None:
+    """Completed-trend stability relies on this property of the memo022 scan."""
+    rng = random.Random(1000 + seed)
+    prices = [100.0]
+    for i in range(rng.randint(3, 40)):
+        step = rng.uniform(0.5, 13) * (1 if i % 2 == 0 else -1)
+        prices.append(prices[-1] + step)
+    items = legs(prices)
+    final = set(scan_zhongshus(items).centers)
+    for n in range(len(items) + 1):
+        for c in scan_zhongshus(items[:n]).centers:
+            if c.closed:
+                assert c in final
