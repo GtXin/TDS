@@ -27,7 +27,7 @@ WX and KWX use separate three-digit sequences. Keep assigned numbers stable.
 | WX 021 | [Chan_xianduan](memoWX_021_Chan_xianduan.md) |
 | WX 022 | [Chan_zhongshu](memoWX_022_Chan_zhongshu.md) ([PDF](memoWX_022_Chan_zhongshu.pdf)) |
 | WX 023 | [Chan_zoushi](memoWX_023_Chan_zoushi.md) |
-| WX 024 | [Chan_beichi](memoWX_024_Chan_beichi.md) |
+| WX 024 | [Chan_beichi](memoWX_024_Chan_beichi.md) ([PDF](memoWX_024_Chan_beichi.pdf)) |
 | WX 025 | [Chan_buysellpoint](memoWX_025_Chan_buysellpoint.md) |
 | WX 026 | [MergedKline family implementation plan](memoWX_026_MergedKlineFamily.md) |
 | WX 027 | [Fenxing family implementation plan](memoWX_027_fenxingFamily.md) |
