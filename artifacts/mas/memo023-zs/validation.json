@@ -1,0 +1,298 @@
+{
+  "profile": "ZS023-version-zero",
+  "default_members": "before_terminal",
+  "modes": {
+    "bi-strong_xd-strong": {
+      "segments": 53,
+      "closed_centers": 8,
+      "open_centers": 0,
+      "policies": {
+        "with_terminal": {
+          "centers": 8,
+          "relations": {
+            "up": 0,
+            "down": 0,
+            "overlap": 7
+          },
+          "zoushi": {
+            "panzheng": 8,
+            "up": 0,
+            "down": 0
+          },
+          "trend_centers_max": 0
+        },
+        "before_terminal": {
+          "centers": 8,
+          "relations": {
+            "up": 1,
+            "down": 2,
+            "overlap": 4
+          },
+          "zoushi": {
+            "panzheng": 4,
+            "up": 0,
+            "down": 2
+          },
+          "trend_centers_max": 2
+        },
+        "inner": {
+          "centers": 8,
+          "relations": {
+            "up": 1,
+            "down": 2,
+            "overlap": 4
+          },
+          "zoushi": {
+            "panzheng": 4,
+            "up": 0,
+            "down": 2
+          },
+          "trend_centers_max": 2
+        },
+        "core": {
+          "centers": 8,
+          "relations": {
+            "up": 4,
+            "down": 3,
+            "overlap": 0
+          },
+          "zoushi": {
+            "panzheng": 0,
+            "up": 3,
+            "down": 1
+          },
+          "trend_centers_max": 2
+        }
+      },
+      "coverage": {
+        "first": 1,
+        "stop": 53
+      },
+      "stability_default": {
+        "prefixes": 54,
+        "completed_checked": 120,
+        "completed_revised": 0
+      },
+      "context_sha256": "90415c0c841987f63be265629191c022f07eef17f1453ff7f6a1c294bdd969cc"
+    },
+    "bi-strong_xd-weak": {
+      "segments": 57,
+      "closed_centers": 8,
+      "open_centers": 0,
+      "policies": {
+        "with_terminal": {
+          "centers": 8,
+          "relations": {
+            "up": 0,
+            "down": 0,
+            "overlap": 7
+          },
+          "zoushi": {
+            "panzheng": 8,
+            "up": 0,
+            "down": 0
+          },
+          "trend_centers_max": 0
+        },
+        "before_terminal": {
+          "centers": 8,
+          "relations": {
+            "up": 1,
+            "down": 2,
+            "overlap": 4
+          },
+          "zoushi": {
+            "panzheng": 4,
+            "up": 0,
+            "down": 2
+          },
+          "trend_centers_max": 2
+        },
+        "inner": {
+          "centers": 8,
+          "relations": {
+            "up": 1,
+            "down": 2,
+            "overlap": 4
+          },
+          "zoushi": {
+            "panzheng": 4,
+            "up": 0,
+            "down": 2
+          },
+          "trend_centers_max": 2
+        },
+        "core": {
+          "centers": 8,
+          "relations": {
+            "up": 4,
+            "down": 3,
+            "overlap": 0
+          },
+          "zoushi": {
+            "panzheng": 0,
+            "up": 3,
+            "down": 1
+          },
+          "trend_centers_max": 2
+        }
+      },
+      "coverage": {
+        "first": 1,
+        "stop": 57
+      },
+      "stability_default": {
+        "prefixes": 58,
+        "completed_checked": 128,
+        "completed_revised": 0
+      },
+      "context_sha256": "bb043284d90a0cc11d20a4a6a9ec89cf16cf98a4d3a86fdf6774aef12e9bead8"
+    },
+    "bi-weak_xd-strong": {
+      "segments": 79,
+      "closed_centers": 11,
+      "open_centers": 1,
+      "policies": {
+        "with_terminal": {
+          "centers": 12,
+          "relations": {
+            "up": 0,
+            "down": 0,
+            "overlap": 11
+          },
+          "zoushi": {
+            "panzheng": 12,
+            "up": 0,
+            "down": 0
+          },
+          "trend_centers_max": 0
+        },
+        "before_terminal": {
+          "centers": 12,
+          "relations": {
+            "up": 2,
+            "down": 3,
+            "overlap": 6
+          },
+          "zoushi": {
+            "panzheng": 6,
+            "up": 0,
+            "down": 3
+          },
+          "trend_centers_max": 2
+        },
+        "inner": {
+          "centers": 12,
+          "relations": {
+            "up": 2,
+            "down": 3,
+            "overlap": 6
+          },
+          "zoushi": {
+            "panzheng": 6,
+            "up": 0,
+            "down": 3
+          },
+          "trend_centers_max": 2
+        },
+        "core": {
+          "centers": 12,
+          "relations": {
+            "up": 7,
+            "down": 4,
+            "overlap": 0
+          },
+          "zoushi": {
+            "panzheng": 0,
+            "up": 4,
+            "down": 1
+          },
+          "trend_centers_max": 4
+        }
+      },
+      "coverage": {
+        "first": 1,
+        "stop": 79
+      },
+      "stability_default": {
+        "prefixes": 80,
+        "completed_checked": 249,
+        "completed_revised": 0
+      },
+      "context_sha256": "7bab53b1f6071745eba854e8f66ff587d21d18bcdb0d5e89be53da4bea60d0fd"
+    },
+    "bi-weak_xd-weak": {
+      "segments": 89,
+      "closed_centers": 14,
+      "open_centers": 1,
+      "policies": {
+        "with_terminal": {
+          "centers": 15,
+          "relations": {
+            "up": 0,
+            "down": 0,
+            "overlap": 14
+          },
+          "zoushi": {
+            "panzheng": 15,
+            "up": 0,
+            "down": 0
+          },
+          "trend_centers_max": 0
+        },
+        "before_terminal": {
+          "centers": 15,
+          "relations": {
+            "up": 2,
+            "down": 5,
+            "overlap": 7
+          },
+          "zoushi": {
+            "panzheng": 7,
+            "up": 0,
+            "down": 3
+          },
+          "trend_centers_max": 3
+        },
+        "inner": {
+          "centers": 15,
+          "relations": {
+            "up": 3,
+            "down": 5,
+            "overlap": 6
+          },
+          "zoushi": {
+            "panzheng": 5,
+            "up": 1,
+            "down": 3
+          },
+          "trend_centers_max": 3
+        },
+        "core": {
+          "centers": 15,
+          "relations": {
+            "up": 7,
+            "down": 7,
+            "overlap": 0
+          },
+          "zoushi": {
+            "panzheng": 0,
+            "up": 4,
+            "down": 3
+          },
+          "trend_centers_max": 3
+        }
+      },
+      "coverage": {
+        "first": 0,
+        "stop": 89
+      },
+      "stability_default": {
+        "prefixes": 90,
+        "completed_checked": 308,
+        "completed_revised": 0
+      },
+      "context_sha256": "62911ca20c59a067e20077706c0bacb2ff4fa7d6a999ce1a3243e25674c76ba7"
+    }
+  }
+}
