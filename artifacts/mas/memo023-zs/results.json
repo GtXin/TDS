@@ -1,0 +1,3800 @@
+{
+  "bi-strong_xd-strong": {
+    "centers": [
+      {
+        "start": 1,
+        "terminal": 3,
+        "D": 2766.0,
+        "G": 2824.0
+      },
+      {
+        "start": 4,
+        "terminal": 8,
+        "D": 2616.0,
+        "G": 2655.0
+      },
+      {
+        "start": 9,
+        "terminal": 12,
+        "D": 2867.0,
+        "G": 2953.0
+      },
+      {
+        "start": 13,
+        "terminal": 19,
+        "D": 3051.0,
+        "G": 3124.0
+      },
+      {
+        "start": 20,
+        "terminal": 24,
+        "D": 2969.0,
+        "G": 2999.0
+      },
+      {
+        "start": 25,
+        "terminal": 35,
+        "D": 3055.0,
+        "G": 3095.0
+      },
+      {
+        "start": 36,
+        "terminal": 40,
+        "D": 2736.0,
+        "G": 2789.0
+      },
+      {
+        "start": 41,
+        "terminal": 50,
+        "D": 2965.0,
+        "G": 3034.0
+      }
+    ],
+    "policies": {
+      "with_terminal": {
+        "members": "with_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 4,
+            "low": 2616.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 4,
+            "stop": 9,
+            "low": 2549.0,
+            "high": 2953.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 9,
+            "stop": 13,
+            "low": 2790.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 13,
+            "stop": 20,
+            "low": 2861.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 20,
+            "stop": 25,
+            "low": 2921.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 25,
+            "stop": 36,
+            "low": 2736.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 36,
+            "stop": 41,
+            "low": 2712.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 41,
+            "stop": 51,
+            "low": 2823.0,
+            "high": 3204.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "overlap"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "overlap"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "overlap"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "panzheng",
+            "centers": [
+              0
+            ],
+            "first_segment": 1,
+            "stop_segment": 4,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              1
+            ],
+            "first_segment": 4,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 9,
+            "stop_segment": 13,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 13,
+            "stop_segment": 20,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 20,
+            "stop_segment": 25,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              5
+            ],
+            "first_segment": 25,
+            "stop_segment": 36,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              6
+            ],
+            "first_segment": 36,
+            "stop_segment": 41,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 41,
+            "stop_segment": 53,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "before_terminal": {
+        "members": "before_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 3,
+            "low": 2766.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 4,
+            "stop": 8,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 9,
+            "stop": 12,
+            "low": 2820.0,
+            "high": 2985.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 13,
+            "stop": 19,
+            "low": 2861.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 20,
+            "stop": 24,
+            "low": 2921.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 25,
+            "stop": 35,
+            "low": 2852.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 36,
+            "stop": 40,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 41,
+            "stop": 50,
+            "low": 2823.0,
+            "high": 3204.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 9,
+            "stop_segment": 13,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 13,
+            "stop_segment": 20,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 20,
+            "stop_segment": 25,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              5,
+              6
+            ],
+            "first_segment": 25,
+            "stop_segment": 41,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 41,
+            "stop_segment": 53,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "inner": {
+        "members": "inner",
+        "outers": [
+          {
+            "center": 0,
+            "first": 2,
+            "stop": 3,
+            "low": 2766.0,
+            "high": 2824.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 5,
+            "stop": 8,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 10,
+            "stop": 12,
+            "low": 2820.0,
+            "high": 2985.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 14,
+            "stop": 19,
+            "low": 2861.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 21,
+            "stop": 24,
+            "low": 2963.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 26,
+            "stop": 35,
+            "low": 2852.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 37,
+            "stop": 40,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 42,
+            "stop": 50,
+            "low": 2823.0,
+            "high": 3073.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 9,
+            "stop_segment": 13,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 13,
+            "stop_segment": 20,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 20,
+            "stop_segment": 25,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              5,
+              6
+            ],
+            "first_segment": 25,
+            "stop_segment": 41,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 41,
+            "stop_segment": 53,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "core": {
+        "members": "core",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 4,
+            "low": 2766.0,
+            "high": 2824.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 4,
+            "stop": 9,
+            "low": 2616.0,
+            "high": 2655.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 9,
+            "stop": 13,
+            "low": 2867.0,
+            "high": 2953.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 13,
+            "stop": 20,
+            "low": 3051.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 20,
+            "stop": 25,
+            "low": 2969.0,
+            "high": 2999.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 25,
+            "stop": 36,
+            "low": 3055.0,
+            "high": 3095.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 36,
+            "stop": 41,
+            "low": 2736.0,
+            "high": 2789.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 41,
+            "stop": 51,
+            "low": 2965.0,
+            "high": 3034.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "up"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "down"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "up"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "up"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              2,
+              3
+            ],
+            "first_segment": 9,
+            "stop_segment": 20,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              4,
+              5
+            ],
+            "first_segment": 20,
+            "stop_segment": 36,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              6,
+              7
+            ],
+            "first_segment": 36,
+            "stop_segment": 53,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "bi-strong_xd-weak": {
+    "centers": [
+      {
+        "start": 1,
+        "terminal": 3,
+        "D": 2766.0,
+        "G": 2824.0
+      },
+      {
+        "start": 4,
+        "terminal": 8,
+        "D": 2616.0,
+        "G": 2655.0
+      },
+      {
+        "start": 9,
+        "terminal": 14,
+        "D": 2867.0,
+        "G": 2953.0
+      },
+      {
+        "start": 15,
+        "terminal": 21,
+        "D": 3051.0,
+        "G": 3124.0
+      },
+      {
+        "start": 22,
+        "terminal": 26,
+        "D": 2969.0,
+        "G": 2999.0
+      },
+      {
+        "start": 27,
+        "terminal": 37,
+        "D": 3055.0,
+        "G": 3095.0
+      },
+      {
+        "start": 38,
+        "terminal": 44,
+        "D": 2736.0,
+        "G": 2789.0
+      },
+      {
+        "start": 45,
+        "terminal": 54,
+        "D": 2965.0,
+        "G": 3034.0
+      }
+    ],
+    "policies": {
+      "with_terminal": {
+        "members": "with_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 4,
+            "low": 2616.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 4,
+            "stop": 9,
+            "low": 2549.0,
+            "high": 2953.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 9,
+            "stop": 15,
+            "low": 2790.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 15,
+            "stop": 22,
+            "low": 2861.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 22,
+            "stop": 27,
+            "low": 2921.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 27,
+            "stop": 38,
+            "low": 2736.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 38,
+            "stop": 45,
+            "low": 2712.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 45,
+            "stop": 55,
+            "low": 2823.0,
+            "high": 3204.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "overlap"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "overlap"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "overlap"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "panzheng",
+            "centers": [
+              0
+            ],
+            "first_segment": 1,
+            "stop_segment": 4,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              1
+            ],
+            "first_segment": 4,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 9,
+            "stop_segment": 15,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 15,
+            "stop_segment": 22,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 22,
+            "stop_segment": 27,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              5
+            ],
+            "first_segment": 27,
+            "stop_segment": 38,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              6
+            ],
+            "first_segment": 38,
+            "stop_segment": 45,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 45,
+            "stop_segment": 57,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "before_terminal": {
+        "members": "before_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 3,
+            "low": 2766.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 4,
+            "stop": 8,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 9,
+            "stop": 14,
+            "low": 2820.0,
+            "high": 3025.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 15,
+            "stop": 21,
+            "low": 2861.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 22,
+            "stop": 26,
+            "low": 2921.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 27,
+            "stop": 37,
+            "low": 2852.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 38,
+            "stop": 44,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 45,
+            "stop": 54,
+            "low": 2823.0,
+            "high": 3204.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 9,
+            "stop_segment": 15,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 15,
+            "stop_segment": 22,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 22,
+            "stop_segment": 27,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              5,
+              6
+            ],
+            "first_segment": 27,
+            "stop_segment": 45,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 45,
+            "stop_segment": 57,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "inner": {
+        "members": "inner",
+        "outers": [
+          {
+            "center": 0,
+            "first": 2,
+            "stop": 3,
+            "low": 2766.0,
+            "high": 2824.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 5,
+            "stop": 8,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 10,
+            "stop": 14,
+            "low": 2820.0,
+            "high": 3025.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 16,
+            "stop": 21,
+            "low": 2861.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 23,
+            "stop": 26,
+            "low": 2963.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 28,
+            "stop": 37,
+            "low": 2852.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 39,
+            "stop": 44,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 46,
+            "stop": 54,
+            "low": 2823.0,
+            "high": 3073.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 9,
+            "stop_segment": 15,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 15,
+            "stop_segment": 22,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 22,
+            "stop_segment": 27,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              5,
+              6
+            ],
+            "first_segment": 27,
+            "stop_segment": 45,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 45,
+            "stop_segment": 57,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "core": {
+        "members": "core",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 4,
+            "low": 2766.0,
+            "high": 2824.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 4,
+            "stop": 9,
+            "low": 2616.0,
+            "high": 2655.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 9,
+            "stop": 15,
+            "low": 2867.0,
+            "high": 2953.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 15,
+            "stop": 22,
+            "low": 3051.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 22,
+            "stop": 27,
+            "low": 2969.0,
+            "high": 2999.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 27,
+            "stop": 38,
+            "low": 3055.0,
+            "high": 3095.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 38,
+            "stop": 45,
+            "low": 2736.0,
+            "high": 2789.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 45,
+            "stop": 55,
+            "low": 2965.0,
+            "high": 3034.0,
+            "provisional": false
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "up"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "down"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "up"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "up"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 9,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              2,
+              3
+            ],
+            "first_segment": 9,
+            "stop_segment": 22,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              4,
+              5
+            ],
+            "first_segment": 22,
+            "stop_segment": 38,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              6,
+              7
+            ],
+            "first_segment": 38,
+            "stop_segment": 57,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "bi-weak_xd-strong": {
+    "centers": [
+      {
+        "start": 1,
+        "terminal": 5,
+        "D": 2808.0,
+        "G": 2844.0
+      },
+      {
+        "start": 6,
+        "terminal": 10,
+        "D": 2616.0,
+        "G": 2655.0
+      },
+      {
+        "start": 11,
+        "terminal": 20,
+        "D": 2820.0,
+        "G": 2871.0
+      },
+      {
+        "start": 21,
+        "terminal": 23,
+        "D": 3004.0,
+        "G": 3075.0
+      },
+      {
+        "start": 24,
+        "terminal": 34,
+        "D": 2932.0,
+        "G": 2978.0
+      },
+      {
+        "start": 35,
+        "terminal": 39,
+        "D": 3055.0,
+        "G": 3095.0
+      },
+      {
+        "start": 40,
+        "terminal": 42,
+        "D": 2907.0,
+        "G": 2976.0
+      },
+      {
+        "start": 43,
+        "terminal": 47,
+        "D": 3031.0,
+        "G": 3085.0
+      },
+      {
+        "start": 48,
+        "terminal": 56,
+        "D": 2736.0,
+        "G": 2789.0
+      },
+      {
+        "start": 57,
+        "terminal": 60,
+        "D": 2823.0,
+        "G": 2847.0
+      },
+      {
+        "start": 61,
+        "terminal": 74,
+        "D": 2965.0,
+        "G": 3034.0
+      },
+      {
+        "start": 75,
+        "terminal": null,
+        "D": 3055.0,
+        "G": 3097.0
+      }
+    ],
+    "policies": {
+      "with_terminal": {
+        "members": "with_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 6,
+            "low": 2616.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 6,
+            "stop": 11,
+            "low": 2549.0,
+            "high": 2871.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 11,
+            "stop": 21,
+            "low": 2783.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 21,
+            "stop": 24,
+            "low": 2861.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 24,
+            "stop": 35,
+            "low": 2861.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 35,
+            "stop": 40,
+            "low": 2907.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 40,
+            "stop": 43,
+            "low": 2852.0,
+            "high": 3085.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 43,
+            "stop": 48,
+            "low": 2736.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 48,
+            "stop": 57,
+            "low": 2712.0,
+            "high": 2847.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 57,
+            "stop": 61,
+            "low": 2809.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 61,
+            "stop": 75,
+            "low": 2887.0,
+            "high": 3100.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 75,
+            "stop": 79,
+            "low": 3039.0,
+            "high": 3230.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "overlap"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "overlap"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "overlap"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "overlap"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "overlap"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "overlap"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "panzheng",
+            "centers": [
+              0
+            ],
+            "first_segment": 1,
+            "stop_segment": 6,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              1
+            ],
+            "first_segment": 6,
+            "stop_segment": 11,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 11,
+            "stop_segment": 21,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 21,
+            "stop_segment": 24,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 24,
+            "stop_segment": 35,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              5
+            ],
+            "first_segment": 35,
+            "stop_segment": 40,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              6
+            ],
+            "first_segment": 40,
+            "stop_segment": 43,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 43,
+            "stop_segment": 48,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              8
+            ],
+            "first_segment": 48,
+            "stop_segment": 57,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              9
+            ],
+            "first_segment": 57,
+            "stop_segment": 61,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              10
+            ],
+            "first_segment": 61,
+            "stop_segment": 75,
+            "completed": false
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              11
+            ],
+            "first_segment": 75,
+            "stop_segment": 79,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "before_terminal": {
+        "members": "before_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 5,
+            "low": 2766.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 6,
+            "stop": 10,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 11,
+            "stop": 20,
+            "low": 2783.0,
+            "high": 3025.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 21,
+            "stop": 23,
+            "low": 3004.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 24,
+            "stop": 34,
+            "low": 2861.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 35,
+            "stop": 39,
+            "low": 3027.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 40,
+            "stop": 42,
+            "low": 2852.0,
+            "high": 2976.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 43,
+            "stop": 47,
+            "low": 2988.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 48,
+            "stop": 56,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 57,
+            "stop": 60,
+            "low": 2809.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 61,
+            "stop": 74,
+            "low": 2887.0,
+            "high": 3073.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 75,
+            "stop": 79,
+            "low": 3039.0,
+            "high": 3230.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "up"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "down"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "overlap"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "overlap"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 11,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 11,
+            "stop_segment": 21,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 21,
+            "stop_segment": 24,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 24,
+            "stop_segment": 35,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              5,
+              6
+            ],
+            "first_segment": 35,
+            "stop_segment": 43,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              7,
+              8
+            ],
+            "first_segment": 43,
+            "stop_segment": 57,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              9
+            ],
+            "first_segment": 57,
+            "stop_segment": 61,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              10
+            ],
+            "first_segment": 61,
+            "stop_segment": 75,
+            "completed": false
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              11
+            ],
+            "first_segment": 75,
+            "stop_segment": 79,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "inner": {
+        "members": "inner",
+        "outers": [
+          {
+            "center": 0,
+            "first": 2,
+            "stop": 5,
+            "low": 2766.0,
+            "high": 2844.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 7,
+            "stop": 10,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 12,
+            "stop": 20,
+            "low": 2783.0,
+            "high": 3025.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 22,
+            "stop": 23,
+            "low": 3004.0,
+            "high": 3075.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 25,
+            "stop": 34,
+            "low": 2921.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 36,
+            "stop": 39,
+            "low": 3027.0,
+            "high": 3097.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 41,
+            "stop": 42,
+            "low": 2852.0,
+            "high": 2976.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 44,
+            "stop": 47,
+            "low": 2988.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 49,
+            "stop": 56,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 58,
+            "stop": 60,
+            "low": 2809.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 62,
+            "stop": 74,
+            "low": 2887.0,
+            "high": 3073.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 76,
+            "stop": 79,
+            "low": 3039.0,
+            "high": 3230.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "up"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "down"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "overlap"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "overlap"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 11,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 11,
+            "stop_segment": 21,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 21,
+            "stop_segment": 24,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 24,
+            "stop_segment": 35,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              5,
+              6
+            ],
+            "first_segment": 35,
+            "stop_segment": 43,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              7,
+              8
+            ],
+            "first_segment": 43,
+            "stop_segment": 57,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              9
+            ],
+            "first_segment": 57,
+            "stop_segment": 61,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              10
+            ],
+            "first_segment": 61,
+            "stop_segment": 75,
+            "completed": false
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              11
+            ],
+            "first_segment": 75,
+            "stop_segment": 79,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      },
+      "core": {
+        "members": "core",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 6,
+            "low": 2808.0,
+            "high": 2844.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 6,
+            "stop": 11,
+            "low": 2616.0,
+            "high": 2655.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 11,
+            "stop": 21,
+            "low": 2820.0,
+            "high": 2871.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 21,
+            "stop": 24,
+            "low": 3004.0,
+            "high": 3075.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 24,
+            "stop": 35,
+            "low": 2932.0,
+            "high": 2978.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 35,
+            "stop": 40,
+            "low": 3055.0,
+            "high": 3095.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 40,
+            "stop": 43,
+            "low": 2907.0,
+            "high": 2976.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 43,
+            "stop": 48,
+            "low": 3031.0,
+            "high": 3085.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 48,
+            "stop": 57,
+            "low": 2736.0,
+            "high": 2789.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 57,
+            "stop": 61,
+            "low": 2823.0,
+            "high": 2847.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 61,
+            "stop": 75,
+            "low": 2965.0,
+            "high": 3034.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 75,
+            "stop": 79,
+            "low": 3055.0,
+            "high": 3097.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "up"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "up"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "down"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "up"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "down"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "up"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "down"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "up"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "up"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "up"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1
+            ],
+            "first_segment": 1,
+            "stop_segment": 11,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              2,
+              3
+            ],
+            "first_segment": 11,
+            "stop_segment": 24,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              4,
+              5
+            ],
+            "first_segment": 24,
+            "stop_segment": 40,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              6,
+              7
+            ],
+            "first_segment": 40,
+            "stop_segment": 48,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "first_segment": 48,
+            "stop_segment": 79,
+            "completed": false
+          }
+        ],
+        "lead_in": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "bi-weak_xd-weak": {
+    "centers": [
+      {
+        "start": 0,
+        "terminal": 2,
+        "D": 3005.0,
+        "G": 3083.0
+      },
+      {
+        "start": 3,
+        "terminal": 6,
+        "D": 2808.0,
+        "G": 2824.0
+      },
+      {
+        "start": 7,
+        "terminal": 11,
+        "D": 2616.0,
+        "G": 2655.0
+      },
+      {
+        "start": 12,
+        "terminal": 21,
+        "D": 2820.0,
+        "G": 2871.0
+      },
+      {
+        "start": 22,
+        "terminal": 26,
+        "D": 3051.0,
+        "G": 3124.0
+      },
+      {
+        "start": 27,
+        "terminal": 37,
+        "D": 2932.0,
+        "G": 2978.0
+      },
+      {
+        "start": 38,
+        "terminal": 40,
+        "D": 3121.0,
+        "G": 3178.0
+      },
+      {
+        "start": 41,
+        "terminal": 44,
+        "D": 3055.0,
+        "G": 3095.0
+      },
+      {
+        "start": 45,
+        "terminal": 47,
+        "D": 2907.0,
+        "G": 2976.0
+      },
+      {
+        "start": 48,
+        "terminal": 52,
+        "D": 3031.0,
+        "G": 3085.0
+      },
+      {
+        "start": 53,
+        "terminal": 61,
+        "D": 2736.0,
+        "G": 2789.0
+      },
+      {
+        "start": 62,
+        "terminal": 65,
+        "D": 2823.0,
+        "G": 2847.0
+      },
+      {
+        "start": 66,
+        "terminal": 74,
+        "D": 2965.0,
+        "G": 3000.0
+      },
+      {
+        "start": 75,
+        "terminal": 81,
+        "D": 2924.0,
+        "G": 2944.0
+      },
+      {
+        "start": 83,
+        "terminal": null,
+        "D": 3039.0,
+        "G": 3097.0
+      }
+    ],
+    "policies": {
+      "with_terminal": {
+        "members": "with_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 0,
+            "stop": 3,
+            "low": 2808.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 3,
+            "stop": 7,
+            "low": 2616.0,
+            "high": 2844.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 7,
+            "stop": 12,
+            "low": 2549.0,
+            "high": 2871.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 12,
+            "stop": 22,
+            "low": 2783.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 22,
+            "stop": 27,
+            "low": 2861.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 27,
+            "stop": 38,
+            "low": 2861.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 38,
+            "stop": 41,
+            "low": 3027.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 41,
+            "stop": 45,
+            "low": 2907.0,
+            "high": 3097.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 45,
+            "stop": 48,
+            "low": 2852.0,
+            "high": 3085.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 48,
+            "stop": 53,
+            "low": 2736.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 53,
+            "stop": 62,
+            "low": 2712.0,
+            "high": 2847.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 62,
+            "stop": 66,
+            "low": 2809.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 12,
+            "first": 66,
+            "stop": 75,
+            "low": 2887.0,
+            "high": 3073.0,
+            "provisional": false
+          },
+          {
+            "center": 13,
+            "first": 75,
+            "stop": 82,
+            "low": 2887.0,
+            "high": 2989.0,
+            "provisional": false
+          },
+          {
+            "center": 14,
+            "first": 83,
+            "stop": 89,
+            "low": 2957.0,
+            "high": 3230.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "overlap"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "overlap"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "overlap"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "overlap"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "overlap"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "overlap"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "overlap"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "overlap"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "overlap"
+          },
+          {
+            "left": 11,
+            "right": 12,
+            "kind": "overlap"
+          },
+          {
+            "left": 12,
+            "right": 13,
+            "kind": "overlap"
+          },
+          {
+            "left": 13,
+            "right": 14,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "panzheng",
+            "centers": [
+              0
+            ],
+            "first_segment": 0,
+            "stop_segment": 3,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              1
+            ],
+            "first_segment": 3,
+            "stop_segment": 7,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              2
+            ],
+            "first_segment": 7,
+            "stop_segment": 12,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 12,
+            "stop_segment": 22,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 22,
+            "stop_segment": 27,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              5
+            ],
+            "first_segment": 27,
+            "stop_segment": 38,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              6
+            ],
+            "first_segment": 38,
+            "stop_segment": 41,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              7
+            ],
+            "first_segment": 41,
+            "stop_segment": 45,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              8
+            ],
+            "first_segment": 45,
+            "stop_segment": 48,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              9
+            ],
+            "first_segment": 48,
+            "stop_segment": 53,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              10
+            ],
+            "first_segment": 53,
+            "stop_segment": 62,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              11
+            ],
+            "first_segment": 62,
+            "stop_segment": 66,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              12
+            ],
+            "first_segment": 66,
+            "stop_segment": 75,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              13
+            ],
+            "first_segment": 75,
+            "stop_segment": 83,
+            "completed": false
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              14
+            ],
+            "first_segment": 83,
+            "stop_segment": 89,
+            "completed": false
+          }
+        ],
+        "lead_in": null
+      },
+      "before_terminal": {
+        "members": "before_terminal",
+        "outers": [
+          {
+            "center": 0,
+            "first": 0,
+            "stop": 2,
+            "low": 2952.0,
+            "high": 3116.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 3,
+            "stop": 6,
+            "low": 2766.0,
+            "high": 2844.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 7,
+            "stop": 11,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 12,
+            "stop": 21,
+            "low": 2783.0,
+            "high": 3025.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 22,
+            "stop": 26,
+            "low": 3004.0,
+            "high": 3168.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 27,
+            "stop": 37,
+            "low": 2861.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 38,
+            "stop": 40,
+            "low": 3121.0,
+            "high": 3190.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 41,
+            "stop": 44,
+            "low": 3027.0,
+            "high": 3097.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 45,
+            "stop": 47,
+            "low": 2852.0,
+            "high": 2976.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 48,
+            "stop": 52,
+            "low": 2988.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 53,
+            "stop": 61,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 62,
+            "stop": 65,
+            "low": 2809.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 12,
+            "first": 66,
+            "stop": 74,
+            "low": 2933.0,
+            "high": 3073.0,
+            "provisional": false
+          },
+          {
+            "center": 13,
+            "first": 75,
+            "stop": 81,
+            "low": 2887.0,
+            "high": 2986.0,
+            "provisional": false
+          },
+          {
+            "center": 14,
+            "first": 83,
+            "stop": 89,
+            "low": 2957.0,
+            "high": 3230.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "down"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "up"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "overlap"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "down"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "down"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "up"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "down"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "overlap"
+          },
+          {
+            "left": 11,
+            "right": 12,
+            "kind": "overlap"
+          },
+          {
+            "left": 12,
+            "right": 13,
+            "kind": "overlap"
+          },
+          {
+            "left": 13,
+            "right": 14,
+            "kind": "overlap"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1,
+              2
+            ],
+            "first_segment": 0,
+            "stop_segment": 12,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 12,
+            "stop_segment": 22,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 22,
+            "stop_segment": 27,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              5
+            ],
+            "first_segment": 27,
+            "stop_segment": 38,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              6,
+              7,
+              8
+            ],
+            "first_segment": 38,
+            "stop_segment": 48,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              9,
+              10
+            ],
+            "first_segment": 48,
+            "stop_segment": 62,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              11
+            ],
+            "first_segment": 62,
+            "stop_segment": 66,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              12
+            ],
+            "first_segment": 66,
+            "stop_segment": 75,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              13
+            ],
+            "first_segment": 75,
+            "stop_segment": 83,
+            "completed": false
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              14
+            ],
+            "first_segment": 83,
+            "stop_segment": 89,
+            "completed": false
+          }
+        ],
+        "lead_in": null
+      },
+      "inner": {
+        "members": "inner",
+        "outers": [
+          {
+            "center": 0,
+            "first": 1,
+            "stop": 2,
+            "low": 3005.0,
+            "high": 3103.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 4,
+            "stop": 6,
+            "low": 2766.0,
+            "high": 2844.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 8,
+            "stop": 11,
+            "low": 2549.0,
+            "high": 2731.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 13,
+            "stop": 21,
+            "low": 2783.0,
+            "high": 3025.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 23,
+            "stop": 26,
+            "low": 3004.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 28,
+            "stop": 37,
+            "low": 2921.0,
+            "high": 3121.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 39,
+            "stop": 40,
+            "low": 3121.0,
+            "high": 3178.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 42,
+            "stop": 44,
+            "low": 3055.0,
+            "high": 3097.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 46,
+            "stop": 47,
+            "low": 2852.0,
+            "high": 2976.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 49,
+            "stop": 52,
+            "low": 2988.0,
+            "high": 3107.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 54,
+            "stop": 61,
+            "low": 2712.0,
+            "high": 2827.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 63,
+            "stop": 65,
+            "low": 2809.0,
+            "high": 3204.0,
+            "provisional": false
+          },
+          {
+            "center": 12,
+            "first": 67,
+            "stop": 74,
+            "low": 2933.0,
+            "high": 3073.0,
+            "provisional": false
+          },
+          {
+            "center": 13,
+            "first": 76,
+            "stop": 81,
+            "low": 2919.0,
+            "high": 2986.0,
+            "provisional": false
+          },
+          {
+            "center": 14,
+            "first": 84,
+            "stop": 89,
+            "low": 3039.0,
+            "high": 3230.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "down"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "up"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "overlap"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "overlap"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "overlap"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "down"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "down"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "up"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "down"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "overlap"
+          },
+          {
+            "left": 11,
+            "right": 12,
+            "kind": "overlap"
+          },
+          {
+            "left": 12,
+            "right": 13,
+            "kind": "overlap"
+          },
+          {
+            "left": 13,
+            "right": 14,
+            "kind": "up"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1,
+              2
+            ],
+            "first_segment": 0,
+            "stop_segment": 12,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              3
+            ],
+            "first_segment": 12,
+            "stop_segment": 22,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              4
+            ],
+            "first_segment": 22,
+            "stop_segment": 27,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              5
+            ],
+            "first_segment": 27,
+            "stop_segment": 38,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              6,
+              7,
+              8
+            ],
+            "first_segment": 38,
+            "stop_segment": 48,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              9,
+              10
+            ],
+            "first_segment": 48,
+            "stop_segment": 62,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              11
+            ],
+            "first_segment": 62,
+            "stop_segment": 66,
+            "completed": true
+          },
+          {
+            "kind": "panzheng",
+            "centers": [
+              12
+            ],
+            "first_segment": 66,
+            "stop_segment": 75,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              13,
+              14
+            ],
+            "first_segment": 75,
+            "stop_segment": 89,
+            "completed": false
+          }
+        ],
+        "lead_in": null
+      },
+      "core": {
+        "members": "core",
+        "outers": [
+          {
+            "center": 0,
+            "first": 0,
+            "stop": 3,
+            "low": 3005.0,
+            "high": 3083.0,
+            "provisional": false
+          },
+          {
+            "center": 1,
+            "first": 3,
+            "stop": 7,
+            "low": 2808.0,
+            "high": 2824.0,
+            "provisional": false
+          },
+          {
+            "center": 2,
+            "first": 7,
+            "stop": 12,
+            "low": 2616.0,
+            "high": 2655.0,
+            "provisional": false
+          },
+          {
+            "center": 3,
+            "first": 12,
+            "stop": 22,
+            "low": 2820.0,
+            "high": 2871.0,
+            "provisional": false
+          },
+          {
+            "center": 4,
+            "first": 22,
+            "stop": 27,
+            "low": 3051.0,
+            "high": 3124.0,
+            "provisional": false
+          },
+          {
+            "center": 5,
+            "first": 27,
+            "stop": 38,
+            "low": 2932.0,
+            "high": 2978.0,
+            "provisional": false
+          },
+          {
+            "center": 6,
+            "first": 38,
+            "stop": 41,
+            "low": 3121.0,
+            "high": 3178.0,
+            "provisional": false
+          },
+          {
+            "center": 7,
+            "first": 41,
+            "stop": 45,
+            "low": 3055.0,
+            "high": 3095.0,
+            "provisional": false
+          },
+          {
+            "center": 8,
+            "first": 45,
+            "stop": 48,
+            "low": 2907.0,
+            "high": 2976.0,
+            "provisional": false
+          },
+          {
+            "center": 9,
+            "first": 48,
+            "stop": 53,
+            "low": 3031.0,
+            "high": 3085.0,
+            "provisional": false
+          },
+          {
+            "center": 10,
+            "first": 53,
+            "stop": 62,
+            "low": 2736.0,
+            "high": 2789.0,
+            "provisional": false
+          },
+          {
+            "center": 11,
+            "first": 62,
+            "stop": 66,
+            "low": 2823.0,
+            "high": 2847.0,
+            "provisional": false
+          },
+          {
+            "center": 12,
+            "first": 66,
+            "stop": 75,
+            "low": 2965.0,
+            "high": 3000.0,
+            "provisional": false
+          },
+          {
+            "center": 13,
+            "first": 75,
+            "stop": 82,
+            "low": 2924.0,
+            "high": 2944.0,
+            "provisional": false
+          },
+          {
+            "center": 14,
+            "first": 83,
+            "stop": 89,
+            "low": 3039.0,
+            "high": 3097.0,
+            "provisional": true
+          }
+        ],
+        "relations": [
+          {
+            "left": 0,
+            "right": 1,
+            "kind": "down"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "kind": "down"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "kind": "up"
+          },
+          {
+            "left": 3,
+            "right": 4,
+            "kind": "up"
+          },
+          {
+            "left": 4,
+            "right": 5,
+            "kind": "down"
+          },
+          {
+            "left": 5,
+            "right": 6,
+            "kind": "up"
+          },
+          {
+            "left": 6,
+            "right": 7,
+            "kind": "down"
+          },
+          {
+            "left": 7,
+            "right": 8,
+            "kind": "down"
+          },
+          {
+            "left": 8,
+            "right": 9,
+            "kind": "up"
+          },
+          {
+            "left": 9,
+            "right": 10,
+            "kind": "down"
+          },
+          {
+            "left": 10,
+            "right": 11,
+            "kind": "up"
+          },
+          {
+            "left": 11,
+            "right": 12,
+            "kind": "up"
+          },
+          {
+            "left": 12,
+            "right": 13,
+            "kind": "down"
+          },
+          {
+            "left": 13,
+            "right": 14,
+            "kind": "up"
+          }
+        ],
+        "zoushi": [
+          {
+            "kind": "down",
+            "centers": [
+              0,
+              1,
+              2
+            ],
+            "first_segment": 0,
+            "stop_segment": 12,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              3,
+              4
+            ],
+            "first_segment": 12,
+            "stop_segment": 27,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              5,
+              6
+            ],
+            "first_segment": 27,
+            "stop_segment": 41,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              7,
+              8
+            ],
+            "first_segment": 41,
+            "stop_segment": 48,
+            "completed": true
+          },
+          {
+            "kind": "down",
+            "centers": [
+              9,
+              10
+            ],
+            "first_segment": 48,
+            "stop_segment": 62,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              11,
+              12
+            ],
+            "first_segment": 62,
+            "stop_segment": 75,
+            "completed": true
+          },
+          {
+            "kind": "up",
+            "centers": [
+              13,
+              14
+            ],
+            "first_segment": 75,
+            "stop_segment": 89,
+            "completed": false
+          }
+        ],
+        "lead_in": null
+      }
+    }
+  }
+}
