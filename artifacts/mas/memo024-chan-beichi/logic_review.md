@@ -28,3 +28,7 @@ Repaired:
 - F(E) = 0 case and EMA initial value stated; warm-up length left 待定.
 - 依据 table: lesson 19 removed from the n ≥ 2 row; 盘整 new-high row limited to breaks above the center; lesson 61 revocation described as 力度-based.
 - Note that t₀ must not be defined by 背驰 (avoids circularity with lesson 33's answer).
+
+## Third round (2026-12-20): condensed rewrite
+
+Sid found 版本零 wordy. It was rewritten as one-sentence definition → 术语 table → five conditions → 状态 → 不判断 → text block → 依据 table (8.3 KB → 6.1 KB). An independent equivalence review compared it with the previous version. Fixed: the freeze rule now covers Zₙ₊₁ forming in 盘整 too ("先到为准") and keeps "does not change with later n or type"; 撤销 explicitly covers 候选 and 成立; 候选 still open at freeze does not 成立 (new explicit choice); restored the t₀ 待定 item, the "见001.a" pointer and the subject of the E start price; "背驰" in 定义 marked as 候选; text block aligned with the conditions; t₀ circularity note moved to the t₀ row; 不判断 and the KWX comparison shortened.
