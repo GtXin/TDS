@@ -12,3 +12,23 @@ An independent subagent reviewed the first draft of 版本零 against memo022 00
 8. Ties for P, which price, mapping times to K-lines, E-direction missing from the text block. Fixed.
 
 No circularity found: consequences (回到B, 背驰-转折定理) stay out of the definition.
+
+## Second round (2026-12-20): logic review and math review of the repaired 版本零
+
+Sid's tech-writing reviewer agents live on his Mac, which was not reachable, so two new independent subagents were used: one logic review, one math review (with a synthetic numeric walk-through, MACD 12/26/9, two separated centers; F(E)=4.67, F(X)=2.08).
+
+Verified correct: E's start price is below Zₙ.D whenever memo023 上涨 holds; F(X) never decreases as P moves, so 成立/撤销 cannot flip-flop without bound; strict new-high handles ties; no bar is counted in both E and X.
+
+Repaired:
+- 盘整 X had no anchor and could start inside Z₁: now each strict break above G after the initial third segment starts an X, which ends on return into [D, G].
+- Cases that fell through (n ≥ 2 without upward 终线段 or new high, n = 0, 扩展, 下跌, missing rectangle edge) are listed as 不判断 in condition 1.
+- Boundary bars: k(t) defined; new high over bars before k(X start); k(P) > k(X start); F over (k(start), k(end)].
+- E's start price defined (line price at t_R, or the low at t₀); "E 向上" is now a stated requirement; the unconditional "自动满足" claim was removed because memo023's 外围 may make 上涨 impossible (moved to 待定).
+- Condition 6: completion uses the up segment ending at P; status freezes when Zₙ₊₁ forms or X ends; recheck list completed; marked as this version's choice.
+- F(E) = 0 case and EMA initial value stated; warm-up length left 待定.
+- 依据 table: lesson 19 removed from the n ≥ 2 row; 盘整 new-high row limited to breaks above the center; lesson 61 revocation described as 力度-based.
+- Note that t₀ must not be defined by 背驰 (avoids circularity with lesson 33's answer).
+
+## Third round (2026-12-20): condensed rewrite
+
+Sid found 版本零 wordy. It was rewritten as one-sentence definition → 术语 table → five conditions → 状态 → 不判断 → text block → 依据 table (8.3 KB → 6.1 KB). An independent equivalence review compared it with the previous version. Fixed: the freeze rule now covers Zₙ₊₁ forming in 盘整 too ("先到为准") and keeps "does not change with later n or type"; 撤销 explicitly covers 候选 and 成立; 候选 still open at freeze does not 成立 (new explicit choice); restored the t₀ 待定 item, the "见001.a" pointer and the subject of the E start price; "背驰" in 定义 marked as 候选; text block aligned with the conditions; t₀ circularity note moved to the t₀ row; 不判断 and the KWX comparison shortened.
