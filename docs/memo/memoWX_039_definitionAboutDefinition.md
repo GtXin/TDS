@@ -2,11 +2,11 @@
 
 ## 000 — Scope
 
-A document that says what a good definition is would let us judge every other definition in this project by one standard. TDS has definitions for bars, strokes, segments, centers and movement types, and each was argued on its own terms. When two of us disagree about a center 中枢, we have no agreed way to tell whether the definition is wrong, unfinished, or fine but not to our taste. We propose a standard that a definition either meets or fails, and a method for reaching it.
+A standard for definitions would allow every definition in this project to be judged without arguing from taste. TDS has definitions for bars, strokes, segments, centers and movement types, and each was argued on its own terms. When two of us disagree about a center 中枢, we have no agreed way to tell whether the definition is wrong, unfinished, or sound but not to our liking. We propose a standard that a definition either meets or fails, and a method for reaching it.
 
-The memo takes six steps. This section sets the scope. Section 001 looks at the definitions that already work. Section 002 scans the whole of Chan theory 缠论 for the kinds of things it defines. Section 003 compares how philosophy, mathematics, semantics and algorithms treat a definition, and builds one framework from them. Section 004 states what a good definition is. Section 005 gives the method and runs it once on the center.
+The standard starts from the definitions that already work in section 001. Section 002 scans Chan theory 缠论 for the kinds of things it defines. Section 003 compares how philosophy, mathematics, semantics and algorithms treat a definition, and builds one framework from them. Section 004 states what a good definition is, and section 005 gives the method and runs it once on the center.
 
-The subject is the definition itself. The center and its upgrade 升级 appear as the test case, and no earlier memo is changed by this one. Everything in sections 003 to 005 that begins with "we propose" is a proposal, not a decision.
+The subject is the definition itself. The center and its upgrade 升级 are the test case, and no earlier memo is changed by this one. What sections 003 to 005 propose is not yet a decision.
 
 ## 001 — The Ideal We Already Have
 
@@ -19,17 +19,19 @@ The first terms of the theory are close to ideal. Merged bars 合并, strokes �
 | Stroke [3] | a top fractal, a bottom fractal and the bars between them | six conditions hold | the minimum distance, strong or weak |
 | Segment [4] | at least three strokes and the segment after them | the next segment breaks this one | the end price condition, strong or weak |
 
-Four properties make them work. The rule looks at a finite number of neighbours. It uses only terms from the rows above it. It says when to stop. Each open choice is named and given a switch, so two people who disagree can say which switch they disagree about.
+Four properties make them work. The rule looks at a finite number of neighbours, uses only terms from the rows above it, and says when to stop. Each open choice is named and given a switch, so two people who disagree can say which switch they disagree about.
 
-The terms are close to ideal, but not all the way there. The six conditions decide whether one stroke is legal, and a chart usually has many legal chains of strokes. The program picks one, taking the earliest start, then the latest end, then the most strokes [3]. For segments it takes the most confirmed segments, then the latest end [4]. The lessons claim that both divisions are unique [5, L77:59] [5, L77:99], while our own memos do not claim that the selected chain is the author's. "A stroke" is defined in section 001 of its memo, but "the strokes of this chart" is defined only in the algorithm. A selection rule changes what the words refer to, so it belongs in the definition.
+The terms still fall short in one place. The six conditions decide whether one stroke is legal, but a chart usually has many legal chains of strokes. The program picks one of them, taking the earliest start, then the latest end, then the most strokes [3]. For segments it takes the most confirmed segments, then the latest end [4]. The lessons claim that both divisions are unique [5, L77:59] [5, L77:99], while our own memos do not claim that the selected chain is the author's.
+
+A stroke is defined in section 001 of its memo, but the strokes of a chart are defined only in the algorithm. A selection rule changes what the words refer to, so it belongs in the definition.
 
 ## 002 — A Scan of Chan Theory
 
 ### The Frame
 
-Chan theory is a theory of classification. The author holds that price cannot be predicted, but that the possible structures can be sorted into classes with clear borders, and the trader lets the market choose among them [5, L45:28]. A theory of this kind stands or falls with its definitions, since a class is nothing more than its border.
+Chan theory is a theory of classification. Its author holds that price cannot be predicted, but that the possible structures can be sorted into classes with clear borders, and the trader lets the market choose among them [5, L45:28]. A class is nothing more than its border, so a theory of this kind stands or falls with its definitions.
 
-The scan of the lessons gives five commitments that carry the rest.
+Five commitments in the lessons carry the rest.
 
 1. The geometry comes first. Strokes, segments, centers and movement types 走势类型 need no assumption about the market, while anything that compares strength does [5, L72:39] [5, L72:47].
 2. The objects are built by recursion. Center and movement type depend on each other, the author says himself that this would be a circular definition, and he breaks the circle with the level 级别 [5, L35:14].
@@ -37,11 +39,11 @@ The scan of the lessons gives five commitments that carry the rest.
 4. The objects are there to be found. The author compares the chart period to a microscope, with the center as the thing seen through it, existing on its own [5, L63:21]. He also calls the level a classification that grows out of his rules [5, L84:71].
 5. Several readings 多义性 are not vagueness 含糊性. A good decomposition must still give one answer under its own rule [5, L38:20].
 
-The fourth commitment looks like a contradiction and is not one. The rules are chosen. Once they are chosen, whether a given chart contains a center is a fact that no one gets to choose. The fifth is a standard for good definitions stated by the author, and section 004 takes it over.
+The fourth commitment looks like a contradiction and is not one. The rules are chosen, but once they are chosen, whether a given chart contains a center is a fact that no one gets to choose. The fifth is the author's own standard for a good definition, and section 004 takes it over.
 
 ### The Kinds
 
-The lessons use the word "definition" for things of different kinds. Sorting them comes before judging them, since a principle is not a bad definition, it is not a definition at all.
+The lessons use the word "definition" for things of different kinds. They need to be sorted before they are judged, since a principle is not a bad definition but no definition at all.
 
 | Kind | What it does | In the lessons |
 |---|---|---|
@@ -67,64 +69,63 @@ The lessons use the word "definition" for things of different kinds. Sorting the
 | Divergence | movement type, strength | version zero proposed; the measure is provisional [9] |
 | Buy and sell points | center, divergence | defined in KWX 013 [10]; WX 025 is still empty [11] |
 
-The scan finds that the trouble is not spread evenly. The terms near the bars are settled and most terms from the center upward are not, and three words account for most of it.
+The trouble is not spread evenly. The terms near the bars are settled, most terms from the center upward are not, and three words account for most of it.
 
-- **Completed 完成.** The recursion feeds on completed pieces. For a segment the lessons define the end exactly [5, L67:30] [5, L67:34]. For a movement type, lesson 18 says that completion is obvious on the lower chart [5, L18:24]. That is not a definition.
-- **Strength 力度.** Every divergence rests on it. Lesson 24 offers MACD as a convenient aid that is not absolutely exact [5, L24:14], and a reply says that an exact definition exists and needs measure theory, without giving it [5, L29:331].
-- **Upgrade 升级.** Lesson 20 says that extension can never make a larger center [5, L20:50]. Lesson 33 says that nine pieces do [5, L33:16]. A reply in lesson 32 reconciles them for a price that doesn't move at all [5, L32:128], but it does not say whether the rule is part of what a center is.
+The first word is completed 完成. The recursion feeds on completed pieces. For a segment the lessons define the end exactly [5, L67:30] [5, L67:34], but for a movement type lesson 18 says only that completion is obvious on the lower chart [5, L18:24]. A reader who doesn't find it obvious has nothing to check.
+
+The second word is strength 力度, and every divergence rests on it. Lesson 24 offers MACD as a convenient aid that is not absolutely exact [5, L24:14], and a reply says that an exact definition exists and needs measure theory, without giving it [5, L29:331].
+
+The third word is upgrade 升级. Lesson 20 says that extension can never make a larger center [5, L20:50], and lesson 33 says that nine pieces do [5, L33:16]. A reply in lesson 32 reconciles them for a price that doesn't move at all [5, L32:128], but it does not say whether the rule is part of what a center is.
 
 ## 003 — Four Accounts of a Definition
 
 ### Philosophy
 
-The oldest account says that a definition states what a thing is. Aristotle calls it an account that signifies the essence, given by the genus a thing belongs to and the difference that sets it apart [12]. He also lists how it goes wrong. It fails to apply to everything the term covers, it puts the thing in the wrong genus, it covers other things too, it misses the essence, or it is badly expressed, by being obscure or by carrying superfluous matter [13]. A definition must also be given through terms that are prior and more intelligible, and it fails if the term itself is used [14].
+Although the oldest account of a definition, that it states what a thing is, is easy to give, it is much less easy to apply. Aristotle calls a definition an account that signifies the essence, given by the genus to which a thing belongs and the difference that sets it apart [12]. He also lists the ways in which it may go wrong: it may fail to apply to everything the term covers, put the thing in the wrong genus, cover other things as well, miss the essence, or be badly expressed, either through obscurity or through superfluous matter [13]. It must, moreover, be given through terms that are prior and more intelligible, and it fails if the term itself is used [14].
 
-The trouble with essence is that nobody can check it. Later writers split the question. A real definition tries to say what the thing is, and a nominal one says what the word is to mean [15]. Pascal allows geometry only the second kind, which is free, and binds it with two rules. Leave no obscure term undefined, and use in a definition only terms that are perfectly known or already explained [16]. He adds that the regress must stop somewhere, at words so clear that nothing clearer could explain them [17].
+The difficulty, of course, is that there appears to be no agreed way of checking an ‘essence’. Later writers therefore divided the question, so that a real definition tries to say what the thing is while a nominal one says only what the word is to mean [15]. Pascal allows geometry only the second kind, which is free, but binds it with two rules, that no obscure term should be left undefined and that only terms perfectly known or already explained should be used in defining others [16]. He adds that the regress must stop somewhere, at words so clear that nothing clearer could explain them [17].
 
-A free definition cannot be false, but it can be useless. Carnap closes this gap with explication, which replaces an inexact concept in use by an exact one. The new concept must stay similar to the old, be exact, be fruitful and be as simple as the rest allows [18]. An explication respects some central uses of a term and stipulates the others [15]. This is the kind of definition TDS writes. The lessons already use the word "center", so we are not free, and their usage has gaps, so we have to choose.
+While a free definition undoubtedly cannot be false, it can still be useless. Carnap's answer is explication, in which an inexact concept already in use is replaced by an exact one that must stay similar to the old, be exact, be fruitful and be as simple as the other requirements allow [18]. Such a replacement respects some central uses of a term and stipulates the others [15]. It seems reasonable to regard the definitions in TDS as being of this kind, since the lessons already use the word ‘center’, so that we are not free, but their usage has gaps, so that some choice cannot be avoided.
 
-Some words resist. Wittgenstein finds no feature common to everything called a game, only a network of similarities, and remarks that a boundary can be drawn though none has been drawn so far [19]. Drawing it is an act with a purpose. A definition of ours should say what it was drawn for.
+Some words, however, resist any single condition. Wittgenstein finds no feature common to everything called a game, only a network of similarities, but remarks that a boundary can be drawn even though none has been drawn so far [19]. Since the drawing of such a boundary is an act with a purpose, it is argued here that a definition should say what it was drawn for.
 
 ### Mathematics
 
-Mathematics shows how definitions hold up a whole system, and that it took several repairs to get there.
+Mathematics shows how definitions can hold up a whole system, although it took several repairs to reach that position. The first concerned the start. Euclid opens with "a point is that which has no part", whereas Hilbert leaves point, line and plane undefined and lets the axioms say how they stand to one another [20]. Since a system has primitives whether or not it lists them, it seems better that they should be listed.
 
-1. **Start somewhere.** Euclid opens with "a point is that which has no part". Hilbert leaves point, line and plane undefined and lets the axioms say how they stand to one another [20]. A system has primitives whether it lists them or not, so it should list them.
-2. **Turn the picture into a condition.** Cauchy described a limit in words, as values that approach a fixed value, and then worked with it in inequalities. Lagrange had already used such inequalities in proofs about the derivative, and Cauchy defined the derivative precisely to satisfy them [21]. The definition came after the use.
-3. **Replace what is only seen.** Everyone could see that a line has no holes. Dedekind stated continuity by cuts of the rational numbers, so that proofs would not lean on the picture [22].
-4. **Earn the recursion.** Dedekind also gave a justification of definition by recursion [22]. An equation such as f(x) = f(x) looks like a definition and determines nothing, while a base case and a step from smaller to larger values determine exactly one function [23].
-5. **Build from below.** Naive set theory let any property define a set, and Russell's set of all sets that are not members of themselves broke it. The repair builds sets in stages, each from the sets of earlier stages [24]. Each word in Russell's condition was clear. The condition still defined nothing, since it reached for a totality that included the thing being defined.
-6. **Let the proofs correct the words.** Lakatos follows the word "polyhedron" through a series of counterexamples, each forcing a repair in the definition or in the claim [25]. In school a prime is a number divided only by 1 and itself. In algebra the property that matters is that a prime dividing a product must divide one of its factors, and the most significant facts about primes turn out to depend on it [26]. Both pick out the same numbers. The second one works harder.
+The next two repairs replaced a picture by a condition. Cauchy described a limit in words, as values that approach a fixed value, but worked with it in inequalities. Lagrange had already used such inequalities in proofs about the derivative, and Cauchy defined the derivative precisely so as to satisfy them [21], so that the use came before the definition rather than after it. In much the same way, although everyone could see that a line has no holes, Dedekind stated continuity by cuts of the rational numbers in order that proofs should not lean on what was only seen [22].
 
-The fifth repair is the one Chan theory needs, and lesson 35 already makes it. Levels are stages.
+The fourth and fifth repairs concern definitions that refer back to themselves, and are probably those that matter most here. Dedekind also gave a justification of definition by recursion [22]. An equation such as f(x) = f(x) has the look of a definition but determines nothing, whereas a base case together with a step from smaller to larger values determines exactly one function [23]. Naive set theory allowed any property to define a set, and was broken by Russell's set of all sets that are not members of themselves; the repair was to build sets in stages, each from the sets of earlier stages [24]. Although each word in Russell's condition was clear, the condition as a whole defined nothing, since it reached for a totality that included the thing being defined. Lesson 35 appears to make the same repair for Chan theory, in that its levels serve as stages [5, L35:14].
+
+The last repair is one in which the proofs correct the words. Lakatos follows the word ‘polyhedron’ through a series of counterexamples, each of which forces a change either in the definition or in the claim [25]. The case of the prime number is perhaps more instructive. In school a prime is a number divided only by 1 and itself, while in algebra the property that matters is that a prime dividing a product must divide one of its factors, and the most significant facts about primes turn out to depend upon the latter [26]. Although both conditions pick out the same whole numbers, the second does more work.
 
 ### Semantics
 
-A word has the things it applies to, and it has the way it picks them out. Frege calls the second its sense, in which the mode of presentation is contained [27]. Two rules can pick out the same cases by different routes, and two rules that agree on every chart so far can part on the next one. Agreement on drawings is not agreement on meaning.
+A word has the things to which it applies, and it also has the way in which it picks them out, which Frege calls its sense, and in which the mode of presentation is contained [27]. Two rules may therefore pick out the same cases by different routes, and two rules that have agreed on every chart so far may still part on the next one. Agreement on drawings is not agreement on meaning.
 
-A definition is held to three grades of fit. It can agree with usage in all actual cases, in all possible cases, or in sense as well [15]. Testing on data reaches the first grade only. The second needs an argument or a constructed counterexample, which is why memo 038 built price paths that no data set had supplied.
+A definition can be held to three grades of fit, agreeing with usage in all actual cases, in all possible cases, or in sense as well [15]. Testing on data can reach only the first of these, while the second needs either an argument or a constructed counterexample, which is why memo 038 built price paths that no data set had supplied [7].
 
-Two faults must be kept apart. An ambiguous word has several meanings, and naming one repairs it. A vague word has borderline cases that no inquiry can settle [28]. "Several readings" of a chart is the first fault, or no fault at all once the level and the grouping are named. "Obvious on the lower chart" is the second. Frege asks that a definition "unambiguously determine, as regards any object, whether or not it falls under the concept" [29]. It is enough to ask this over the domain in question. A center need not be defined for a piece of music, but it must be defined for a return that stops exactly on the edge.
+Two faults that are easily confused need to be kept apart. An ambiguous word has several meanings, and is repaired by naming one of them, whereas a vague word has borderline cases that no inquiry can settle [28]. The ‘several readings’ of a chart appear to be an instance of the first fault, or of no fault at all once the level and the grouping have been named, while ‘obvious on the lower chart’ is an instance of the second. Frege asks that a definition "unambiguously determine, as regards any object, whether or not it falls under the concept" [29], although for present purposes it is probably enough to ask this over the domain in question. A center need not be defined for a piece of music, but it must be defined for a return that stops exactly on the edge.
 
-The logic of definitions adds two conditions. A definition should let us remove the term again, by putting its definition in its place, and it should not prove anything new about the old terms [15]. The second is easy to violate. If "price returns to the center" were written into the definition of divergence, the claim would become true by wording, and no chart could ever test it. Memo 024 keeps this result out of the definition for the same reason [9].
+The logic of definitions adds two further conditions, that it should be possible to remove the term again by putting its definition in its place, and that the definition should prove nothing new about the old terms [15]. The second is easily violated, since if ‘price returns to the center’ were written into the definition of divergence, the claim would become true by wording and no chart could ever test it. Memo 024 keeps this result out of its definition for the same reason [9].
 
 ### Algorithms
 
-An algorithm is a finite list of exact instructions that can be carried out without insight or ingenuity [30]. It answers how, and a definition answers what. In computing the two are tied by correctness. A specification says what counts as right, and a program is judged against it, never the other way round [31]. Once the only statement of a rule is the program, the program can't be wrong, since nothing is left to compare it with.
+While a definition answers what, an algorithm answers how, being a finite list of exact instructions that can be carried out without insight or ingenuity [30]. In computing the two are tied by correctness: a specification says what counts as right, and a program is judged against it rather than the other way round [31]. If the only statement of a rule is the program itself, the program cannot be wrong, since nothing is left with which to compare it.
 
-Sharp and computable are not the same. "This program eventually stops" is a sharp condition, and no procedure decides it for every program. A definition can be perfect for mathematics and no use at a screen, where the bars after today are missing. For us a condition must be decidable from the bars that exist, or say that it is not decided yet.
+It cannot be assumed that a sharp condition is also a computable one: that a given program eventually stops is a sharp condition, but no procedure decides it for every program. A definition may thus be perfect for mathematics and yet be of no use at a screen, where the bars after today are missing. For our purposes a condition must either be decidable from the bars that exist, or say that it is not decided yet.
 
-The best known definition in computing shows where proof ends. Turing and others replaced the informal idea of effective calculation with exact machines. All the exact versions proposed turned out to pick the same functions, and Post still warned that calling the identification a definition hides the need for its continual verification [30]. Later work proves it from postulates about algorithms [32], which moves the question to whether the postulates are right. The step from an idea to an exact rule can be tested. It cannot be proved.
+The best known definition in computing also shows where proof ends. Turing and others replaced the informal idea of effective calculation by exact machines, and although all the exact versions proposed turned out to pick out the same functions, Post still warned that to call the identification a definition hides the need for its continual verification [30]. Later work proves it from postulates about algorithms [32], but this moves the question to whether the postulates are right rather than removing it. It seems, then, that the step from an idea to an exact rule can be tested but cannot be proved.
 
 ### Teaching
 
-Teaching is not a fifth account of what a definition is. It shows what reaches the reader, and a definition that is right on paper can still fail there. Tall and Vinner separate the concept definition, a form of words, from the concept image, everything the word calls up in a person's mind [33]. Edwards and Ward found students who could state a definition, explain it, and then reason from the image instead [34]. The person who knows 缠论 well has the strongest image, and it was made by other examples than ours. Two people can agree on every word of the center and still see different boxes.
+Teaching does not offer a fifth account of what a definition is, but it does show what reaches the reader, and a definition that is right on paper may still fail there. Tall and Vinner separate the concept definition, a form of words, from the concept image, that is, everything the word calls up in a person's mind [33]. Edwards and Ward found students who could state a definition and explain it, and who then reasoned from the image instead [34]. It might therefore be expected that a person who knows 缠论 well will have the strongest image, and that it will have been formed by examples other than ours. Two people could then agree on every word of the center and still see different boxes.
 
-What sets the image right is contrast. Examples alone leave the border unclear, and each condition needs a non-example that is missing only that condition [35]. The definition should carry these cases with it.
+What appears to correct the image is contrast, since examples alone leave the border unclear, and each condition needs a non-example that lacks only that condition [35]. The definition should carry these cases with it.
 
 ### The Framework
 
-The four accounts do not compete. Each one looks at a different part of the same thing.
+Although the four accounts might appear to be rivals, it is argued here that they do not compete, since each looks at a different part of the same thing. What each asks for, and what each must leave to the others, is set out below.
 
 | Account | What it asks for | What it counts as failure | What it cannot settle |
 |---|---|---|---|
@@ -133,20 +134,15 @@ The four accounts do not compete. Each one looks at a different part of the same
 | Semantics | one meaning and a sharp border | ambiguity, vagueness, hidden claims | whether anyone can carry out the test |
 | Algorithms | a finite test with one result | no end, no answer, a wrong answer | whether the rule was worth testing |
 
-We propose to write every definition in three forms that stand on one ground.
-
-- **The idea.** What the term is for, in one or two sentences, with cases that are clearly in and clearly out.
-- **The rule.** The condition that decides which things in the domain fall under the term.
-- **The test.** A finite procedure that applies the rule to the bars that exist.
-- **The ground.** The list of terms the rule uses, each one primitive or defined before.
+It is therefore proposed that every definition should be written in three forms that stand on one ground. The **idea** says what the term is for, in one or two sentences, with cases that are clearly in and cases that are clearly out. The **rule** is the condition that decides which things in the domain fall under the term, and the **test** is a finite procedure that applies the rule to the bars that exist. The **ground** is the list of terms used by the rule, each of them primitive or defined before.
 
 ![The idea, the rule and the test, joined by faithfulness and correctness, on the ground of earlier terms](memoWX_039_definitionAboutDefinition/f1-framework.png)
 
 **Figure 1.** One definition in three forms. The left joint is tested by cases. The right joint can be proved.
 
-The two joints are different in nature. Between the rule and the test stands correctness, which can be proved, or checked against an independent program. Between the idea and the rule stands faithfulness, which one case can refute and no proof can establish. Most of our arguments about the center were about the left joint, while most of our work went into the right one.
+Note that the two joints are different in nature. Between the rule and the test stands correctness, which can be proved, or at least checked against an independent program. Between the idea and the rule stands faithfulness, which a single case can refute but no proof can establish. Most of our arguments about the center appear to have been about the left joint, while most of our work went into the right one.
 
-The framework explains section 001. For a merged bar the idea, the rule and the test are nearly the same sentence, so neither joint has room to slip. For the center the three are far apart. For divergence the rule contains a word, strength, that has no ground.
+The framework also seems to account for what was found in section 001. For a merged bar the idea, the rule and the test are nearly the same sentence, so that neither joint has room to slip, whereas for the center the three are much further apart. In the case of divergence the rule contains a word, strength, that as yet has no ground.
 
 ## 004 — What a Good Definition Is
 
@@ -154,7 +150,7 @@ The framework explains section 001. For a merged bar the idea, the rule and the 
 >
 > **Good definition.** A definition is good if it is grounded, sharp, conservative, faithful and testable.
 
-The five conditions either hold or fail. None can be traded for another.
+Each of the five conditions either holds or fails, and none can be traded for another.
 
 | Condition | It holds if | One way to fail it | Account |
 |---|---|---|---|
@@ -164,15 +160,15 @@ The five conditions either hold or fail. None can be traded for another.
 | Faithful | every case on the written list, in or out, comes out as listed | a rule for the center under which no chart ever has a trend | philosophy |
 | Testable | a finite procedure on the bars that exist answers yes, no or not yet | "completed" with no sign by which to know it | algorithms |
 
-Faithful would be a matter of taste if the list were not written down. We make it hold or fail by fixing the cases before the rule. When a new case appears that the list did not foresee, the list is extended by a decision, and the definition is judged again.
+Without a written list, faithful would be a matter of taste, so we make it hold or fail by fixing the cases before the rule. If a new case appears that the list did not foresee, the list is extended by a decision and the definition is judged again.
 
-"Not yet" is an answer. A center is often still open at the last bar. A definition that says so is sharp, as long as it also says what would close the center.
+"Not yet" is an answer. A center is often still open at the last bar, and a definition that says so is sharp as long as it also says what would close the center.
 
-Several definitions of one term can meet all five conditions. We then take the more fruitful one, the one on which more of the later terms and claims can rest, and between equals the simpler one. These two are compared by degree. Neither one can save a definition that fails a condition. A simple definition that is vague is only a short one.
+If several definitions of one term meet all five conditions, we take the more fruitful one, on which more of the later terms and claims can rest, and between equals the simpler one. These two are compared by degree, and neither can save a definition that fails a condition. A simple definition that is vague is only a short one.
 
 ### What a Definition Is Not
 
-Four things are often written into a definition and belong elsewhere.
+Four things get written into definitions and belong elsewhere.
 
 | What gets written in | Where it belongs |
 |---|---|
@@ -181,11 +177,11 @@ Four things are often written into a definition and belong elsewhere.
 | how the program finds it | the test |
 | what to do about it | a trading rule |
 
-A choice among several legal answers is different. It changes what the term refers to, so it stays in.
+A choice among several legal answers stays in, since it changes what the term refers to.
 
 ### The Definition Applied to Itself
 
-A standard that failed its own conditions would be of little use. It is grounded in a few words taken as primitive here, which are term, rule, domain, case and procedure. It is sharp once the case list is written, and not before. It is conservative, since it does not claim that a good definition makes money, or that a bad one loses it. It is faithful to the cases we started from, since the fractal passes and a movement type that is "obviously" completed fails. It is testable by the checklist in section 005, but the check of faithfulness needs a person to write the list. No standard removes that step.
+A standard that failed its own conditions would be of little use. This one is grounded in a few words taken as primitive, which are term, rule, domain, case and procedure. It is sharp once the case list is written, and not before. It is conservative, since it makes no claim that a good definition makes money or that a bad one loses it. It is faithful to the cases we started from, since the fractal passes and a movement type whose completion is only obvious fails. It is testable by the checklist in section 005, but a person still has to write the list of cases.
 
 ## 005 — How to Get a Good Definition
 
@@ -200,11 +196,11 @@ A standard that failed its own conditions would be of little use. It is grounded
 7. Write the test from the rule, have a second person or program apply the rule without seeing the first result, and compare. A difference is a fault in the rule or in one of the two, and it must be traced.
 8. Run the case list. Record the version, each choice made, and what each choice rejects.
 
-The order matters most in steps 2 and 3. Once a rule exists, the cases it handles well come to mind first. Freudenthal observes that most definitions are not preconceived, but are the finishing touch of an activity of organizing [36]. Expect to go back from step 7 to step 5 several times.
+The order matters most in steps 2 and 3. Once a rule exists, the cases it handles well come to mind first. Most definitions are not preconceived, but are the finishing touch of an activity of organizing [36], so the work will return from step 7 to step 5 several times.
 
 ### The Center as a Test Case
 
-The purpose of a center is to fix the price range the market keeps coming back to, so that leaving it can be recognized. It is an object. Memo 022 defines it at one level, from completed segments, with the core fixed by the first three [6].
+The purpose of a center is to fix the price range the market keeps coming back to, so that leaving it can be recognized. It is an object, and memo 022 defines it at one level, from completed segments, with the core fixed by the first three [6].
 
 Three cases that differ only in the last price show the border.
 
@@ -220,13 +216,13 @@ Three cases that differ only in the last price show the border.
 | Faithful | open | memo 038 lists the cases where it and the lessons differ, and the list of cases it must meet has not been agreed |
 | Testable | holds | implemented, with open centers reported as open |
 
-This is our reading of memo 022, not a new test of it. The definition does not need repair in general. It needs a case list, and that is a decision for Sid and KWX.
+The table is our reading of memo 022, not a new test of it. What is needed is a case list, not a general repair, and the list is a decision for Sid and KWX.
 
 ### The Upgrade
 
-The upgrade is the harder question, whether growing into a larger center is part of what a center is. The standard gives an answer.
+The harder problem is whether growing into a larger center is part of what a center is. The standard gives an answer.
 
-If the definition of a center at level n includes what it becomes at level n+1, it uses a term from above. That term includes what it becomes at level n+2, and the chain never reaches a base. A recursion that goes down stops at the segments. One that goes up has nowhere to stop. Such a definition is not grounded, and no choice of the number nine repairs it.
+If the definition of a center at level n includes what it becomes at level n+1, it uses a term from above. That term in turn includes what it becomes at level n+2, and the chain never reaches a base. A recursion that goes down stops at the segments, but one that goes up has nowhere to stop. Such a definition is not grounded, and no choice of the number nine repairs it.
 
 ![Definitions that look down reach the segments; a definition that looks up never ends](memoWX_039_definitionAboutDefinition/f3-levels.png)
 
@@ -239,19 +235,21 @@ The upgrade itself is sound once it is put where it belongs. We propose this ord
 3. **Unit of level n.** A movement type whose largest centers are of level n [5, L35:20]. It serves the next level once it is completed.
 4. **Upgrade.** The event in which the units of one center of level n, regrouped by a stated rule, form a center of level n+1.
 
-Lines 2 and 3 take turns, and each turn uses only what the turn before it has built. The upgrade comes last. It is a relation between two things that are already defined, so it adds no new kind of center.
+Lines 2 and 3 take turns, and each turn uses only what the turn before it has built. The upgrade comes last, as a relation between two things that are already defined, so it adds no new kind of center.
 
 The nesting is also finite on any chart. A center of level n contains at least $3^n$ segments, since each level needs three separate units of the level below. A chart of N segments has no center above level $\log_3 N$. The sample in memo 036 has 53 segments under the strong settings [37], and $3^3 = 27$ fits while $3^4 = 81$ does not, so level 3 is the ceiling there. The definition has no top level, but every chart has one.
 
 Three things remain open, and the standard says where each one sits.
 
-- **Completed.** Line 3 needs it, and memo 023 has not settled it. Without it nothing above level 1 is grounded. It should be defined before the upgrade is discussed again.
-- **The grouping.** Lesson 54 gives two legal groupings of one chart with different edges [5, L54:61] [5, L54:65]. Until one grouping is chosen, the upgrade is not sharp.
-- **The limit of nine.** A center could be required to have fewer than nine units. This looks at its own units only, so it is grounded, and it is a real choice between the reading of lesson 33 and the same-level decomposition of lesson 38, which needs no extension at all [5, L38:24]. Memo 022 sets no limit, and Sid has decided to leave it so for now.
+Line 3 needs the word completed, and memo 023 has not settled it. Without it nothing above level 1 is grounded, so it should be defined before the upgrade is discussed again.
+
+Line 4 needs one grouping. Lesson 54 gives two legal groupings of one chart with different edges [5, L54:61] [5, L54:65]. Until one of them is chosen, the upgrade is not sharp.
+
+A center could be required to have fewer than nine units. This limit looks only at the center's own units, so it is grounded, and it is a real choice between the reading of lesson 33 and the same-level decomposition of lesson 38, which needs no extension at all [5, L38:24]. Memo 022 sets no limit, and Sid has decided to leave it so for now.
 
 ### Explaining It to a Person
 
-The rule is written for the last reader, the one who checks. The first reader needs another order.
+The rule is written for the last reader, the one who checks, but the first reader needs another order.
 
 1. Say what the term is for.
 2. Show one worked example with numbers. Beginners learn more from a studied solution than from solving, since fewer things must be held in mind at once [38].
@@ -260,11 +258,19 @@ The rule is written for the last reader, the one who checks. The first reader ne
 5. Move from the drawn chart to the symbols, not the other way. A review of teaching studies argues for starting concrete and fading to the abstract over using either alone [40].
 6. Ask the reader to judge a new case and to say which condition decided it.
 
-The sixth step tests the definition as much as the reader. If a careful person gives the wrong answer and can point to the sentence that led there, the sentence is at fault. Thurston warns that one person's clear mental image is another person's intimidation [41]. An expert's advice that a thing is obvious should be read as a sign that a condition is missing.
+The sixth step tests the definition as much as the reader. If a careful person gives the wrong answer and can point to the sentence that led there, the sentence is at fault. One person's clear mental image is another person's intimidation [41]. When an expert says a thing is obvious, a condition is missing.
+
+### What the Standard Leaves Out
+
+The present standard is obviously limited by the way in which it was reached. It was drawn largely from terms near the bars, which are the easiest to define, and it has so far been applied in full only to the one-level center, and there by reading memo 022 rather than by testing it again. Whether the same five conditions will serve equally well for divergence, where the difficulty lies in a measure rather than in a border, remains to be seen.
+
+There is little doubt that the check of faithfulness is the weakest part of the account. A list of cases can be agreed by two people who share the same mistaken image, and in that event the definition would pass while the idea was missed. Fixing the list before the rule, and taking each case from a named source, might be expected to reduce this risk, although it is difficult to see how any standard could remove it. It should also be remembered that a good definition is not necessarily a useful one in trading, which only the later claims and their tests can show.
+
+It may be that further conditions will be needed as the higher levels are defined. The most informative next step would probably be to agree the case list for the center, and then to attempt a definition of a completed movement type, since it is there that the standard seems most likely to be found wanting.
 
 ### The Checklist
 
-A definition is ready when each line can be answered yes.
+A definition is ready once each line can be answered yes.
 
 1. The purpose, the kind and the domain are written down.
 2. Every term used is primitive or defined earlier, and every recursion goes down to a base.
@@ -275,7 +281,7 @@ A definition is ready when each line can be answered yes.
 7. A second person or program got the same result from the words alone.
 8. Each condition has a case that would change without it.
 
-We have proposed a standard for definitions that rests on five conditions. We started from the terms that already work, where the idea, the rule and the test are nearly one sentence, and asked what is lost as they move apart. A definition must rest on earlier terms, give one answer in every case, claim nothing, agree with the cases it was made for, and be decidable from the bars that exist. The step from the rule to the test can be proved. The step from the idea to the rule can only be tested, so the cases must be written down before the rule. By this standard the upgrade is not part of the center. It is an event between two centers, and it can be defined once a completed movement is.
+We have proposed a standard for definitions that rests on five conditions. We started from the terms that already work, where the idea, the rule and the test are nearly one sentence, and followed what is lost as they move apart. A good definition rests on earlier terms, gives one answer in every case, claims nothing, agrees with the cases it was made for, and can be decided from the bars that exist. The step from the rule to the test can be proved, but the step from the idea to the rule can only be tested, so the cases must be written down before the rule. By this standard the upgrade is not part of the center. It is an event between two centers that can be defined once a completed movement type is.
 
 ## References
 
