@@ -3,6 +3,7 @@ Updated: 2026-12-19
 ## Purpose
 Bring KWX and WX together for a three-day Chan theory feasibility sprint, establishing a reusable algorithm foundation with a Python backend and static website.
 ## Confirmed decisions
+- 2026-12-23 [Memo039](docs/memo/memoWX_039_definitionAboutDefinition.md) drafts a standard for definitions at the user's request (English, sections 000–005 set by the user). Proposed, not yet accepted: a good definition is grounded, sharp, conservative, faithful and testable; 升级 is an event defined after the centers of both levels, not part of the center; 走势 “完成” must be defined first. Earlier memos unchanged. Next: user review.
 - 2026-12-18 [Memo023](docs/memo/memoWX_023_Chan_zoushi.md) Appendix A reorganised in memo022 format (“出处：file，lines。[n]”, lesson order) and extended from 14 to 19 original passages (added lessons 21, 29, 39, 40, 99 and two compiler figures). Main sections 000–005 still empty; Appendix B text unchanged except citation renumbering ([14]–[21]→[19]–[26]).
 - 2026-12-19 Memo023 002–005写成（版本零）：共享扫描器`src/chanlab/algo/_zoushi_scan.py`按外围分组022中枢；外围成员默认`X[s:e]`待用户确认（022成员口径下39对全重叠），真实四组无上涨走势；证据`artifacts/mas/memo023-zs/`。
 - Memo038（2026-12-19）复核022中枢定义与原文差异：九段升级为首要矛盾（033:16、032:128），GG/DD缺失使023无法区分趋势与扩展（按022成员口径外围必重叠），触边因049:22–30降为原文自相矛盾；新增极值/端点口径混用等N1–N6；相邻核心严格不交已证明。补充定义提案见038第005节，待用户决定。[memo](docs/memo/memoWX_038_zhongshuGapAnalysis.md)、[任务](mas/tasks/20261219-memo038-zhongshu-gaps.md)。
