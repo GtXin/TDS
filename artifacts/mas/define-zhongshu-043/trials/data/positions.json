@@ -1,0 +1,176 @@
+{
+  "B_witnesses": [
+    {
+      "field": "s",
+      "i": 0,
+      "no": [
+        6,
+        8
+      ],
+      "prefix": [
+        9,
+        16
+      ],
+      "yes": [
+        10,
+        14
+      ]
+    },
+    {
+      "field": "s",
+      "i": 0,
+      "no": [
+        8
+      ],
+      "prefix": [
+        9,
+        16,
+        6
+      ],
+      "yes": [
+        10
+      ]
+    },
+    {
+      "field": "s",
+      "i": 1,
+      "no": [
+        10,
+        8
+      ],
+      "prefix": [
+        9,
+        16,
+        6
+      ],
+      "yes": [
+        8,
+        7
+      ]
+    },
+    {
+      "field": "e",
+      "i": 2,
+      "no": [
+        16
+      ],
+      "prefix": [
+        25,
+        16,
+        21,
+        11
+      ],
+      "yes": [
+        15
+      ]
+    },
+    {
+      "field": "m",
+      "i": 2,
+      "no": [
+        16,
+        9
+      ],
+      "prefix": [
+        25,
+        16,
+        21,
+        11
+      ],
+      "yes": [
+        15
+      ]
+    },
+    {
+      "field": "m",
+      "i": 2,
+      "no": [
+        10,
+        15
+      ],
+      "prefix": [
+        12,
+        19,
+        14,
+        17
+      ],
+      "yes": [
+        10,
+        13
+      ]
+    },
+    {
+      "field": "m",
+      "i": 2,
+      "no": [
+        15
+      ],
+      "prefix": [
+        12,
+        19,
+        14,
+        17,
+        10
+      ],
+      "yes": [
+        13
+      ]
+    },
+    {
+      "field": "e",
+      "i": 3,
+      "no": [
+        15
+      ],
+      "prefix": [
+        12,
+        19,
+        14,
+        17,
+        10
+      ],
+      "yes": [
+        13
+      ]
+    }
+  ],
+  "cases": {
+    "e_waiting": 101,
+    "e_yes": 64,
+    "m_waiting": 131,
+    "m_yes": 64,
+    "no": 4567,
+    "prefixes": 440,
+    "q_yes": 64,
+    "questions": 5424,
+    "s_forced_before_formation": 73,
+    "s_waiting": 131,
+    "s_yes": 302
+  },
+  "random": {
+    "e_waiting": 79430,
+    "e_yes": 204029,
+    "m_waiting": 120500,
+    "m_yes": 204029,
+    "no": 10805903,
+    "prefixes": 224392,
+    "q_yes": 204029,
+    "questions": 12037976,
+    "s_forced_before_formation": 16328,
+    "s_waiting": 45232,
+    "s_yes": 374824
+  },
+  "real": {
+    "e_waiting": 108,
+    "e_yes": 1445,
+    "m_waiting": 143,
+    "m_yes": 1445,
+    "no": 34681,
+    "prefixes": 282,
+    "q_yes": 1445,
+    "questions": 40996,
+    "s_forced_before_formation": 21,
+    "s_waiting": 88,
+    "s_yes": 1641
+  }
+}

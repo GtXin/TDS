@@ -1,0 +1,1062 @@
+{
+ "cases": [
+  {
+   "id": "1",
+   "c1": [
+    [
+     "up",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "up",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "memo023": [
+    [
+     "up",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     13,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "2",
+   "c1": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "memo023": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     13,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "3",
+   "c1": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     null,
+     "no"
+    ]
+   ],
+   "memo023": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     8,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "4",
+   "c1": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "memo023": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     6,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "5",
+   "c1": [],
+   "c2": [],
+   "memo023": []
+  },
+  {
+   "id": "6",
+   "c1": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     null,
+     "not yet"
+    ]
+   ],
+   "memo023": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     12,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "c1": [
+    [
+     "up",
+     [
+      0,
+      1
+     ],
+     0,
+     8,
+     "yes"
+    ],
+    [
+     "down",
+     [
+      2,
+      3
+     ],
+     8,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "up",
+     [
+      0,
+      1
+     ],
+     0,
+     7,
+     "yes"
+    ],
+    [
+     "down",
+     [
+      2,
+      3
+     ],
+     8,
+     null,
+     "not yet"
+    ]
+   ],
+   "memo023": [
+    [
+     "up",
+     [
+      0,
+      1
+     ],
+     0,
+     8,
+     true
+    ],
+    [
+     "down",
+     [
+      2,
+      3
+     ],
+     8,
+     15,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "8",
+   "c1": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     0,
+     9,
+     "not yet"
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     9,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     0,
+     8,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     9,
+     null,
+     "no"
+    ]
+   ],
+   "memo023": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     0,
+     9,
+     false
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     9,
+     12,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "9",
+   "c1": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     0,
+     14,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     14,
+     18,
+     "not yet"
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     18,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     0,
+     14,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     14,
+     17,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     18,
+     null,
+     "no"
+    ]
+   ],
+   "memo023": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     0,
+     14,
+     true
+    ],
+    [
+     "down",
+     [
+      2,
+      3
+     ],
+     14,
+     22,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "c1": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     1,
+     5,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      1
+     ],
+     5,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     1,
+     4,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      1
+     ],
+     5,
+     null,
+     "not yet"
+    ]
+   ],
+   "memo023": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     1,
+     5,
+     true
+    ],
+    [
+     "panzheng",
+     [
+      1
+     ],
+     5,
+     10,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "11",
+   "c1": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     4,
+     "yes"
+    ],
+    [
+     "up",
+     [
+      1,
+      2
+     ],
+     4,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     3,
+     "yes"
+    ],
+    [
+     "up",
+     [
+      1,
+      2
+     ],
+     4,
+     null,
+     "not yet"
+    ]
+   ],
+   "memo023": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     0,
+     4,
+     true
+    ],
+    [
+     "up",
+     [
+      1,
+      2
+     ],
+     4,
+     13,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "12",
+   "c1": [
+    [
+     "up",
+     [
+      0,
+      1
+     ],
+     0,
+     11,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     11,
+     15,
+     "not yet"
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     15,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "up",
+     [
+      0,
+      1
+     ],
+     0,
+     11,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     11,
+     14,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     15,
+     null,
+     "no"
+    ]
+   ],
+   "memo023": [
+    [
+     "up",
+     [
+      0,
+      1
+     ],
+     0,
+     11,
+     true
+    ],
+    [
+     "up",
+     [
+      2,
+      3
+     ],
+     11,
+     18,
+     false
+    ]
+   ]
+  },
+  {
+   "id": "13",
+   "c1": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     15,
+     "not yet"
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     15,
+     null,
+     "not yet"
+    ]
+   ],
+   "c2": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     14,
+     "yes"
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     15,
+     null,
+     "no"
+    ]
+   ],
+   "memo023": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     15,
+     false
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     15,
+     21,
+     false
+    ]
+   ]
+  }
+ ],
+ "random": {
+  "paths": 10000,
+  "paths_with_repeated_prices": 9691,
+  "c1": {
+   "answers": 219832,
+   "yes": 76430,
+   "no": 0,
+   "not_yet": 143402,
+   "yes_taken_back": 0,
+   "yes_moved": 0,
+   "no_broken": 0,
+   "not_yet_to_yes": 75270,
+   "not_yet_to_no": 0
+  },
+  "c2": {
+   "answers": 221558,
+   "yes": 79020,
+   "no": 108615,
+   "not_yet": 33923,
+   "yes_taken_back": 376,
+   "yes_moved": 0,
+   "no_broken": 8686,
+   "not_yet_to_yes": 26096,
+   "not_yet_to_no": 0
+  },
+  "c3_r1": {
+   "answers": 219832,
+   "yes": 77294,
+   "no": 0,
+   "not_yet": 142538,
+   "yes_taken_back": 0,
+   "yes_moved": 0,
+   "no_broken": 0,
+   "not_yet_to_yes": 75637,
+   "not_yet_to_no": 0
+  },
+  "paths_changed": {
+   "c1_no_ban": 35,
+   "c1_touch_apart": 2020,
+   "c1_with_terminal": 1723,
+   "c1_open_last_flip": 144,
+   "c2_no_ban": 31,
+   "c2_touch_apart": 1854,
+   "c2_with_terminal": 1612,
+   "c2_open_last_flip": 126,
+   "c3_no_ban": 35,
+   "c3_touch_apart": 1976,
+   "c3_with_terminal": 1723,
+   "c3_open_last_flip": 126,
+   "c1_c2_grouping_differs": 126,
+   "c1_c2_answer_differs": 7410,
+   "c1_vs_memo023_grouping": 157,
+   "c3_vs_c1_answers": 102,
+   "c3_vs_c1_grouping_or_cut": 0,
+   "memo023_ban_only": 0
+  }
+ },
+ "real": {
+  "bi-strong_xd-strong": {
+   "segments": 53,
+   "centers": 8,
+   "c1": {
+    "movements": 6,
+    "panzheng": 4,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDP",
+    "answers": 194,
+    "yes": 142,
+    "no": 0,
+    "not_yet": 52,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 42,
+    "not_yet_to_no": 0
+   },
+   "c2": {
+    "movements": 6,
+    "panzheng": 4,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDP",
+    "answers": 197,
+    "yes": 147,
+    "no": 28,
+    "not_yet": 22,
+    "yes_taken_back": 2,
+    "yes_moved": 0,
+    "no_broken": 5,
+    "not_yet_to_yes": 20,
+    "not_yet_to_no": 0
+   },
+   "c3": {
+    "movements": 6,
+    "panzheng": 4,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDP",
+    "answers": 194,
+    "yes": 144,
+    "no": 0,
+    "not_yet": 50,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 40,
+    "not_yet_to_no": 0
+   },
+   "memo023_kinds": "DPPPDP",
+   "witness": {
+    "c1_no_ban": false,
+    "c1_touch_apart": false,
+    "c1_with_terminal": true,
+    "c1_open_last_flip": false,
+    "c2_no_ban": false,
+    "c2_touch_apart": false,
+    "c2_with_terminal": true,
+    "c2_open_last_flip": false,
+    "c3_no_ban": false,
+    "c3_touch_apart": false,
+    "c3_with_terminal": true,
+    "c3_open_last_flip": false,
+    "c1_c2_grouping_differs": false,
+    "c1_c2_answer_differs": false,
+    "c1_vs_memo023_grouping": false,
+    "c3_vs_c1_answers": false,
+    "c3_vs_c1_grouping_or_cut": false,
+    "memo023_ban_only": false
+   }
+  },
+  "bi-strong_xd-weak": {
+   "segments": 57,
+   "centers": 8,
+   "c1": {
+    "movements": 6,
+    "panzheng": 4,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDP",
+    "answers": 210,
+    "yes": 152,
+    "no": 0,
+    "not_yet": 58,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 48,
+    "not_yet_to_no": 0
+   },
+   "c2": {
+    "movements": 6,
+    "panzheng": 4,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDP",
+    "answers": 213,
+    "yes": 159,
+    "no": 32,
+    "not_yet": 22,
+    "yes_taken_back": 2,
+    "yes_moved": 0,
+    "no_broken": 5,
+    "not_yet_to_yes": 20,
+    "not_yet_to_no": 0
+   },
+   "c3": {
+    "movements": 6,
+    "panzheng": 4,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDP",
+    "answers": 210,
+    "yes": 156,
+    "no": 0,
+    "not_yet": 54,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 44,
+    "not_yet_to_no": 0
+   },
+   "memo023_kinds": "DPPPDP",
+   "witness": {
+    "c1_no_ban": false,
+    "c1_touch_apart": false,
+    "c1_with_terminal": true,
+    "c1_open_last_flip": false,
+    "c2_no_ban": false,
+    "c2_touch_apart": false,
+    "c2_with_terminal": true,
+    "c2_open_last_flip": false,
+    "c3_no_ban": false,
+    "c3_touch_apart": false,
+    "c3_with_terminal": true,
+    "c3_open_last_flip": false,
+    "c1_c2_grouping_differs": false,
+    "c1_c2_answer_differs": false,
+    "c1_vs_memo023_grouping": false,
+    "c3_vs_c1_answers": false,
+    "c3_vs_c1_grouping_or_cut": false,
+    "memo023_ban_only": false
+   }
+  },
+  "bi-weak_xd-strong": {
+   "segments": 79,
+   "centers": 12,
+   "c1": {
+    "movements": 10,
+    "panzheng": 8,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDPPPPP",
+    "answers": 393,
+    "yes": 299,
+    "no": 0,
+    "not_yet": 94,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 92,
+    "not_yet_to_no": 0
+   },
+   "c2": {
+    "movements": 10,
+    "panzheng": 8,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDPPPPP",
+    "answers": 396,
+    "yes": 320,
+    "no": 52,
+    "not_yet": 24,
+    "yes_taken_back": 2,
+    "yes_moved": 0,
+    "no_broken": 9,
+    "not_yet_to_yes": 24,
+    "not_yet_to_no": 0
+   },
+   "c3": {
+    "movements": 10,
+    "panzheng": 8,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDPPPPP",
+    "answers": 393,
+    "yes": 317,
+    "no": 0,
+    "not_yet": 76,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 74,
+    "not_yet_to_no": 0
+   },
+   "memo023_kinds": "DPPPDDPPP",
+   "witness": {
+    "c1_no_ban": true,
+    "c1_touch_apart": false,
+    "c1_with_terminal": true,
+    "c1_open_last_flip": false,
+    "c2_no_ban": true,
+    "c2_touch_apart": false,
+    "c2_with_terminal": true,
+    "c2_open_last_flip": false,
+    "c3_no_ban": true,
+    "c3_touch_apart": false,
+    "c3_with_terminal": true,
+    "c3_open_last_flip": false,
+    "c1_c2_grouping_differs": false,
+    "c1_c2_answer_differs": true,
+    "c1_vs_memo023_grouping": true,
+    "c3_vs_c1_answers": false,
+    "c3_vs_c1_grouping_or_cut": false,
+    "memo023_ban_only": false
+   }
+  },
+  "bi-weak_xd-weak": {
+   "segments": 89,
+   "centers": 15,
+   "c1": {
+    "movements": 11,
+    "panzheng": 9,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDPPPPPP",
+    "answers": 469,
+    "yes": 364,
+    "no": 0,
+    "not_yet": 105,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 101,
+    "not_yet_to_no": 0
+   },
+   "c2": {
+    "movements": 11,
+    "panzheng": 9,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDPPPPPP",
+    "answers": 473,
+    "yes": 386,
+    "no": 52,
+    "not_yet": 35,
+    "yes_taken_back": 2,
+    "yes_moved": 0,
+    "no_broken": 8,
+    "not_yet_to_yes": 35,
+    "not_yet_to_no": 0
+   },
+   "c3": {
+    "movements": 11,
+    "panzheng": 9,
+    "up": 0,
+    "down": 2,
+    "kinds": "DPPPDPPPPPP",
+    "answers": 469,
+    "yes": 382,
+    "no": 0,
+    "not_yet": 87,
+    "yes_taken_back": 0,
+    "yes_moved": 0,
+    "no_broken": 0,
+    "not_yet_to_yes": 83,
+    "not_yet_to_no": 0
+   },
+   "memo023_kinds": "DPPPDDPPPP",
+   "witness": {
+    "c1_no_ban": true,
+    "c1_touch_apart": true,
+    "c1_with_terminal": true,
+    "c1_open_last_flip": false,
+    "c2_no_ban": true,
+    "c2_touch_apart": true,
+    "c2_with_terminal": true,
+    "c2_open_last_flip": false,
+    "c3_no_ban": true,
+    "c3_touch_apart": true,
+    "c3_with_terminal": true,
+    "c3_open_last_flip": false,
+    "c1_c2_grouping_differs": false,
+    "c1_c2_answer_differs": true,
+    "c1_vs_memo023_grouping": true,
+    "c3_vs_c1_answers": false,
+    "c3_vs_c1_grouping_or_cut": false,
+    "memo023_ban_only": false
+   }
+  }
+ }
+}

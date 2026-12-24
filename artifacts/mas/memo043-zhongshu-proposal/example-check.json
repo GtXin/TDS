@@ -1,0 +1,67 @@
+{
+  "scope": "arithmetic, not rule validation",
+  "main_prices": [
+    18,
+    12,
+    16,
+    13,
+    19,
+    14,
+    22,
+    18
+  ],
+  "ranges": [
+    [
+      12,
+      18
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      13,
+      19
+    ],
+    [
+      14,
+      19
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      18,
+      22
+    ]
+  ],
+  "core": [
+    13,
+    16
+  ],
+  "A_terminal": 5,
+  "A_confirmation": 6,
+  "B_members": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "B_Z": [
+    0,
+    2,
+    4
+  ],
+  "B_outer": [
+    12,
+    19
+  ],
+  "one_price": 10,
+  "touch_returns": true
+}

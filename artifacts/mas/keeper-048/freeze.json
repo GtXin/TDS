@@ -1,0 +1,32 @@
+{
+  "observed_lot": 12,
+  "screened_memos": 77,
+  "unchanged_memos": 77,
+  "author_overlap_open": 0,
+  "nine_character_overlap_open": 0,
+  "nine_character_overlap_memos": 0,
+  "open_counts": {
+    "body": 501,
+    "editor": 107,
+    "reply": 1420,
+    "question": 916
+  },
+  "held_counts": {
+    "editor": 2,
+    "reply": 48,
+    "question": 8
+  },
+  "open_image_occurrences": 53,
+  "missing": [
+    "L25:14"
+  ],
+  "sha256": {
+    "/Users/coder/Public/EngineGit/TDS/artifacts/mas/define-beichi-048/sentences.csv": "64bf35c8de3e5da89390a58de89d00605bfa668f24990377ba853fe3c058ac22",
+    "/Users/coder/Public/EngineGit/TDS/artifacts/mas/define-beichi-048/coverage.md": "aacdccca36dee1ff07019bc34dfd4cfba5acbb36a1fca9c75b5de495170ab1e7",
+    "/Users/coder/Public/EngineGit/TDS/artifacts/mas/define-beichi-048/sources.tsv": "7083ef671638ebc8c5f2560ade4f8cb49d5b065a8bd0def1d3e8e704daec10be",
+    "/Users/coder/Public/EngineGit/TDS/artifacts/mas/define-beichi-048/charts.txt": "9f7b63ff04430c49e01bb792861f5435f1fc2f78f6ebb0fac3fd18e32e239441",
+    "/Users/coder/Public/EngineGit/TDS/artifacts/mas/keeper-048/held.csv": "8957ee7187b8faf594351800f1f8b32eac02bca261f67ee4396d994bf2228389",
+    "/Users/coder/Public/EngineGit/TDS/artifacts/mas/keeper-048/charts.txt": "985bbd95a6545d46fec85f881b8f5cb1ea65806538b848628a7905a18765a922",
+    "/Users/coder/Public/EngineGit/TDS/artifacts/mas/keeper-048/screen.json": "2a7528326a25839bfed1a98d12e3fa483f57ef83f6dc65af9ce5b9cee35ad84d"
+  }
+}

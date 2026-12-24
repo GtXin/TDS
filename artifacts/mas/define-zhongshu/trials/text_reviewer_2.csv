@@ -1,0 +1,525 @@
+id,source,verdict,reason
+1,L17:45,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+2,L17:47,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+3,L17:57,conflicts,"Clause 1 needs a shared price and three alternating pieces need not have one: 10-12-5-8 gives ZD 10 > ZG 8, so no center."
+4,L17:59,fits,claim on the list: every movement contains a center
+5,L17:109,outside,"trend, consolidation or count of centers in a movement"
+6,L17:201,follows,clause 1: overlap of three consecutive pieces
+7,L17:239,fits,"chart remark, prices missing"
+8,L17:285,fits,"chart remark, prices missing"
+9,L17:299,follows,clause 1: overlap of three consecutive pieces
+10,L17:373,follows,clause 1: overlap of three consecutive pieces
+11,L17:385,follows,clause 1: overlap of three consecutive pieces
+12,L17:535,follows,no limit on later pieces
+13,L17:597,fits,"chart remark, prices missing"
+14,L17:641,outside,"trend, consolidation or count of centers in a movement"
+15,L17:671,fits,"chart remark, prices missing"
+16,L17:965,outside,"trend, consolidation or count of centers in a movement"
+17,L17:1055,follows,clause 1: range by highest low and lowest high of the first three
+18,L17:1103,follows,pieces are always completed
+19,L17:1155,outside,"trend, consolidation or count of centers in a movement"
+20,L17:1165,outside,"about pieces, strokes, bars or gaps, not the center"
+21,L18:24,follows,clause 1: range by highest low and lowest high of the first three
+22,L18:24,follows,clause 1: range by highest low and lowest high of the first three
+23,L18:24,follows,pieces are always completed
+24,L18:28,outside,"trend, consolidation or count of centers in a movement"
+25,L18:40,follows,no limit on later pieces
+26,L18:40,follows,no limit on later pieces
+27,L18:44,outside,"trend, consolidation or count of centers in a movement"
+28,L18:50,follows,"clause 4: at least one piece, and no center, between two centers"
+29,L18:52,follows,"clause 4: at least one piece, and no center, between two centers"
+30,L18:54,follows,"clause 2: no such return, center goes on"
+31,L18:54,follows,a new center needs the old one ended
+32,L18:56,follows,departures and returns are pieces of the list
+33,L18:58,outside,"about pieces, strokes, bars or gaps, not the center"
+34,L18:64,follows,clause 2: ended exactly by a return that does not reach the range
+35,L19:121,outside,"trend, consolidation or count of centers in a movement"
+36,L19:135,outside,larger center or other level
+37,L19:169,follows,departures and returns are pieces of the list
+38,L19:189,conflicts,"A piece has unequal start and end prices, so clause 1 finds no piece and no center on a flat line (10-10-10); the sentence sees a center there."
+39,L19:279,outside,"trend, consolidation or count of centers in a movement"
+40,L19:349,follows,clause 1: range by highest low and lowest high of the first three
+41,L19:399,follows,no limit on later pieces
+42,L19:467,outside,"about pieces, strokes, bars or gaps, not the center"
+43,L19:467,follows,"fewer than three alternating pieces, or none shared: no center"
+44,L19:469,follows,"fewer than three alternating pieces, or none shared: no center"
+45,L19:471,follows,"fewer than three alternating pieces, or none shared: no center"
+46,L19:515,outside,"trend, consolidation or count of centers in a movement"
+47,L19:515,follows,"fewer than three alternating pieces, or none shared: no center"
+48,L19:529,follows,pieces are always completed
+49,L19:555,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+50,L19:637,follows,later pieces of a narrowing triangle stay in the range
+51,L19:689,conflicts,"Clause 1 asks only for a shared price of three pieces, no moving average: 10-5-8-6 is a center wherever the 5-day line runs."
+52,L19:693,fits,claim on the list: every movement contains a center
+53,L19:779,follows,clause 1: overlap of three consecutive pieces
+54,L19:781,fits,"chart remark, prices missing"
+55,L19:819,fits,"chart remark, prices missing"
+56,L19:935,follows,clause 1: overlap of three consecutive pieces
+57,L19:1063,conflicts,"Clause 1 needs a shared price and three alternating pieces need not have one: 10-12-5-8 gives ZD 10 > ZG 8, so no center."
+58,L19:1063,follows,"fewer than three alternating pieces, or none shared: no center"
+59,L19:1063,conflicts,"Clause 1 needs a shared price and three alternating pieces need not have one: 10-12-5-8 gives ZD 10 > ZG 8, so no center."
+60,L19:1209,follows,clause 1: overlap of three consecutive pieces
+61,L19:1285,outside,"trend, consolidation or count of centers in a movement"
+62,L19:1287,follows,pieces are always completed
+63,L19:1309,fits,"chart remark, prices missing"
+64,L19:1369,fits,"chart remark, prices missing"
+65,L20:30,follows,clause 1: range by highest low and lowest high of the first three
+66,L20:36,outside,"trend, consolidation or count of centers in a movement"
+67,L20:38,outside,larger center or other level
+68,L20:44,follows,"clause 2: no such return, center goes on"
+69,L20:44,follows,"clause 2: no such return, center goes on"
+70,L20:46,outside,larger center or other level
+71,L20:48,conflicts,"A piece has unequal start and end prices, so clause 1 finds no piece and no center on a flat line (10-10-10); the sentence sees a center there."
+72,L20:48,conflicts,"A piece has unequal start and end prices, so clause 1 finds no piece and no center on a flat line (10-10-10); the sentence sees a center there."
+73,L20:50,outside,larger center or other level
+74,L20:58,outside,larger center or other level
+75,L20:62,follows,clause 1: range by highest low and lowest high of the first three
+76,L20:62,follows,clause 1: range by highest low and lowest high of the first three
+77,L20:66,conflicts,"Clause 1 takes the shared range of all three pieces, inside prices included: up 0-10, down 10-5, up 5-12 dipping to 3 inside has ZD 5, while the two like-directed pieces alone give 3."
+78,L20:66,conflicts,"Clause 1 takes the shared range of all three pieces, inside prices included: up 0-10, down 10-5, up 5-12 dipping to 3 inside has ZD 5, while the two like-directed pieces alone give 3."
+79,L20:66,outside,names a quantity or position only
+80,L20:66,conflicts,"Clause 1 takes the shared range of all three pieces, inside prices included: up 0-10, down 10-5, up 5-12 dipping to 3 inside has ZD 5, while the two like-directed pieces alone give 3."
+81,L20:68,conflicts,"Clause 1 takes the shared range of all three pieces, inside prices included: up 0-10, down 10-5, up 5-12 dipping to 3 inside has ZD 5, while the two like-directed pieces alone give 3."
+82,L20:70,conflicts,"Clause 2 also ends a center by a return that runs against the Z pieces: on 10-5-8-0-3, range 5 to 8, both Z pieces (10-5 and 8-0) overlap the range, so the sentence says extension, the rule says ended."
+83,L20:72,outside,larger center or other level
+84,L20:72,outside,larger center or other level
+85,L20:74,conflicts,"By clause 2 a return that touches the edge reaches the range, so the center goes on; the sentence already gives a third-kind point: 10-5-8-6-12-8, range 6 to 8, the return stops at exactly 8."
+86,L20:74,conflicts,"By clause 2 a return that touches the edge reaches the range, so the center goes on; the sentence already gives a third-kind point: 10-5-8-6-12-8, range 6 to 8, the return stops at exactly 8."
+87,L20:76,follows,clause 2: only the first return counts
+88,L20:76,outside,"what follows a center, not where it begins or ends"
+89,L20:76,fits,"chart remark, prices missing"
+90,L20:128,conflicts,"Clause 2 also ends a center by a return that runs against the Z pieces: on 10-5-8-0-3, range 5 to 8, both Z pieces (10-5 and 8-0) overlap the range, so the sentence says extension, the rule says ended."
+91,L20:206,outside,larger center or other level
+92,L20:392,conflicts,"Clause 1 works on alternating pieces and asks for a shared price; up, sideways, down is not such a list, and the sentence calls it a center without asking for overlap (0-10, flat at 10, 10-0)."
+93,L20:404,conflicts,"By clause 2 a center may end upwards and never have a third-kind sell point: 10-5-8-6-12-9, range 6 to 8, ended by the return to 9."
+94,L20:412,follows,"clause 2: end or extension, nothing else"
+95,L21:26,follows,"clause 2: no such return, center goes on"
+96,L21:30,outside,"what follows a center, not where it begins or ends"
+97,L21:36,follows,"clause 2: end or extension, nothing else"
+98,L21:40,follows,clause 2: ended exactly by a return that does not reach the range
+99,L21:42,fits,"chart remark, prices missing"
+100,L21:44,fits,"chart remark, prices missing"
+101,L21:46,follows,clause 2 applied to the prices named
+102,L21:58,conflicts,"Clause 1 fixes the range by the three forming pieces: 10-5-8-6-7 keeps 6 to 8, the sentence would narrow it to 6 to 7."
+103,L21:174,follows,clause 1: range by highest low and lowest high of the first three
+104,L21:510,fits,"chart remark, prices missing"
+105,L22:150,fits,"chart remark, prices missing"
+106,L22:442,outside,larger center or other level
+107,L22:474,outside,"trend, consolidation or count of centers in a movement"
+108,L22:476,fits,"chart remark, prices missing"
+109,L22:484,outside,larger center or other level
+110,L22:634,fits,claim on the list: every movement contains a center
+111,L23:554,follows,clause 2: ended exactly by a return that does not reach the range
+112,L23:554,fits,"chart remark, prices missing"
+113,L23:658,fits,"one flat piece allowed as a stand-in, left open"
+114,L23:672,fits,"chart remark, prices missing"
+115,L23:884,conflicts,"By clause 2 a return that touches the edge reaches the range, so the center goes on; the sentence already gives a third-kind point: 10-5-8-6-12-8, range 6 to 8, the return stops at exactly 8."
+116,L24:22,outside,larger center or other level
+117,L24:28,fits,"chart remark, prices missing"
+118,L24:62,conflicts,"Clause 4 lets the first center start with piece 1 whatever the trend: rising 0-10-6-12-8-20-15 has its first center up-down-up (pieces 1 to 3, range 6 to 10), not down-up-down."
+119,L24:118,conflicts,"Clause 4 needs no piece before the first center nor after the last: 10-5-8-6-20-18-22-19 has two centers (pieces 1-3 and 5-7) in 7 pieces, not 9."
+120,L24:150,follows,a piece may go below its end inside; one path is enough
+121,L24:152,conflicts,"Clause 2 counts every price inside the return: with range 6 to 8 a pullback 12-9 that dips to 7 inside has reached the range, though its last leg stays outside."
+122,L25:118,outside,larger center or other level
+123,L25:134,fits,"chart remark, prices missing"
+124,L25:146,fits,claim on the list: every movement contains a center
+125,L25:170,outside,larger center or other level
+126,L25:170,outside,larger center or other level
+127,L25:186,fits,"chart remark, prices missing"
+128,L25:206,outside,larger center or other level
+129,L25:218,follows,clause 1: overlap of three consecutive pieces
+130,L25:220,follows,"fewer than three alternating pieces, or none shared: no center"
+131,L25:222,fits,level of the movements around a center left open
+132,L25:244,conflicts,"Clause 4 lets the first center start with piece 1 whatever the trend: rising 0-10-6-12-8-20-15 has its first center up-down-up (pieces 1 to 3, range 6 to 10), not down-up-down."
+133,L25:564,outside,"trend, consolidation or count of centers in a movement"
+134,L26:182,fits,"chart remark, prices missing"
+135,L27:16,fits,context missing
+136,L27:28,follows,36.7-3.2-15.99-3.12 share 3.2 to 15.99
+137,L27:140,fits,"chart remark, prices missing"
+138,L27:246,fits,"chart remark, prices missing"
+139,L27:418,fits,"chart remark, prices missing"
+140,L27:496,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+141,L27:502,fits,context missing
+142,L28:256,fits,"chart remark, prices missing"
+143,L28:298,follows,"fewer than three alternating pieces, or none shared: no center"
+144,L28:528,conflicts,"A piece has unequal start and end prices, so clause 1 finds no piece and no center on a flat line (10-10-10); the sentence sees a center there."
+145,L28:558,fits,"chart remark, prices missing"
+146,L28:634,follows,clause 1: range by highest low and lowest high of the first three
+147,L28:646,outside,larger center or other level
+148,L29:41,conflicts,After the end clause 4 may find no new center: 10-5-8-0-6-(-10)-(-5)-(-20)-(-15) has range 5 to 8 and DD 0; the return to -5 misses DD and no later three of the right direction share a price.
+149,L29:41,outside,larger center or other level
+150,L29:51,follows,each center has at least three pieces
+151,L29:55,outside,larger center or other level
+152,L29:83,follows,clause 1: range by highest low and lowest high of the first three
+153,L29:101,fits,"chart remark, prices missing"
+154,L29:187,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+155,L29:235,fits,"chart remark, prices missing"
+156,L29:247,outside,"recursion, method or general remark"
+157,L29:295,outside,"recursion, method or general remark"
+158,L29:295,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+159,L29:351,follows,"fewer than three alternating pieces, or none shared: no center"
+160,L29:365,follows,clause 2: ended exactly by a return that does not reach the range
+161,L30:99,follows,"clause 2: no such return, center goes on"
+162,L30:119,follows,"fewer than three alternating pieces, or none shared: no center"
+163,L30:157,outside,"recursion, method or general remark"
+164,L30:287,follows,clause 2: ended exactly by a return that does not reach the range
+165,L31:74,fits,"chart remark, prices missing"
+166,L31:172,fits,"chart remark, prices missing"
+167,L31:172,fits,marking or simplifying left open
+168,L31:196,follows,pieces are always completed
+169,L31:204,fits,"chart remark, prices missing"
+170,L31:204,fits,marking or simplifying left open
+171,L31:204,follows,clause 1: overlap of three consecutive pieces
+172,L31:238,outside,"trend, consolidation or count of centers in a movement"
+173,L31:252,outside,"trend, consolidation or count of centers in a movement"
+174,L31:256,outside,"trend, consolidation or count of centers in a movement"
+175,L31:276,fits,claim on the list: every movement contains a center
+176,L31:276,outside,"trend, consolidation or count of centers in a movement"
+177,L31:276,outside,"recursion, method or general remark"
+178,L31:278,follows,clause 1: overlap of three consecutive pieces
+179,L31:340,follows,clause 1: overlap of three consecutive pieces
+180,L31:468,fits,claim on the list: every movement contains a center
+181,L31:514,fits,"chart remark, prices missing"
+182,L31:536,follows,clause 1: overlap of three consecutive pieces
+183,L31:554,fits,"chart remark, prices missing"
+184,L31:650,follows,segments are the pieces
+185,L31:656,fits,"chart remark, prices missing"
+186,L31:666,fits,level of the movements around a center left open
+187,L31:670,follows,clause 2: ended exactly by a return that does not reach the range
+188,L31:694,follows,clause 1: overlap of three consecutive pieces
+189,L32:28,follows,a new center needs the old one ended
+190,L32:28,follows,clause 2: ended exactly by a return that does not reach the range
+191,L32:28,follows,a new center needs the old one ended
+192,L32:28,outside,larger center or other level
+193,L32:74,fits,"chart remark, prices missing"
+194,L32:78,fits,"chart remark, prices missing"
+195,L32:94,follows,clause 2: ended exactly by a return that does not reach the range
+196,L32:128,fits,claim on the list: nine-piece limit
+197,L32:128,follows,"fewer than three alternating pieces, or none shared: no center"
+198,L32:132,fits,"chart remark, prices missing"
+199,L32:186,follows,clause 1: overlap of three consecutive pieces
+200,L32:226,follows,clause 1: overlap of three consecutive pieces
+201,L33:16,fits,claim on the list: nine-piece limit
+202,L33:16,fits,claim on the list: nine-piece limit
+203,L33:16,fits,claim on the list: nine-piece limit
+204,L33:24,fits,"other decomposition, only allowed"
+205,L33:24,follows,"clause 4: at least one piece, and no center, between two centers"
+206,L33:28,follows,10-5-8-6-12-7-13: two departures upwards
+207,L33:28,outside,"divergence, strength or other buy and sell points"
+208,L33:32,fits,"chart remark, prices missing"
+209,L33:36,follows,clause 2: ended exactly by a return that does not reach the range
+210,L33:360,fits,"chart remark, prices missing"
+211,L34:30,follows,clause 2 applied to the prices named
+212,L34:30,outside,larger center or other level
+213,L34:96,fits,"chart remark, prices missing"
+214,L35:14,outside,"recursion, method or general remark"
+215,L35:16,conflicts,"A piece has unequal start and end prices, so clause 1 finds no piece and no center on a flat line (10-10-10); the sentence sees a center there."
+216,L35:16,outside,"trend, consolidation or count of centers in a movement"
+217,L35:18,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+218,L35:20,fits,claim on the list: every movement contains a center
+219,L35:22,fits,"chart remark, prices missing"
+220,L35:40,fits,"chart remark, prices missing"
+221,L35:42,conflicts,"By clause 2 a return that touches the edge reaches the range, so the center goes on; the sentence already gives a third-kind point: 10-5-8-6-12-8, range 6 to 8, the return stops at exactly 8."
+222,L35:46,follows,clause 2 applied to the prices named
+223,L36:24,fits,claim on the list: nine-piece limit
+224,L36:24,fits,level of the movements around a center left open
+225,L36:34,fits,"chart remark, prices missing"
+226,L36:71,conflicts,Clause 1 needs three pieces; on 10-5-8 two overlapping pieces are there and no center is formed.
+227,L36:72,outside,"about pieces, strokes, bars or gaps, not the center"
+228,L36:92,follows,clause 2: ended exactly by a return that does not reach the range
+229,L37:18,outside,larger center or other level
+230,L37:20,follows,"clause 2: no such return, center goes on"
+231,L37:98,outside,no statement on the center
+232,L37:98,follows,"clause 4: at least one piece, and no center, between two centers"
+233,L37:110,fits,context missing
+234,L37:116,fits,"chart remark, prices missing"
+235,L37:134,follows,clause 2: ended exactly by a return that does not reach the range
+236,L37:166,follows,"only highs and lows of a piece count, inside included"
+237,L37:166,follows,"only highs and lows of a piece count, inside included"
+238,L38:24,fits,"other decomposition, only allowed"
+239,L38:24,fits,"other decomposition, only allowed"
+240,L38:24,fits,"other decomposition, only allowed"
+241,L38:28,fits,"other decomposition, only allowed"
+242,L38:102,follows,clause 2: only the first return counts
+243,L38:114,follows,clause 2: only the first return counts
+244,L38:114,follows,clause 2: ended exactly by a return that does not reach the range
+245,L38:134,outside,"about pieces, strokes, bars or gaps, not the center"
+246,L38:170,fits,context missing
+247,L39:32,outside,"about pieces, strokes, bars or gaps, not the center"
+248,L39:32,conflicts,"Clause 4 starts at the earliest three: with a = 0-10, then 10-5-12-8, the center is a, A1, A2 with range 5 to 10 and A3 only a later member, not A1 to A3 with 8 to 10."
+249,L40:17,fits,"chart remark, prices missing"
+250,L40:39,outside,advice
+251,L41:103,outside,larger center or other level
+252,L41:181,follows,clause 1: overlap of three consecutive pieces
+253,L41:257,fits,"other decomposition, only allowed"
+254,L41:317,follows,clause 2: ended exactly by a return that does not reach the range
+255,L42:106,outside,"trend, consolidation or count of centers in a movement"
+256,L42:112,fits,"other decomposition, only allowed"
+257,L42:160,outside,larger center or other level
+258,L43:42,outside,larger center or other level
+259,L43:46,outside,"trend, consolidation or count of centers in a movement"
+260,L43:100,follows,segments are the pieces
+261,L43:172,outside,larger center or other level
+262,L43:172,outside,"recursion, method or general remark"
+263,L43:172,outside,"recursion, method or general remark"
+264,L44:22,follows,"clause 2: end or extension, nothing else"
+265,L44:24,conflicts,By clause 2 the leaving piece may fall any distance before a return is there: 10-5-8-6-9-(-100) is a large fall without a third-kind point.
+266,L44:186,follows,segments are the pieces
+267,L45:24,outside,"ends of a movement, not of a center"
+268,L45:26,outside,"ends of a movement, not of a center"
+269,L45:46,fits,"chart remark, prices missing"
+270,L46:25,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+271,L46:25,fits,marking or simplifying left open
+272,L46:25,conflicts,"Clause 4 does not keep ranges apart: 0-10-6-20-12-15-0-9-5 gives a center 6 to 10 (ended by the return to 12) and next pieces 6 to 8 with 5 to 9, which overlap."
+273,L46:115,outside,larger center or other level
+274,L47:29,fits,"chart remark, prices missing"
+275,L47:33,outside,"what follows a center, not where it begins or ends"
+276,L47:66,conflicts,"Clause 2 ends a center only by a return that fails to reach it: on 10-5-8-6-12-7 price left 6 to 8 and came back, so it goes on."
+277,L47:91,fits,"chart remark, prices missing"
+278,L47:93,conflicts,Clause 1 counts even one shared price and sets no least width; 10-5-8-7 is a center of 7 to 8.
+279,L47:93,fits,"chart remark, prices missing"
+280,L47:123,follows,clause 1: overlap of three consecutive pieces
+281,L47:123,follows,clause 1: overlap of three consecutive pieces
+282,L48:51,follows,clause 2: ended exactly by a return that does not reach the range
+283,L48:55,follows,"clause 2: end or extension, nothing else"
+284,L48:61,follows,first piece inside third: shared range is the first piece
+285,L48:61,outside,"what follows a center, not where it begins or ends"
+286,L49:22,outside,names a quantity or position only
+287,L49:24,outside,names a quantity or position only
+288,L49:26,outside,names a quantity or position only
+289,L49:28,follows,the last center is found from the list in hand
+290,L49:30,conflicts,"By clause 2 an ended center stays ended: 0-10-6-20-12-15-7, range 6 to 10, ended by the return to 12, no new one formed; price 7 is inside, which the sentence calls extension."
+291,L49:38,follows,"clause 2: no such return, center goes on"
+292,L49:40,follows,"clause 2: no such return, center goes on"
+293,L49:42,follows,"clause 2: end or extension, nothing else"
+294,L49:42,outside,"what follows a center, not where it begins or ends"
+295,L49:56,follows,clause 4 allows overlap: 0-10-6-20-12-15-0-9-5
+296,L49:64,follows,"clause 2: end or extension, nothing else"
+297,L49:66,follows,"clause 2: end or extension, nothing else"
+298,L49:106,outside,names a quantity or position only
+299,L49:118,fits,context missing
+300,L50:44,follows,clause 2 applied to the prices named
+301,L50:48,outside,larger center or other level
+302,L50:176,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+303,L51:60,outside,advice
+304,L51:76,follows,"clause 2: no such return, center goes on"
+305,L51:160,outside,larger center or other level
+306,L51:234,follows,"clause 2: no such return, center goes on"
+307,L51:236,follows,"clause 2: no such return, center goes on"
+308,L51:236,follows,pieces are always completed
+309,L52:82,outside,"recursion, method or general remark"
+310,L52:228,outside,larger center or other level
+311,L52:282,outside,"recursion, method or general remark"
+312,L52:284,follows,clause 1: range by highest low and lowest high of the first three
+313,L52:326,follows,clause 2: ended exactly by a return that does not reach the range
+314,L52:326,outside,"what follows a center, not where it begins or ends"
+315,L52:350,follows,clause 2: ended exactly by a return that does not reach the range
+316,L52:362,outside,no statement on the center
+317,L52:364,follows,"clause 2: no such return, center goes on"
+318,L52:364,follows,"clause 2: no such return, center goes on"
+319,L53:20,follows,clause 1: overlap of three consecutive pieces
+320,L53:26,fits,"other decomposition, only allowed"
+321,L53:29,follows,"clause 2: no such return, center goes on"
+322,L53:32,conflicts,"Clause 1 needs a shared price and three alternating pieces need not have one: 10-12-5-8 gives ZD 10 > ZG 8, so no center."
+323,L53:34,follows,"clause 2: end or extension, nothing else"
+324,L53:34,follows,"clause 2: end or extension, nothing else"
+325,L53:56,conflicts,"By clause 2 a return that touches the edge reaches the range, so the center goes on; the sentence already gives a third-kind point: 10-5-8-6-12-8, range 6 to 8, the return stops at exactly 8."
+326,L53:68,follows,clause 2: ended exactly by a return that does not reach the range
+327,L53:156,fits,claim on the list: every movement contains a center
+328,L54:31,fits,"chart remark, prices missing"
+329,L54:31,follows,"fewer than three alternating pieces, or none shared: no center"
+330,L54:31,follows,touching the edge (d1 = g2) is reaching
+331,L54:31,follows,"return below d1 ends it, also as fourth piece"
+332,L54:41,fits,"other decomposition, only allowed"
+333,L54:45,follows,"clause 4: at least one piece, and no center, between two centers"
+334,L54:51,outside,"what follows a center, not where it begins or ends"
+335,L54:53,fits,"other decomposition, only allowed"
+336,L54:61,fits,"chart remark, prices missing"
+337,L54:61,fits,"chart remark, prices missing"
+338,L54:63,fits,"chart remark, prices missing"
+339,L54:65,fits,"chart remark, prices missing"
+340,L54:67,conflicts,"By clause 2 a center may end upwards and never have a third-kind sell point: 10-5-8-6-12-9, range 6 to 8, ended by the return to 9."
+341,L54:67,conflicts,"By clause 2 a center may end upwards and never have a third-kind sell point: 10-5-8-6-12-9, range 6 to 8, ended by the return to 9."
+342,L54:75,follows,"clause 2: no such return, center goes on"
+343,L54:93,fits,"chart remark, prices missing"
+344,L54:145,conflicts,"Clauses 1 and 4 allow an upward first piece and a new high in the second: 10-5-12-8 is a center of 8 to 10, though the rise passes 10."
+345,L54:157,follows,clause 2: ended exactly by a return that does not reach the range
+346,L54:169,follows,clause 1: overlap of three consecutive pieces
+347,L55:46,fits,"chart remark, prices missing"
+348,L56:58,fits,"chart remark, prices missing"
+349,L56:66,fits,"chart remark, prices missing"
+350,L56:102,follows,clause 2 applied to the prices named
+351,L56:104,outside,larger center or other level
+352,L56:144,fits,"chart remark, prices missing"
+353,L56:146,fits,"other decomposition, only allowed"
+354,L57:28,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+355,L57:30,outside,"about pieces, strokes, bars or gaps, not the center"
+356,L57:34,follows,clause 2 applied to the prices named
+357,L57:34,outside,"about pieces, strokes, bars or gaps, not the center"
+358,L57:42,fits,"other decomposition, only allowed"
+359,L57:42,fits,"other decomposition, only allowed"
+360,L57:44,fits,"chart remark, prices missing"
+361,L58:36,follows,clause 2: ended exactly by a return that does not reach the range
+362,L58:40,conflicts,"By clause 2 a return that stops exactly on the named edge reaches the range, so no end; the sentence needs the price to get past the edge and gives the third-kind point already."
+363,L58:42,outside,"trend, consolidation or count of centers in a movement"
+364,L58:47,outside,"divergence, strength or other buy and sell points"
+365,L58:176,outside,"recursion, method or general remark"
+366,L59:39,fits,"chart remark, prices missing"
+367,L59:47,outside,"about pieces, strokes, bars or gaps, not the center"
+368,L59:51,fits,"chart remark, prices missing"
+369,L59:53,fits,"chart remark, prices missing"
+370,L59:59,outside,larger center or other level
+371,L59:65,fits,claim on the list: nine-piece limit
+372,L60:26,outside,larger center or other level
+373,L60:48,fits,"chart remark, prices missing"
+374,L60:54,fits,"chart remark, prices missing"
+375,L60:68,fits,"chart remark, prices missing"
+376,L60:68,fits,"chart remark, prices missing"
+377,L60:118,follows,clause 2 applied to the prices named
+378,L61:38,outside,"divergence, strength or other buy and sell points"
+379,L61:40,fits,"chart remark, prices missing"
+380,L61:56,conflicts,"By clause 2 the third forming piece may be the leaving piece: 10-5-8-0-3, range 5 to 8, ends with piece 4, not 5."
+381,L61:56,fits,"chart remark, prices missing"
+382,L61:56,fits,"other decomposition, only allowed"
+383,L61:96,fits,"chart remark, prices missing"
+384,L61:96,follows,"clause 2: no such return, center goes on"
+385,L63:17,outside,"recursion, method or general remark"
+386,L63:23,outside,"recursion, method or general remark"
+387,L64:41,fits,"chart remark, prices missing"
+388,L64:41,fits,"chart remark, prices missing"
+389,L64:367,outside,"recursion, method or general remark"
+390,L64:385,outside,"recursion, method or general remark"
+391,L64:417,outside,larger center or other level
+392,L64:435,follows,segments are the pieces
+393,L64:447,follows,segments are the pieces
+394,L64:531,outside,"recursion, method or general remark"
+395,L65:43,outside,"about pieces, strokes, bars or gaps, not the center"
+396,L65:187,follows,segments are the pieces
+397,L65:187,outside,"about pieces, strokes, bars or gaps, not the center"
+398,L65:187,follows,segments are the pieces
+399,L65:189,outside,"recursion, method or general remark"
+400,L65:189,outside,"recursion, method or general remark"
+401,L68:107,follows,segments are the pieces
+402,L68:129,fits,"chart remark, prices missing"
+403,L68:133,fits,"chart remark, prices missing"
+404,L68:155,follows,"clause 2: no such return, center goes on"
+405,L69:127,outside,"recursion, method or general remark"
+406,L69:161,fits,"other decomposition, only allowed"
+407,L69:203,fits,"chart remark, prices missing"
+408,L69:221,fits,"chart remark, prices missing"
+409,L69:221,outside,"what follows a center, not where it begins or ends"
+410,L69:291,fits,"chart remark, prices missing"
+411,L69:335,follows,clause 1: overlap of three consecutive pieces
+412,L69:347,conflicts,"Clause 4 takes only threes whose first piece runs the same way as piece 1 (or the last return): on 10-12-5-8-1-3 pieces 2 to 4 share 5 to 8, which the sentence calls a center, and the rule finds none."
+413,L69:347,fits,claim on the list: nine-piece limit
+414,L69:375,fits,"chart remark, prices missing"
+415,L70:24,outside,"recursion, method or general remark"
+416,L70:24,outside,"recursion, method or general remark"
+417,L70:28,outside,larger center or other level
+418,L70:34,outside,larger center or other level
+419,L70:42,fits,"other decomposition, only allowed"
+420,L70:48,follows,"only highs and lows of a piece count, inside included"
+421,L70:58,follows,"fewer than three alternating pieces, or none shared: no center"
+422,L70:82,follows,segments are the pieces
+423,L70:142,fits,context missing
+424,L71:132,fits,"other decomposition, only allowed"
+425,L71:136,follows,"clause 2: no such return, center goes on"
+426,L72:49,outside,"divergence, strength or other buy and sell points"
+427,L73:21,outside,"trend, consolidation or count of centers in a movement"
+428,L73:103,fits,"chart remark, prices missing"
+429,L74:101,fits,"chart remark, prices missing"
+430,L75:92,follows,clause 1: overlap of three consecutive pieces
+431,L75:110,outside,"about pieces, strokes, bars or gaps, not the center"
+432,L75:116,outside,"about pieces, strokes, bars or gaps, not the center"
+433,L75:124,conflicts,"A piece has unequal start and end prices, so clause 1 finds no piece and no center on a flat line (10-10-10); the sentence sees a center there."
+434,L76:68,fits,"chart remark, prices missing"
+435,L78:70,fits,marking or simplifying left open
+436,L78:70,follows,"only highs and lows of a piece count, inside included"
+437,L78:158,follows,"clause 2: no such return, center goes on"
+438,L79:151,conflicts,"By clause 2 a return that stops exactly on the named edge reaches the range, so no end; the sentence needs the price to get past the edge and gives the third-kind point already."
+439,L79:151,conflicts,"By clause 2 a return that stops exactly on the named edge reaches the range, so no end; the sentence needs the price to get past the edge and gives the third-kind point already."
+440,L80:56,fits,"chart remark, prices missing"
+441,L80:120,fits,"chart remark, prices missing"
+442,L80:122,outside,larger center or other level
+443,L80:126,fits,"chart remark, prices missing"
+444,L80:178,fits,"chart remark, prices missing"
+445,L80:178,follows,clause 2 applied to the prices named
+446,L80:242,fits,"chart remark, prices missing"
+447,L80:286,fits,"chart remark, prices missing"
+448,L80:376,fits,"chart remark, prices missing"
+449,L80:446,outside,"recursion, method or general remark"
+450,L80:466,fits,"chart remark, prices missing"
+451,L81:93,follows,"clause 2: no such return, center goes on"
+452,L81:95,follows,pieces are always completed
+453,L82:34,follows,clause 1: overlap of three consecutive pieces
+454,L82:63,outside,advice
+455,L82:80,outside,"recursion, method or general remark"
+456,L83:19,fits,"other decomposition, only allowed"
+457,L83:21,follows,segments are the pieces
+458,L83:29,outside,"recursion, method or general remark"
+459,L84:63,outside,"recursion, method or general remark"
+460,L84:65,outside,"recursion, method or general remark"
+461,L84:67,outside,"recursion, method or general remark"
+462,L84:217,follows,clause 2 applied to the prices named
+463,L86:247,fits,"chart remark, prices missing"
+464,L87:29,fits,"chart remark, prices missing"
+465,L87:29,fits,"chart remark, prices missing"
+466,L87:47,fits,"chart remark, prices missing"
+467,L87:71,fits,"chart remark, prices missing"
+468,L87:77,outside,advice
+469,L88:26,outside,"ends of a movement, not of a center"
+470,L88:28,outside,"ends of a movement, not of a center"
+471,L88:50,outside,"ends of a movement, not of a center"
+472,L88:150,outside,larger center or other level
+473,L88:170,outside,"divergence, strength or other buy and sell points"
+474,L89:43,fits,claim on the list: every movement contains a center
+475,L89:55,follows,"clause 2: end or extension, nothing else"
+476,L89:57,fits,claim on the list: ending is certain
+477,L89:65,outside,"trend, consolidation or count of centers in a movement"
+478,L89:65,outside,"trend, consolidation or count of centers in a movement"
+479,L89:301,outside,larger center or other level
+480,L91:202,fits,"chart remark, prices missing"
+481,L91:212,fits,"chart remark, prices missing"
+482,L91:252,outside,"divergence, strength or other buy and sell points"
+483,L91:256,conflicts,"By clause 2 a return that stops exactly on the named edge reaches the range, so no end; the sentence needs the price to get past the edge and gives the third-kind point already."
+484,L91:260,fits,claim on the list: nine-piece limit
+485,L92:32,fits,claim on the list: ending is certain
+486,L92:34,outside,names a quantity or position only
+487,L92:36,outside,names a quantity or position only
+488,L92:38,fits,claim on the list: nine-piece limit
+489,L92:40,fits,claim on the list: ending is certain
+490,L92:42,follows,"clause 2: end or extension, nothing else"
+491,L92:44,outside,larger center or other level
+492,L92:212,fits,"chart remark, prices missing"
+493,L95:84,fits,claim on the list: nine-piece limit
+494,L96:65,fits,claim on the list: nine-piece limit
+495,L97:134,fits,"chart remark, prices missing"
+496,L97:138,fits,"chart remark, prices missing"
+497,L97:140,fits,"chart remark, prices missing"
+498,L97:250,outside,"divergence, strength or other buy and sell points"
+499,L97:252,follows,"clause 2: no such return, center goes on"
+500,L98:76,follows,clause 2: ended exactly by a return that does not reach the range
+501,L99:31,outside,"divergence, strength or other buy and sell points"
+502,L99:31,follows,"clause 4: at least one piece, and no center, between two centers"
+503,L99:33,conflicts,"Clause 4 takes the first three: on 0-10-5-15-12-20-14 it makes a, b, c a center (5 to 10), ended by d, and starts looking again at f; the sentence has no center in a to e and one in d, e, f."
+504,L99:35,fits,"other decomposition, only allowed"
+505,L99:37,outside,"recursion, method or general remark"
+506,L99:41,follows,"clause 4: at least one piece, and no center, between two centers"
+507,L99:43,outside,"divergence, strength or other buy and sell points"
+508,L99:143,fits,"chart remark, prices missing"
+509,L99:169,outside,"trend, consolidation or count of centers in a movement"
+510,L99:203,fits,"chart remark, prices missing"
+511,L100:35,follows,"clause 2: no such return, center goes on"
+512,L100:35,fits,"chart remark, prices missing"
+513,L100:45,follows,"clause 2: end or extension, nothing else"
+514,L100:45,outside,no statement on the center
+515,L100:197,fits,claim on the list: nine-piece limit
+516,L100:197,follows,"clause 2: no such return, center goes on"
+517,L101:22,follows,clause 2: ended exactly by a return that does not reach the range
+518,L101:30,outside,"divergence, strength or other buy and sell points"
+519,L101:42,outside,"divergence, strength or other buy and sell points"
+520,L101:42,outside,"divergence, strength or other buy and sell points"
+521,L102:24,outside,"recursion, method or general remark"
+522,L105:507,conflicts,"By clause 2 a center can be over before a second is formed: 10-5-8-6-12-9, ended at 9, only one center, no longer its oscillation."
+523,L106:130,follows,clause 2: ended exactly by a return that does not reach the range
+524,L106:178,outside,"trend, consolidation or count of centers in a movement"

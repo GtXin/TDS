@@ -1,0 +1,24 @@
+test,candidate,base,result,variant,changed
+K1a,A,F01,M,ignore_trend,Y@8
+K1a,B,F01,M,ignore_trend,Y@8
+K1b,A,S04,M,ignore_trend,Y@7
+K1b,B,S04,M,ignore_trend,Y@7
+K1c,A,S04,M,ignore_ended,Y@7
+K1c,B,S04,M,ignore_ended,Y@7
+K1d,A,S04,M,ignore_outside,Y@7
+K1d,B,S04,M,ignore_outside,Y@7
+K2a,A,S12,Y@9,no_small,N
+K2a,B,S12,Y@9,no_small,M
+K2b,A,S12,Y@8,strict_hold,N
+K2b,B,S12,Y@8,strict_hold,N
+K2c,A,S11,Y@22,strict_hold,N
+K2c,B,S11,Y@22,strict_hold,N
+K3,A,S12,N,ignore_phase,Y@9
+K3,B,S12,N,ignore_phase,Y@9
+K4,A,F06,N,stop_at_unknown,M
+K4,B,F06,N,stop_at_unknown,M
+K5a,A,"[10, 16, 12, 20, 17]",N,ignore_direction,P
+K5a,B,"[10, 16, 12, 20, 17]",N,ignore_direction,P
+K5b,A,"[10, 16, 12, 20, 17, 24]",N,omit_contact,P
+K5b,B,"[10, 16, 12, 20, 17, 24]",N,omit_contact,P
+K6,B,"[10, 16, 12, 20, 15, 22, 18]",Y@18,count_seed,N

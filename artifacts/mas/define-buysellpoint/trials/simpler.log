@@ -1,0 +1,7 @@
+added {'added': 23}
+chains 2000
+chains 4000
+chains 6000
+chains 8000
+chains 10000
+cuts {'added': 23, 'frozen': Counter({'questions_per_candidate': 1530, 'snapshots': 255, 'conditions': 41, 'A_P': 36, 'A_Y': 34, 'B_P': 32, 'B_Y': 31}), 'fixed_real': Counter({'questions_per_candidate': 490658, 'A_Y': 1211, 'B_Y': 755, 'snapshots': 282, 'A_P': 107, 'B_P': 59}), 'random': Counter({'questions_per_candidate': 19130298, 'snapshots': 170429, 'conditions': 160429, 'A_Y': 93396, 'A_P': 49766, 'B_Y': 47216, 'B_P': 24402}), 'raw_changed': Counter({'questions_per_candidate': 1962498, 'A_Y': 4930, 'B_Y': 3047, 'snapshots': 1138, 'A_P': 485, 'B_P': 261}), 'fact_grid': Counter({'fills_checked_per_candidate': 864864, 'calls_per_candidate': 169344, 'unequal_state': 8208, 'price_only': 694})}

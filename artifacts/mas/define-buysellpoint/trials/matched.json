@@ -1,0 +1,37 @@
+{
+  "strong/strong": {
+    "full022": 8,
+    "full043": 8,
+    "visible": 8,
+    "same_core": 6,
+    "same_start": 5
+  },
+  "strong/weak": {
+    "full022": 8,
+    "full043": 8,
+    "visible": 8,
+    "same_core": 6,
+    "same_start": 5
+  },
+  "weak/strong": {
+    "full022": 11,
+    "full043": 9,
+    "visible": 9,
+    "same_core": 7,
+    "same_start": 5
+  },
+  "weak/weak": {
+    "full022": 14,
+    "full043": 11,
+    "visible": 10,
+    "same_core": 8,
+    "same_start": 5
+  },
+  "sum": {
+    "full022": 41,
+    "full043": 36,
+    "visible": 35,
+    "same_core": 27,
+    "same_start": 20
+  }
+}

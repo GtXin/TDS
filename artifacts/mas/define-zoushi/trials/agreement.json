@@ -1,0 +1,114 @@
+{
+ "label_c1": {
+  "rows": 40,
+  "same_label": 35,
+  "author_rows": 37,
+  "same_verdict_author": 32,
+  "act_both": [
+   13,
+   18,
+   30
+  ],
+  "act_one": [
+   5,
+   7,
+   16,
+   24
+  ],
+  "counts_A": {
+   "fits": 3,
+   "follows": 8,
+   "outside": 19,
+   "swallowed": 1,
+   "conflicts": 6,
+   "question": 3
+  },
+  "counts_B": {
+   "fits": 4,
+   "follows": 12,
+   "outside": 18,
+   "conflicts": 3,
+   "question": 3
+  },
+  "differ": [
+   [
+    5,
+    "swallowed",
+    "fits"
+   ],
+   [
+    7,
+    "conflicts",
+    "follows"
+   ],
+   [
+    14,
+    "outside",
+    "follows"
+   ],
+   [
+    16,
+    "conflicts",
+    "follows"
+   ],
+   [
+    24,
+    "conflicts",
+    "follows"
+   ]
+  ]
+ },
+ "label_c2": {
+  "rows": 40,
+  "same_label": 36,
+  "author_rows": 37,
+  "same_verdict_author": 33,
+  "act_both": [
+   13,
+   18,
+   30
+  ],
+  "act_one": [
+   5,
+   16,
+   24
+  ],
+  "counts_A": {
+   "fits": 3,
+   "follows": 9,
+   "outside": 19,
+   "swallowed": 1,
+   "conflicts": 5,
+   "question": 3
+  },
+  "counts_B": {
+   "fits": 4,
+   "follows": 12,
+   "outside": 18,
+   "conflicts": 3,
+   "question": 3
+  },
+  "differ": [
+   [
+    5,
+    "swallowed",
+    "fits"
+   ],
+   [
+    14,
+    "outside",
+    "follows"
+   ],
+   [
+    16,
+    "conflicts",
+    "follows"
+   ],
+   [
+    24,
+    "conflicts",
+    "follows"
+   ]
+  ]
+ }
+}

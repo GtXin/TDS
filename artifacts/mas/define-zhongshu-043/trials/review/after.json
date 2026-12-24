@@ -1,0 +1,98 @@
+{
+  "A": {
+    "rows": 1225,
+    "reread": 12,
+    "now_agree": 9,
+    "same": 1177,
+    "different": 48,
+    "actionable_union": 27,
+    "actionable_both": 24,
+    "actionable_only_one": 3,
+    "actionable_differences": 3,
+    "inherited_disagreements": 8,
+    "text1": {
+      "verdicts": {
+        "swallowed": 0,
+        "outside": 982,
+        "conflicts": 27,
+        "silent": 0,
+        "follows": 76,
+        "fits": 140
+      },
+      "inherited": {
+        "swallowed": 0,
+        "outside": 0,
+        "conflicts": 8,
+        "silent": 0,
+        "follows": 0,
+        "fits": 0
+      }
+    },
+    "text2": {
+      "verdicts": {
+        "swallowed": 0,
+        "outside": 1007,
+        "conflicts": 24,
+        "silent": 0,
+        "follows": 79,
+        "fits": 115
+      },
+      "inherited": {
+        "swallowed": 0,
+        "outside": 0,
+        "conflicts": 5,
+        "silent": 0,
+        "follows": 5,
+        "fits": 0
+      }
+    }
+  },
+  "B": {
+    "rows": 1225,
+    "reread": 11,
+    "now_agree": 8,
+    "same": 1176,
+    "different": 49,
+    "actionable_union": 28,
+    "actionable_both": 25,
+    "actionable_only_one": 3,
+    "actionable_differences": 3,
+    "inherited_disagreements": 8,
+    "text1": {
+      "verdicts": {
+        "swallowed": 0,
+        "outside": 981,
+        "conflicts": 28,
+        "silent": 0,
+        "follows": 76,
+        "fits": 140
+      },
+      "inherited": {
+        "swallowed": 0,
+        "outside": 0,
+        "conflicts": 8,
+        "silent": 0,
+        "follows": 0,
+        "fits": 0
+      }
+    },
+    "text2": {
+      "verdicts": {
+        "swallowed": 0,
+        "outside": 1009,
+        "conflicts": 25,
+        "silent": 0,
+        "follows": 76,
+        "fits": 115
+      },
+      "inherited": {
+        "swallowed": 0,
+        "outside": 0,
+        "conflicts": 5,
+        "silent": 0,
+        "follows": 5,
+        "fits": 0
+      }
+    }
+  }
+}

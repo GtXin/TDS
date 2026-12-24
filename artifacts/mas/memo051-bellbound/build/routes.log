@@ -1,0 +1,82 @@
+{ ranges: 457, bars: 22850, largest: 174, smallest: 58 }
+{
+  index: 0,
+  start: 0,
+  controls: [
+     10,  25,  47,  62,  75,
+     83,  98, 108, 122, 136,
+    155, 177, 184, 200, 207,
+    218
+  ],
+  period: 12,
+  frames: 219,
+  stars: 3,
+  buttons: 69,
+  total: 77,
+  flags: [ 0, 16, 33 ],
+  springs: 2,
+  stomps: 4
+}
+{
+  index: 1,
+  start: 50,
+  controls: [
+      3,  11,  21,  29,  45,  52,
+     66,  73,  82,  92, 105, 113,
+    124, 138, 148, 171, 184, 198,
+    207, 220
+  ],
+  period: 12,
+  frames: 221,
+  stars: 3,
+  buttons: 62,
+  total: 73,
+  flags: [ 0, 16, 33 ],
+  springs: 0,
+  stomps: 6
+}
+{
+  index: 2,
+  start: 100,
+  controls: [
+      1,  15,  49,  64,  99,
+    112, 124, 133, 144, 157,
+    168, 176, 185, 201, 218
+  ],
+  period: 12,
+  frames: 219,
+  stars: 3,
+  buttons: 68,
+  total: 79,
+  flags: [ 0, 16, 33 ],
+  springs: 1,
+  stomps: 6
+}
+{ pass: 50, retry: 0, failure: 0 }
+{ pass: 100, retry: 1, failure: 0 }
+{ pass: 150, retry: 1, failure: 0 }
+{ pass: 200, retry: 3, failure: 0 }
+{ pass: 250, retry: 3, failure: 0 }
+{ pass: 300, retry: 3, failure: 0 }
+{ pass: 350, retry: 4, failure: 0 }
+{ pass: 400, retry: 4, failure: 0 }
+{ pass: 450, retry: 4, failure: 0 }
+{ pass: 500, retry: 4, failure: 0 }
+{ pass: 550, retry: 5, failure: 0 }
+{ pass: 600, retry: 5, failure: 0 }
+{ pass: 650, retry: 5, failure: 0 }
+{ pass: 700, retry: 6, failure: 0 }
+{ pass: 750, retry: 6, failure: 0 }
+{ pass: 800, retry: 6, failure: 0 }
+{ pass: 850, retry: 6, failure: 0 }
+{ pass: 900, retry: 6, failure: 0 }
+{ pass: 950, retry: 7, failure: 0 }
+{ pass: 1000, retry: 7, failure: 0 }
+{ pass: 1050, retry: 7, failure: 0 }
+{ pass: 1100, retry: 7, failure: 0 }
+{ pass: 1150, retry: 7, failure: 0 }
+{ pass: 1200, retry: 7, failure: 0 }
+{ pass: 1250, retry: 7, failure: 0 }
+{ pass: 1300, retry: 7, failure: 0 }
+{ pass: 1350, retry: 9, failure: 0 }
+SUMMARY 1371 9 []

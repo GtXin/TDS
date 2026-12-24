@@ -1,0 +1,11 @@
+token,verdict,reason
+0d1ac50161,fits,P1 的转折独立于回枢，规则未判定转折。
+28f1993a35,follows,离开力度较大属于不小于，直接判否。
+130d0a4d31,outside,只谈短线资金安排。
+ebf6ea9c36,silent,三小于六但末价恰平前低，此分支未定。
+a41c70bf2a,conflicts,力度小且末价高于前低应判否。
+ced5a3cc8a,swallowed,练习规则已把 P2 的回枢列为判是的必然后果。
+d99d8539ef,fits,P3 的趋势结束独立给定，不能从回枢规定推出。
+d9ec3b06ba,follows,前后力度相等即判否，创新低也一样。
+4641287665,outside,仅为休息提醒和道别。
+b12f7752c1,conflicts,零小于五且末价创新低，依题应判是。

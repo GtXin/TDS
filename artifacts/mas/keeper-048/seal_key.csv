@@ -1,0 +1,89 @@
+page,token,id,voice,gold,parent,basis
+check1,f568276f4c,,body,outside,,读图建议
+check1,297404ae1f,,body,conflicts,,X>E 为否
+check1,633458f263,,body,fits,,P3 可独立变动
+check1,cc9a381bcf,,body,follows,,未上破即否
+check1,3d4b26873d,,body,swallowed,,P1 写入规则
+check1,097ac7fc92,,body,follows,,不高于包括等于
+check1,67fa3bddf0,,body,silent,,新高且 X=E 未写
+check1,9fc3ed160e,,body,outside,,操作建议
+check1,41e8f4fd7f,,body,conflicts,,X<E 判是
+check1,36c99e0630,,body,fits,,P2 不由转折蕴含
+check2,0d1ac50161,,body,fits,,P1 另判，回到范围未定义为相应转折
+check2,28f1993a35,,body,follows,,X>E 为否
+check2,130d0a4d31,,body,outside,,操作建议
+check2,ebf6ea9c36,,body,silent,,X<E 且平前低未写
+check2,a41c70bf2a,,body,conflicts,,高于前低为否
+check2,ced5a3cc8a,,body,swallowed,,P2 写入规则
+check2,d99d8539ef,,body,fits,,P3 独立
+check2,d9ec3b06ba,,body,follows,,X=E 判否
+check2,4641287665,,body,outside,,日常
+check2,b12f7752c1,,body,conflicts,,X<E 且创新低为是
+part1,2cd4ab3f18,L12:48-1,editor,,,
+part1,ae332808a0,L12:52-1,reply,,,
+part1,ba4f94805c,L12:52-2,reply,,,
+part1,ff63a7e344,,reply,outside,L12:52-2,只谈操作
+part1,966a560fdd,L12:54-1,reply,,,
+part1,f866a5e518,L12:54-2,reply,,,
+part1,858a7048fc,L12:56-1,reply,,,
+part1,6cb6a8df97,L12:56-2,reply,,,
+part1,1b70c8e913,L12:56-3,reply,,,
+part1,50eaef7d9c,,reply,follows,L12:56-3,A3 严格创新高
+part1,170c268c3a,L12:56-4,reply,,,
+part1,61e5a4af58,L12:56-5,reply,,,
+part1,375f6bb920,L12:56-6,reply,,,
+part1,019c9d4239,L12:56-7,reply,,,
+part1,3fb484eba3,,reply,conflicts,L12:56-7,A4 力度须严格减弱
+part1,da01cbc08d,L12:56-8,reply,,,
+part1,2b2a857df4,L12:58-1,reply,,,
+part1,e4df3d26ea,L12:60-1,reply,,,
+part1,bf7f0da3b8,L12:60-2,reply,,,
+part1,8d26d5458b,,reply,outside,L12:60-2,只谈学习
+part1,a3f0aa9ac5,L12:64-1,reply,,,
+part1,a610472af7,L12:64-2,reply,,,
+part1,6d6c4ea65d,L12:64-3,reply,,,
+part1,eba5bb28fa,L12:64-4,reply,,,
+part1,f444f8d995,,reply,conflicts,L12:64-4,A3 未创新低
+part1,b137e1946a,L12:72-1,reply,,,
+part1,f61faf14ce,L12:72-2,reply,,,
+part1,ba2a8a7cee,L12:72-3,reply,,,
+part1,1a69ecbdeb,L12:72-4,reply,,,
+part1,78afedace9,L12:72-5,reply,,,
+part1,e01ca0479e,L12:72-6,reply,,,
+part1,f7c327c388,L12:80-1,question,,,
+part1,9b97c23bdb,L12:84-1,reply,,,
+part1,7a3ad5fa88,L12:90-1,reply,,,
+part1,69ede32abc,L12:92-1,reply,,,
+part1,210cd75ed4,,reply,outside,L12:92-1,只谈周期选择
+part1,fbcebd8313,L12:94-1,reply,,,
+part1,0162552310,L12:96-1,reply,,,
+part1,52e2dec7e3,,reply,follows,L12:96-1,A4 相等不取
+part1,9cc2b4c954,L12:100-1,reply,,,
+part1,b0201a7c7d,L12:100-2,reply,,,
+part1,8b6567a79f,L12:108-1,question,,,
+part1,8e6adebad9,L12:112-1,reply,,,
+part1,187a61d7cc,L12:116-1,question,,,
+part1,4c91673018,L12:118-1,question,,,
+part1,105b5ca8e2,L12:118-2,editor,,,
+part1,9d0463306f,L12:120-1,question,,,
+part1,9f6691a4b0,L12:122-1,question,,,
+part1,0f7d4c6957,L12:126-1,reply,,,
+part1,dcdc21072c,,reply,conflicts,L12:126-1,A1 需相邻两枢
+part1,63429d5354,L12:128-1,reply,,,
+part1,d29058a5d6,L12:130-1,reply,,,
+part1,70dbf7a3ee,L12:130-2,reply,,,
+part1,c034eb8445,L12:138-1,question,,,
+part1,b3e93a723c,L12:142-1,reply,,,
+part1,6b50cdbad6,,reply,follows,L12:142-1,A3 末价取自身最低
+part1,77a89cd0db,L12:150-1,question,,,
+part1,ee2e8e615d,L12:154-1,reply,,,
+part1,023fcf6e19,L12:154-2,reply,,,
+part1,fab5a45d81,L12:156-1,reply,,,
+part1,8b8c0f7c26,L12:162-1,reply,,,
+part1,e6f5e94f85,L12:164-1,reply,,,
+part1,56a6c6fd75,L12:170-1,reply,,,
+part1,407f8ab853,L12:172-1,reply,,,
+part1,6261429b38,L12:174-1,reply,,,
+part1,9ec43454b9,L12:174-2,reply,,,
+part1,30c9a3a42f,,reply,follows,L12:174-2,A2 外围重叠否
+part1,94df6e39bd,L12:184-1,reply,,,

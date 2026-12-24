@@ -1,0 +1,30 @@
+# Task
+
+- **ID:** 20261223-memo044-zoushi-define
+- **Goal:** Follow the memo041 procedure for the one-level movement type 走势类型 on memo022 centers and write memo044 in Chinese (tech-writing workflow, Nakamoto voice), in the memo022 structure.
+- **Inputs:** memo041, memo040, memo022, memo023, memo030, memo038, memo043 (not used as ground), lessons in `references/chan_theory/`, memo022 scanner and memo023 scanner in `src/chanlab/algo/`, real data of memo031 four settings.
+- **Allowed changes:** new `artifacts/mas/define-zoushi/`, `artifacts/mas/define-zoushi-keeper/`, `artifacts/mas/memo044-zoushi/`; new memo044 with figure folder and PDF; memo index with backup; this task; `CodexMemory.md`; `logXW.md`. No change to memo022/023/041, `src/`, tests or data.
+- **Acceptance checks:** every step of memo041 recorded with its deviation; candidate files on disk with SHA-256; data checks reproducible from scripts; memo numbers match the JSON files; quoted lesson lines exist; review rounds with fresh reviewers; status labelled not ready unless signed.
+- **Assignment:** Claude Code as coordinator, keeper and stand-in referee; readers, proposers, minimalist, text reviewers and memo reviewers as separate subagents of one model.
+- **Status:** see Result
+
+# Result and handoff
+
+- **Outcome:** Scaled run through steps 1–7; step 8 not opened. Candidate 2 fails data check 4; candidate 1 (round 2, `candidates/candidate_1.r1.md`) passes the data checks and leaves five text conflicts for the referee. Memo044 written as a proposal, not ready, not signed.
+- **Evidence:** `artifacts/mas/define-zoushi/run_record.md` and the files it names; `docs/memo/memoWX_044_Chan_zoushi.md`; review rounds recorded below.
+- **Blockers:** referee decisions on D2, D3, D5, C3 and the backward self-reference of the ban; seal not opened; one program per candidate instead of two written apart; agents of one model.
+- **Next action:** Sid and KWX decide the five open items of memo044 005; then a full round on all text, then step 8.
+
+## Review rounds
+
+- **Round 1** (fresh logic A, adversarial B, teaching C): all not satisfied. Majors: conflict rows named the wrong center; ban used before named; example 2 order; stability argument missing memo022 facts; memo023 claim cited to memo023 instead of the run's data; data table measured candidate 1 final, not round 2. Repaired by rewriting the memo whole, adding round 2 as candidate 3 in `trials/data_check.py`, example 3 and a three-panel figure.
+- **Round 2** (fresh): all not satisfied, wording only (none found a computation error). Majors: stability argument wrong about opposite-direction steps and silent on undecided steps; 001.d units; strict-reading column label; label vs verdict; example 3 placement. Repaired.
+- **Round 3** (fresh): A satisfied, B satisfied, C first reported satisfied, then in its final report not satisfied (6 major, wording and teaching: version order, 定稿 undefined, Q3 risk missing from 000, figure caption, examples not covering touch/pre-Z0/three-piece open center, one sentence contradicted by example 2); minor fixes listed by them applied afterwards (lone-盘整 case of the argument, reviewer-unchecked row 7 labelled, minimalist's reading labelled), plus the late round-2 teaching points (DD/GG differ from lesson 20's Z-legs, meaning of 推翻, ban in the one-sentence definition, memo031 reference). One regex slip during citation renumbering changed a core value and was fixed and diffed.
+- **PDF:** 9 pages, built with `artifacts/mas/memo044-zoushi/build_pdf.py`; pages 1, 4 and 5 viewed.
+- **Status:** memo reviewed (round 3 satisfied); the definition is not ready and not signed.
+- **Late round-1 adversarial report** (reviewed the 23:22 text): one major, confirmed and repaired — candidate 2's 8,686 broken "no" answers do not come from its open-center range (with that range fixed: 0 taken back, 8,214 broken; `trials/c2_attribution.py`). 001.c now names two separate failures. Minor additions: last trend's type is also provisional; opposite-direction open center ends the previous movement at once; "never taken back" holds only for appending completed segments; memo023 timing compared only where groupings agree. SHA256SUMS now also covers candidate_1.r1.md and trial scripts. Not re-reviewed after this repair.
+- **After round 3:** C's six majors repaired by the coordinator (version sequence and 定稿 defined in 001.c, Q3 risk in 000, caption, note on what examples do not show, sentence fixed earlier). Under the tech-writing rule the memo did not reach three satisfied reviewers within three rounds; it stays labelled not ready, and these repairs are unreviewed.
+- **Late round-2 logic report:** one major (data checks overstated: check 3 unmet, check 1 not done, case 12 partial, segment-level prefixes) and minors; repaired in 002.b, 002.c, 001.d, 002.d row 30, 003 Q6, 004, Appendix A.2/A.3. Unreviewed.
+- **Round-3 adversarial final:** not satisfied (reversed its earlier satisfied). Majors: trends end away from extremes (8/8 real); trend type of last movement provisional (already repaired); L19:515 asks to merge, the ban splits into 下跌+盘整+下跌; 001.b adds two sentences beyond candidate_1.r1.md unreviewed. Disclosed in 001.b, 001.c, 001.d; added 005 item 6. Final state: no round with all three satisfied; memo and definition not ready.
+- **Round-3 logic final:** not satisfied; two majors were errors introduced by post-round repairs (example 2 rebound claim; ban described as 下跌、盘整、下跌 on real data and case 6). Fixed, with check 2 marked unmet, lot stop described as the coordinator's setting, round-2 differences restated. Unreviewed. Final: no round all-satisfied; not ready.
+- **Late round-2 adversarial final:** blocking finding that last-movement trend types are reversed (1,164 answers on seed 41) — disclosed as provisional with example 3 variant and the real-data prefix 上涨; sources L17:1155 and L38:24 conflicts added to 005 item 6; sample filter bias disclosed; run_record pass claims narrowed. Unreviewed.

@@ -1,0 +1,11 @@
+id,verdict,reason
+I01,follows,单枢直接判盘整。
+I02,outside,画面颜色与整列的类型无关。
+I03,conflicts,已查明的空列排除下跌。
+I04,outside,打印安排不涉及分类。
+I05,silent,虽给出两枢的区间却没有多枢分类条款。
+I06,conflicts,单枢判盘整，排除下跌。
+I07,follows,空列查清即依规则排除三类。
+I08,swallowed,规则直接断定待验命题C2在所有路径上成立。
+I09,outside,核对单位的日程不涉及类型。
+I10,follows,单枢判盘整，不能判上涨。

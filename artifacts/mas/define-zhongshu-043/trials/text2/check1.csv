@@ -1,0 +1,11 @@
+token,verdict,reason
+C101,follows,放量且收高于开
+C102,swallowed,待检验命题由未放量一律排除直接保证
+C103,outside,原始记录管理与分类无关
+C104,outside,休息建议与分类无关
+C105,conflicts,放量收低于开须排除
+C106,follows,平量一律排除
+C107,follows,未放量即排除且放量阴线也排除
+C108,silent,放量时缺开收相等的判据
+C109,outside,开市时间与分类无关
+C110,conflicts,缩量一律排除

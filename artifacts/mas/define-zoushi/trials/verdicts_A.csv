@@ -1,0 +1,41 @@
+row,id,label_c1,label_c2,reason
+1,L10:77-2,fits,fits,Market remark: adjustment ends today if bulls win at the 5-day line; prices missing so the rule leaves it open
+2,L16:439-1,follows,follows,A trend has at least two centers of overlapping pieces so it must show clear highs and lows at its level
+3,L16:511-1,outside,outside,Announcement of a later article; says nothing about where a movement begins or ends
+4,L16:699-1,outside,outside,Names the cross-level relation of 盘整 and trend as the core problem; other levels
+5,L17:21-1,swallowed,swallowed,C3 on the list; from the first center on both rules assign every piece to exactly one 盘整/上涨/下跌 by construction
+6,L17:239-1,outside,outside,Says how one center is formed on a chart; center formation is memo 022
+7,L17:553-2,conflicts,follows,C1 rule 3(b) types a one-center movement with no next center 盘整 outright (only later turns); C2 marks the type provisional
+8,L17:769-1,follows,follows,A completed movement with one center is typed 盘整; trends always take two or more centers
+9,L18:26-1,follows,follows,Same definition as row 8: one-center completed movement is 盘整 under the rule
+10,L18:40-1,outside,outside,Remark that extension is the hard point; says nothing on what is or is not a movement
+11,L19:237-1,outside,outside,Fragment of the center definition (three consecutive sub-level types); center formation
+12,L19:489-1,outside,outside,Where a daily center is found (30-minute chart); center formation and levels
+13,L21:30-2,conflicts,conflicts,D5 path: up trend then 盘整 Z then new center above Z gives Z' a new movement not an up trend so 中枢新生 does not form a trend
+14,L21:36-1,outside,outside,About whether a buy point is guaranteed under 盘整; advice and center lifecycle
+15,L22:634-1,follows,follows,Qualified sense; every movement holds at least one center so at least three pieces
+16,L23:220-2,conflicts,conflicts,Part about ours: after a swing leaves the core a trend must follow unless a larger center; D5 path gives a lone 盘整 instead
+17,L24:38-1,outside,outside,Existence of 盘整背驰 followed by third buy point; places no movement end
+18,L25:118-1,conflicts,conflicts,Holds only under non-same-level method (D2); rule allows a same-level 盘整 center between two up trends and does not fold it into a trend
+19,L25:186-2,follows,follows,Type judged from centers (D1); both rules type movements by centers only
+20,L27:20-2,outside,outside,Divergence strength between first and third legs; legs are sub-level types
+21,L31:68-4,question,question,Editor's note (注) on the center split
+22,L33:152-1,outside,outside,Definition of the center; formation is memo 022
+23,L33:174-1,follows,follows,Rule allows 盘整 followed by 盘整 at one level (D2); the larger-level part is outside
+24,L35:16-6,conflicts,conflicts,D5 path: down trend then overlapping Z2 with Z2>Z3>Z4 falling gives Z2 盘整 plus new 下跌 Z3–Z4 not one continuing decline
+25,L35:20-4,outside,outside,How a 30-minute center forms from 5-minute types; other level and center formation
+26,L37:134-4,outside,outside,Operating strategy inside 盘整 until a third-kind point; advice
+27,L38:38-1,outside,outside,Mechanical trading procedure on same-level decomposition; piece ends are segment matters and the rest is advice
+28,L38:38-7,outside,outside,Ends the operation of the up section; advice on pieces
+29,L41:181-1,follows,follows,Up and down trends hold at least two centers; center part is ground
+30,L53:44-2,conflicts,conflicts,Center moved up plus a new center is called an up trend; D5 path makes it 盘整 then new trend; touching-ends part follows
+31,L54:75-3,outside,outside,Oscillation trading by 盘整背驰; advice
+32,L59:71-2,fits,fits,Divergence as sign that a one-sided movement ended is C4-type claim; rule does not use divergence and leaves it open
+33,L77:35-3,outside,outside,Exhaustion gap and the level of the following adjustment; other levels
+34,L83:31-1,outside,outside,Usual difference in shape of adjacent centers in a trend; not what a movement is
+35,L89:65-3,follows,follows,盘整 has one center and a trend two or more without limit
+36,L98:106-1,fits,fits,Forecast on a chart whose prices are missing
+37,L102:352-3,question,question,Editor's note (注) on the author's trade
+38,L105:87-3,outside,outside,Trading in oscillation by 盘整背驰; advice
+39,L105:599-2,question,question,Editor's note (娇) on the actual market
+40,L106:38-1,outside,outside,Exit advice on top divergence in moving-average classes; advice

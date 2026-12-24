@@ -1,0 +1,11 @@
+token,verdict,reason
+C101,follows,量增且11大于10。
+C102,swallowed,待检验命题由量不增一律排除直接保证。
+C103,outside,保存记录的要求无关强日归类。
+C104,outside,休息建议无关归类。
+C105,conflicts,量增但收8低于开12被排除。
+C106,follows,量平已排除。
+C107,follows,量不增被排除且量增收低亦被排除。
+C108,silent,量增且平收这一分支未规定。
+C109,outside,开市时间无关归类。
+C110,conflicts,量跌即被排除。

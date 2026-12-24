@@ -1,0 +1,476 @@
+{
+  "cases": {
+    "A": {
+      "pair_screen": {
+        "changed": 0,
+        "first": null
+      },
+      "pair_bounds": {
+        "changed": 4,
+        "first": "C13"
+      },
+      "positive_width": {
+        "changed": 4,
+        "first": "C06"
+      },
+      "delay_one": {
+        "changed": 35,
+        "first": "C03"
+      },
+      "stop_on_first_miss": {
+        "changed": 2,
+        "first": "C08"
+      },
+      "no_dual_third": {
+        "changed": 8,
+        "first": "C05"
+      },
+      "return_chord": {
+        "changed": 2,
+        "first": "RB7"
+      },
+      "border_exits": {
+        "changed": 9,
+        "first": "C03"
+      },
+      "no_upper": {
+        "changed": 15,
+        "first": "C10"
+      },
+      "no_lower": {
+        "changed": 9,
+        "first": "C04"
+      },
+      "all_outer": {
+        "changed": 0,
+        "first": null
+      },
+      "initial_outer": {
+        "changed": 10,
+        "first": "C16"
+      },
+      "shrink_after_formation": {
+        "changed": 25,
+        "first": "C03"
+      },
+      "from_q": {
+        "changed": 1,
+        "first": "T12"
+      },
+      "after_q": {
+        "changed": 7,
+        "first": "C14"
+      },
+      "no_connector": {
+        "changed": 9,
+        "first": "C14"
+      },
+      "implied_price": {
+        "changed": 0,
+        "first": null
+      },
+      "ignore_direction": {
+        "changed": 1,
+        "first": "D06"
+      },
+      "admit_attempt": {
+        "changed": 22,
+        "first": "C04"
+      }
+    },
+    "B": {
+      "pair_screen": {
+        "changed": 0,
+        "first": null
+      },
+      "pair_bounds": {
+        "changed": 4,
+        "first": "C13"
+      },
+      "positive_width": {
+        "changed": 4,
+        "first": "C06"
+      },
+      "delay_one": {
+        "changed": 35,
+        "first": "C03"
+      },
+      "stop_on_first_miss": {
+        "changed": 2,
+        "first": "C08"
+      },
+      "no_dual_third": {
+        "changed": 8,
+        "first": "C05"
+      },
+      "return_chord": {
+        "changed": 2,
+        "first": "RB7"
+      },
+      "border_exits": {
+        "changed": 9,
+        "first": "C03"
+      },
+      "no_upper": {
+        "changed": 16,
+        "first": "C10"
+      },
+      "no_lower": {
+        "changed": 9,
+        "first": "C04"
+      },
+      "all_outer": {
+        "changed": 0,
+        "first": null
+      },
+      "initial_outer": {
+        "changed": 15,
+        "first": "C04"
+      },
+      "shrink_after_formation": {
+        "changed": 18,
+        "first": "C04"
+      },
+      "from_q": {
+        "changed": 4,
+        "first": "RL3"
+      },
+      "after_q": {
+        "changed": 4,
+        "first": "C14"
+      },
+      "no_connector": {
+        "changed": 9,
+        "first": "C14"
+      },
+      "parity": {
+        "changed": 0,
+        "first": null
+      },
+      "require_direction": {
+        "changed": 1,
+        "first": "D06"
+      },
+      "no_pair": {
+        "changed": 23,
+        "first": "C03"
+      }
+    }
+  },
+  "real": {
+    "A": {
+      "pair_screen": {
+        "changed": 0,
+        "first": null
+      },
+      "pair_bounds": {
+        "changed": 1,
+        "first": "weak/weak"
+      },
+      "positive_width": {
+        "changed": 0,
+        "first": null
+      },
+      "delay_one": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "stop_on_first_miss": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "no_dual_third": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "return_chord": {
+        "changed": 0,
+        "first": null
+      },
+      "border_exits": {
+        "changed": 0,
+        "first": null
+      },
+      "no_upper": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "no_lower": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "all_outer": {
+        "changed": 2,
+        "first": "strong/weak"
+      },
+      "initial_outer": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "shrink_after_formation": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "from_q": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "after_q": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "no_connector": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "implied_price": {
+        "changed": 0,
+        "first": null
+      },
+      "ignore_direction": {
+        "changed": 0,
+        "first": null
+      },
+      "admit_attempt": {
+        "changed": 4,
+        "first": "strong/strong"
+      }
+    },
+    "B": {
+      "pair_screen": {
+        "changed": 0,
+        "first": null
+      },
+      "pair_bounds": {
+        "changed": 1,
+        "first": "weak/weak"
+      },
+      "positive_width": {
+        "changed": 0,
+        "first": null
+      },
+      "delay_one": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "stop_on_first_miss": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "no_dual_third": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "return_chord": {
+        "changed": 0,
+        "first": null
+      },
+      "border_exits": {
+        "changed": 0,
+        "first": null
+      },
+      "no_upper": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "no_lower": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "all_outer": {
+        "changed": 2,
+        "first": "strong/strong"
+      },
+      "initial_outer": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "shrink_after_formation": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "from_q": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "after_q": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "no_connector": {
+        "changed": 4,
+        "first": "strong/strong"
+      },
+      "parity": {
+        "changed": 0,
+        "first": null
+      },
+      "require_direction": {
+        "changed": 0,
+        "first": null
+      },
+      "no_pair": {
+        "changed": 4,
+        "first": "strong/strong"
+      }
+    }
+  },
+  "random": {
+    "A": {
+      "pair_screen": {
+        "changed": 0,
+        "first": null
+      },
+      "pair_bounds": {
+        "changed": 2299,
+        "first": 7
+      },
+      "positive_width": {
+        "changed": 1730,
+        "first": 3
+      },
+      "delay_one": {
+        "changed": 9530,
+        "first": 0
+      },
+      "stop_on_first_miss": {
+        "changed": 1714,
+        "first": 0
+      },
+      "no_dual_third": {
+        "changed": 1447,
+        "first": 0
+      },
+      "return_chord": {
+        "changed": 2526,
+        "first": 3
+      },
+      "border_exits": {
+        "changed": 6345,
+        "first": 0
+      },
+      "no_upper": {
+        "changed": 5183,
+        "first": 0
+      },
+      "no_lower": {
+        "changed": 5114,
+        "first": 0
+      },
+      "all_outer": {
+        "changed": 3459,
+        "first": 1
+      },
+      "initial_outer": {
+        "changed": 7836,
+        "first": 1
+      },
+      "shrink_after_formation": {
+        "changed": 8403,
+        "first": 0
+      },
+      "from_q": {
+        "changed": 1136,
+        "first": 0
+      },
+      "after_q": {
+        "changed": 6168,
+        "first": 1
+      },
+      "no_connector": {
+        "changed": 6986,
+        "first": 0
+      },
+      "implied_price": {
+        "changed": 0,
+        "first": null
+      },
+      "ignore_direction": {
+        "changed": 1418,
+        "first": 11
+      },
+      "admit_attempt": {
+        "changed": 8303,
+        "first": 0
+      }
+    },
+    "B": {
+      "pair_screen": {
+        "changed": 0,
+        "first": null
+      },
+      "pair_bounds": {
+        "changed": 2463,
+        "first": 3
+      },
+      "positive_width": {
+        "changed": 1439,
+        "first": 28
+      },
+      "delay_one": {
+        "changed": 9530,
+        "first": 0
+      },
+      "stop_on_first_miss": {
+        "changed": 1404,
+        "first": 0
+      },
+      "no_dual_third": {
+        "changed": 1460,
+        "first": 0
+      },
+      "return_chord": {
+        "changed": 2507,
+        "first": 3
+      },
+      "border_exits": {
+        "changed": 6929,
+        "first": 0
+      },
+      "no_upper": {
+        "changed": 5273,
+        "first": 0
+      },
+      "no_lower": {
+        "changed": 5206,
+        "first": 0
+      },
+      "all_outer": {
+        "changed": 2925,
+        "first": 1
+      },
+      "initial_outer": {
+        "changed": 8414,
+        "first": 1
+      },
+      "shrink_after_formation": {
+        "changed": 8262,
+        "first": 0
+      },
+      "from_q": {
+        "changed": 4664,
+        "first": 0
+      },
+      "after_q": {
+        "changed": 4152,
+        "first": 1
+      },
+      "no_connector": {
+        "changed": 6916,
+        "first": 0
+      },
+      "parity": {
+        "changed": 0,
+        "first": null
+      },
+      "require_direction": {
+        "changed": 1361,
+        "first": 3
+      },
+      "no_pair": {
+        "changed": 7032,
+        "first": 0
+      }
+    }
+  }
+}

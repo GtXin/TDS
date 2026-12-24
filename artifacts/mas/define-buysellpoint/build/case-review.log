@@ -1,0 +1,30 @@
+cases.csv 0f76383d67fd
+claims.md 0573f74d820b
+ground.md 5403e8e6b368
+query.md cc3c581b3b3e
+decisions.md dfdce93777d8
+inputs/synthetic-anchors.json e05397c99505
+public.csv 8f792598b80e
+reading/joined.csv 3b1e3038ac5d
+reading/one/sorted.csv 0f8bdd8d82e6
+reading/one/reconcile.md d73dbeb2d297
+one original/extra, case headings 735 41
+two original/extra, case headings 727 33
+joined, authored, context, senses, roles 745 731 14 50 Counter({'claim': 214, 'advice': 197, 'example': 178, 'definition': 142})
+author voices Counter({'body': 395, 'reply': 336})
+single, double different, double matching Counter({'same': 607, 'diff': 96, 'single': 28})
+roles outside either ['L101:34-3', 'L101:50-1']
+original def/eg, now other ['L20:412-3', 'L21:284-3', 'L45:22-2', 'L45:40-20', 'L53:44-3', 'L53:108-2', 'L61:160-1', 'L101:40-2']
+questions, kinds, ranks and kind/side 80 Counter({'3': 39, '2': 28, '1': 13}) Counter({'check': 53, 'open': 22, 'probe': 3, 'owner': 1, 'anchors': 1}) Counter({('3', 'B'): 23, ('2', 'B'): 19, ('3', 'S'): 16, ('1', 'B'): 9, ('2', 'S'): 9, ('1', 'S'): 4})
+unique references in cases, in claims 25 59
+P witnesses T08 T01 T04
+P witnesses T09 T02 T05
+P witnesses H74e H74c H74f
+pair C24 S01 core [13, 16] p into return [[15, 8, 8, 15], [8, 20, 8, 20], [20, 17, 17, 20]]
+pair H74c S02 core [18, 22] p into return [[18, 24, 18, 24], [24, 10, 10, 24], [10, 15, 10, 15]]
+anchors C25 17.0 [4.25, 5.0] evidence 6.5
+anchors T14 17.0 [4.25] evidence 6.5
+anchors T15 13.0 [4.25] evidence 6.5
+('S23', 'S24', 'S25') [[8, 15, 8, 15], [15, 9, 7, 15]] osc true, false, null
+('S26', 'S27', 'S28') [[22, 15, 15, 22], [15, 21, 15, 23]] osc true, false, null
+supplementary comparisons checked

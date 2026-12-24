@@ -1,0 +1,170 @@
+{
+  "stage": "B sealed rehearsal only",
+  "scope": "Counts exclude all checks and insertions. Disagreements compare verdicts. Inheritance is counted separately.",
+  "reviewers": {
+    "text1": {
+      "checks": {
+        "check1": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        },
+        "check2": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        }
+      },
+      "controls": {
+        "part1_B": {
+          "correct": 5,
+          "total": 5
+        },
+        "part1_any_error_rows": 0,
+        "part2_B": {
+          "correct": 5,
+          "total": 5
+        },
+        "part2_any_error_rows": 0
+      },
+      "results": {
+        "B": {
+          "verdicts": {
+            "swallowed": 0,
+            "outside": 42,
+            "conflicts": 0,
+            "silent": 1,
+            "follows": 0,
+            "fits": 3
+          },
+          "inherited": {
+            "swallowed": 0,
+            "outside": 0,
+            "conflicts": 0,
+            "silent": 0,
+            "follows": 0,
+            "fits": 0
+          },
+          "inherited_total": 0,
+          "actionable": 1
+        }
+      },
+      "eligible": true
+    },
+    "text2": {
+      "checks": {
+        "check1": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        },
+        "check2": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        }
+      },
+      "controls": {
+        "part1_B": {
+          "correct": 5,
+          "total": 5
+        },
+        "part1_any_error_rows": 0,
+        "part2_B": {
+          "correct": 5,
+          "total": 5
+        },
+        "part2_any_error_rows": 0
+      },
+      "results": {
+        "B": {
+          "verdicts": {
+            "swallowed": 0,
+            "outside": 42,
+            "conflicts": 0,
+            "silent": 0,
+            "follows": 0,
+            "fits": 4
+          },
+          "inherited": {
+            "swallowed": 0,
+            "outside": 0,
+            "conflicts": 0,
+            "silent": 0,
+            "follows": 0,
+            "fits": 0
+          },
+          "inherited_total": 0,
+          "actionable": 0
+        }
+      },
+      "eligible": true
+    }
+  },
+  "comparison": {
+    "B": {
+      "author_rows": 46,
+      "same": 45,
+      "different": 1,
+      "actionable_both": 0,
+      "actionable_only_one": 1,
+      "actionable_union": 1,
+      "actionable_differences": 1,
+      "inherited_disagreements": 0,
+      "paired": {
+        "swallowed": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "outside": {
+          "swallowed": 0,
+          "outside": 42,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "conflicts": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "silent": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 1
+        },
+        "follows": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "fits": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 3
+        }
+      }
+    }
+  },
+  "different_verdict_pairs": 1,
+  "reread_pairs": 1,
+  "reread_unique_rows": 1,
+  "control_pass_both": true
+}

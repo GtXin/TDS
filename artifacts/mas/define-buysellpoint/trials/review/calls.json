@@ -1,0 +1,374 @@
+{
+ "1a": [
+  [
+   7
+  ],
+  "B",
+  1,
+  {
+   "trend": "down",
+   "core": [
+    10,
+    12
+   ],
+   "ended": true,
+   "div": "B",
+   "phase": true,
+   "change": null,
+   "osc": null
+  },
+  "Y@7"
+ ],
+ "1b": [
+  [
+   7,
+   11,
+   8
+  ],
+  "B",
+  2,
+  {
+   "trend": "down",
+   "core": [
+    10,
+    12
+   ],
+   "ended": true,
+   "div": "B",
+   "phase": true,
+   "change": null,
+   "osc": null
+  },
+  "Y@8"
+ ],
+ "1b_no_phase": [
+  [
+   7,
+   11,
+   8
+  ],
+  "B",
+  2,
+  {
+   "trend": "down",
+   "core": [
+    10,
+    12
+   ],
+   "ended": true,
+   "div": "B",
+   "phase": null,
+   "change": null,
+   "osc": null
+  },
+  "M"
+ ],
+ "1c": [
+  [
+   14,
+   10,
+   12,
+   7,
+   11,
+   8
+  ],
+  [
+   0,
+   3,
+   "B"
+  ],
+  "N"
+ ],
+ "2a": [
+  [
+   7,
+   16,
+   13
+  ],
+  "B",
+  2,
+  {
+   "trend": "down",
+   "core": [
+    10,
+    12
+   ],
+   "ended": true,
+   "div": "B",
+   "phase": true,
+   "change": null,
+   "osc": null
+  },
+  "Y@13"
+ ],
+ "2b": [
+  [
+   14,
+   10,
+   12,
+   7,
+   16,
+   13
+  ],
+  [
+   0,
+   3,
+   "B"
+  ],
+  "Y@13"
+ ],
+ "2c_first_stays": [
+  [
+   14,
+   10,
+   12,
+   7,
+   16,
+   13,
+   17,
+   14
+  ],
+  [
+   0,
+   3,
+   "B"
+  ],
+  "Y@13"
+ ],
+ "2c_later": [
+  [
+   14,
+   10,
+   12,
+   7,
+   16,
+   13,
+   17,
+   14
+  ],
+  [
+   0,
+   5,
+   "B"
+  ],
+  "N"
+ ],
+ "3a_None": [
+  [
+   4312,
+   4244,
+   4272
+  ],
+  "S",
+  2,
+  {
+   "trend": "up",
+   "core": [
+    4276,
+    4305
+   ],
+   "ended": true,
+   "div": "S",
+   "phase": null,
+   "change": null,
+   "osc": null
+  },
+  "M"
+ ],
+ "4b_None": [
+  [
+   23,
+   15,
+   21
+  ],
+  "S",
+  2,
+  {
+   "trend": "up",
+   "core": null,
+   "ended": null,
+   "div": "none",
+   "phase": null,
+   "change": "S",
+   "osc": null
+  },
+  "M"
+ ],
+ "3a_True": [
+  [
+   4312,
+   4244,
+   4272
+  ],
+  "S",
+  2,
+  {
+   "trend": "up",
+   "core": [
+    4276,
+    4305
+   ],
+   "ended": true,
+   "div": "S",
+   "phase": true,
+   "change": null,
+   "osc": null
+  },
+  "Y@4272"
+ ],
+ "4b_True": [
+  [
+   23,
+   15,
+   21
+  ],
+  "S",
+  2,
+  {
+   "trend": "up",
+   "core": null,
+   "ended": null,
+   "div": "none",
+   "phase": true,
+   "change": "S",
+   "osc": null
+  },
+  "Y@21"
+ ],
+ "3a_False": [
+  [
+   4312,
+   4244,
+   4272
+  ],
+  "S",
+  2,
+  {
+   "trend": "up",
+   "core": [
+    4276,
+    4305
+   ],
+   "ended": true,
+   "div": "S",
+   "phase": false,
+   "change": null,
+   "osc": null
+  },
+  "N"
+ ],
+ "4b_False": [
+  [
+   23,
+   15,
+   21
+  ],
+  "S",
+  2,
+  {
+   "trend": "up",
+   "core": null,
+   "ended": null,
+   "div": "none",
+   "phase": false,
+   "change": "S",
+   "osc": null
+  },
+  "N"
+ ],
+ "3b": [
+  [
+   4244,
+   4305,
+   4276,
+   4312,
+   4244,
+   4272
+  ],
+  [
+   0,
+   3,
+   "S"
+  ],
+  "Y@4272"
+ ],
+ "3c": [
+  [
+   4305,
+   4276,
+   4312,
+   4244,
+   4272
+  ],
+  [
+   0,
+   2,
+   "S"
+  ],
+  "N"
+ ],
+ "4a": [
+  [
+   23
+  ],
+  "S",
+  1,
+  {
+   "trend": "up",
+   "core": null,
+   "ended": null,
+   "div": "none",
+   "phase": null,
+   "change": "S",
+   "osc": null
+  },
+  "N"
+ ],
+ "5t": [
+  [
+   14,
+   10,
+   12,
+   10,
+   16
+  ],
+  [
+   0,
+   3,
+   "B"
+  ],
+  "P"
+ ],
+ "5a": [
+  [
+   14,
+   10,
+   12,
+   10,
+   16,
+   13
+  ],
+  [
+   0,
+   3,
+   "B"
+  ],
+  "Y@13"
+ ],
+ "5b": [
+  [
+   14,
+   10,
+   12,
+   10,
+   16,
+   11
+  ],
+  [
+   0,
+   3,
+   "B"
+  ],
+  "N"
+ ]
+}

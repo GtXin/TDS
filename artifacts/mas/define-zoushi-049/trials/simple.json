@@ -1,0 +1,30 @@
+{
+  "strong/strong": {
+    "comparisons": 918,
+    "open": 187
+  },
+  "strong/weak": {
+    "comparisons": 986,
+    "open": 207
+  },
+  "weak/strong": {
+    "comparisons": 2349,
+    "open": 370
+  },
+  "weak/weak": {
+    "comparisons": 4134,
+    "open": 499
+  },
+  "random": {
+    "comparisons": 801917,
+    "open": 301951
+  },
+  "overshoot": {
+    "comparisons": 47236,
+    "open": 26061
+  },
+  "hand": {
+    "comparisons": 207,
+    "open": 78
+  }
+}

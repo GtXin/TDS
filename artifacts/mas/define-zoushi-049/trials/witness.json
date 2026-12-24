@@ -1,0 +1,42 @@
+{
+  "strong/strong": {
+    "unknown": 14,
+    "down": 6,
+    "eligible": 22,
+    "out": 14,
+    "up": 8,
+    "forced_member": 6
+  },
+  "strong/weak": {
+    "unknown": 14,
+    "down": 8,
+    "eligible": 26,
+    "out": 14,
+    "up": 6,
+    "forced_member": 2
+  },
+  "weak/strong": {
+    "unknown": 23,
+    "down": 12,
+    "eligible": 34,
+    "out": 23,
+    "up": 11,
+    "forced_member": 12
+  },
+  "weak/weak": {
+    "unknown": 33,
+    "down": 20,
+    "forced_member": 14,
+    "out": 33,
+    "eligible": 52,
+    "up": 13
+  },
+  "random": {
+    "unknown": 23836,
+    "up": 12042,
+    "forced_member": 16556,
+    "out": 23836,
+    "eligible": 31116,
+    "down": 11794
+  }
+}

@@ -1,0 +1,107 @@
+random lists 10000 with inside extremes 4924 centers per list [(1, 2530), (2, 2176), (3, 1988), (4, 1593), (5, 1028), (6, 463), (7, 110), (0, 101)]
+centers 27994 ended 20968 ended with third piece leaving 4566
+
+== 1
+cases {'beginnings': 135, 'pairs': 629, 'lists': 19}
+all plain lists, prices 1-5 {'beginnings': 134186, 'pairs': 575474, 'lists': 17958} {1: 20, 2: 60, 3: 170, 4: 492, 5: 1414, 6: 4074, 7: 11728}
+all lists up to 4 pieces, prices 1-4, any inside extremes {'beginnings': 27492, 'pairs': 80172, 'lists': 5754}
+random {'beginnings': 223513, 'pairs': 3219350, 'lists': 10000}
+
+== 2
+1 OK [(1, 4, 5, 6, 20, 25, 'ended')]
+2 OK [(1, 3, 3, 4, 20, 25, 'ended')]
+3 OK [(1, 3, None, None, 10, 10, 'going on')]
+4 OK []
+5 OK [(1, 5, 6, 7, 13, 16, 'ended'), (9, 12, None, None, 28, 30, 'undecided')]
+6 OK [(1, 5, 6, 7, 13, 16, 'ended'), (7, 9, None, None, 21, 24, 'going on')]
+7 OK [(1, 7, None, None, 13, 16, 'going on')]
+8 OK [(1, 5, 6, 7, 13, 16, 'ended')]
+9 OK [(1, 6, None, None, 13, 16, 'undecided')]
+10 OK [(1, 3, 4, 5, 13, 16, 'ended')]
+11 OK [(1, 9, None, None, 13, 16, 'going on')]
+12 OK [(1, 3, 3, 4, 15, 20, 'ended')]
+13 OK []
+14 OK []
+15 OK [(1, 3, None, None, 13, 16, 'going on')]
+16 OK [(3, 5, 5, 6, 12, 14, 'ended')]
+17 OK [(1, 7, None, None, 13, 16, 'going on')]
+18 OK [(1, 5, 6, 7, 13, 16, 'ended')]
+19 OK [(1, 3, 4, 5, 13, 16, 'ended'), (5, 7, 7, 8, 18, 22, 'ended'), (10, 12, None, None, 9, 13, 'going on')]
+
+== 3
+('not ended', 'inside', 'last piece down') 11606 | 8 4 15 5; piece 1 covers 4-11; piece 3 covers 3-21 | range 4 11 | ends: [13, 12] | goes on: [6]
+('not ended', 'inside', 'last piece up') 11473 | 12 23 10 14; piece 1 covers 10-26; piece 3 covers 8-20 | range 10 20 | ends: [1, 2] | goes on: [10]
+('not ended', 'lower edge', 'last piece down') 9362 | 29 4 26 8 | range 8 26 | ends: [28, 27] | goes on: [9]
+('not ended', 'lower edge', 'last piece up') 3371 | 28 30 5 28; piece 3 covers 1-30 | range 28 30 | ends: [1, 2] | goes on: [1, 28]
+('not ended', 'one-price range', 'last piece down') 729 | 8 1 10 8 | range 8 8 | ends: [10, 9] | goes on: [9, 8]
+('not ended', 'one-price range', 'last piece up') 696 | 25 29 23 25 | range 25 25 | ends: [1, 2] | goes on: [1, 25]
+('not ended', 'upper edge', 'last piece down') 3234 | 2 1 4 2; piece 2 covers 1-10; piece 3 covers 1-9 | range 1 2 | ends: [4, 3] | goes on: [3, 1]
+('not ended', 'upper edge', 'last piece up') 9376 | 15 24 18 24 | range 18 24 | ends: [1, 2] | goes on: [18]
+('not yet decided', 'above', 'last piece runs away', 'later piece') 34095 | 18 11 21 6 23 | range 11 18 | ends: [19] | goes on: [11]
+('not yet decided', 'above', 'last piece runs away', 'third piece') 8219 | 14 16 14 18 | range 14 16 | ends: [17] | goes on: [14]
+('not yet decided', 'above', 'last piece runs towards, reached inside', 'later piece') 1104 | 8 23 18 30 24; piece 1 covers 2-29; piece 4 covers 20-30 | range 18 23 | ends: [25, 24] | goes on: [25, 18]
+('not yet decided', 'above', 'last piece runs towards, reached inside', 'third piece') 180 | 15 10 30 18; piece 1 covers 10-16; piece 3 covers 15-30 | range 15 16 | ends: [19, 17] | goes on: [19, 15]
+('not yet decided', 'below', 'last piece runs away', 'later piece') 34218 | 14 16 14 18 6 | range 14 16 | ends: [7] | goes on: [14]
+('not yet decided', 'below', 'last piece runs away', 'third piece') 8284 | 28 25 28 23 | range 25 28 | ends: [24] | goes on: [25]
+('not yet decided', 'below', 'last piece runs towards, reached inside', 'later piece') 1196 | 23 16 27 13 15; piece 2 covers 10-29; piece 4 covers 11-17 | range 16 23 | ends: [1, 2] | goes on: [1, 16]
+('not yet decided', 'below', 'last piece runs towards, reached inside', 'third piece') 180 | 29 30 27 28; piece 3 covers 25-30 | range 29 30 | ends: [1, 2] | goes on: [1, 29]
+
+== 4
+{'steps': 213513, 'last member taken back, was undecided': 16402} | example 15 17 10 18 12 14 [(1, 4, None, None, 15, 17, 'undecided')] -> [(1, 3, 4, 5, 15, 17, 'ended')]
+
+== 5
+1 share a price | changed 3001 | more than the members changed 3001
+1 one price is enough | changed 1137 | more than the members changed 1137
+2 first | changed 6898 | more than the members changed 6898
+2 later | changed 7108 | more than the members changed 7108
+2 runs towards | changed 1405 | more than the members changed 1405
+2 without reaching | changed 8944 | more than the members changed 8944
+3 forming pieces belong | changed 3521 | more than the members changed 2919
+3 later pieces belong | changed 9167 | more than the members changed 0
+4 earliest | changed 9297 | more than the members changed 9297
+4 way of piece 1 | changed 1594 | more than the members changed 1594
+4 way of the return | changed 3551 | more than the members changed 3551
+4 from the return on | changed 0 | more than the members changed 0
+4 piece between | changed 2919 | more than the members changed 2919
+inside prices | changed 3554 | more than the members changed 3554
+4 from the return on + piece between, both out: 7675
+dropping 'from the return on' on all plain lists to 7 pieces, prices 1-5: 0
+
+== 6
+failures {} of 10000
+
+== 8
+('later piece leaves', 'pieces between', '6+') 15
+('later piece leaves', 'pieces between', 1) 13162
+('later piece leaves', 'pieces between', 3) 1225
+('later piece leaves', 'pieces between', 5) 122
+('later piece leaves', 'same side') 14524
+('later piece leaves', 'starts later') 1362
+('later piece leaves', 'starts with the return') 13162
+('third piece leaves', 'other side') 115
+('third piece leaves', 'pieces between', '6+') 18
+('third piece leaves', 'pieces between', 2) 3388
+('third piece leaves', 'pieces between', 4) 165
+('third piece leaves', 'same side') 2481
+('third piece leaves', 'shares a price') 975
+('third piece leaves', 'starts later') 3571
+next center has leaving piece of old one 0
+('later piece leaves', 'same side') 8 1 10 8 15 13 17 13 [(1, 3, 4, 5, 8, 8, 'ended'), (5, 7, None, None, 13, 15, 'going on')]
+('third piece leaves', 'same side') 8 13 12 16 15 21 14 20 17 [(1, 3, 3, 4, 12, 13, 'ended'), (6, 8, None, None, 17, 20, 'going on')]
+('third piece leaves', 'shares a price') 25 11 28 8 9 7 27 11 21 [(1, 3, 3, 4, 11, 25, 'ended'), (6, 8, None, None, 11, 21, 'going on')]
+('third piece leaves', 'other side') 11 15 7 29 18 20 4 8 6 [(1, 3, 3, 4, 11, 15, 'ended'), (6, 8, None, None, 6, 8, 'going on')]
+exhaustive 6-7 pieces, prices 1-6 {('later piece leaves', 'same side'): 3582}
+-- cutting
+the 10,000 lists | cut 1 | lists 9705 | unchanged 0 | change, then meet again 6049 | never meet before the list ends 3656 | pieces after the cut until they meet: median 8 90% 17 max 35 | centers before meeting, max 6
+the 10,000 lists | cut 2 | lists 9457 | unchanged 1553 | change, then meet again 5010 | never meet before the list ends 2894 | pieces after the cut until they meet: median 7 90% 17 max 34 | centers before meeting, max 6
+the 10,000 lists | cut 3 | lists 9190 | unchanged 0 | change, then meet again 5494 | never meet before the list ends 3696 | pieces after the cut until they meet: median 8 90% 18 max 33 | centers before meeting, max 6
+the 10,000 lists | cut 4 | lists 8900 | unchanged 176 | change, then meet again 5657 | never meet before the list ends 3067 | pieces after the cut until they meet: median 6 90% 16 max 32 | centers before meeting, max 6
+2,000 random walks of 300 pieces, steps 1-20 | cut 1 | lists 2000 | unchanged 0 | change, then meet again 2000 | never meet before the list ends 0 | pieces after the cut until they meet: median 9 90% 19 max 64 | centers before meeting, max 8
+2,000 random walks of 300 pieces, steps 1-20 | cut 2 | lists 2000 | unchanged 289 | change, then meet again 1711 | never meet before the list ends 0 | pieces after the cut until they meet: median 8 90% 20 max 63 | centers before meeting, max 10
+2,000 random walks of 300 pieces, steps 1-20 | cut 3 | lists 2000 | unchanged 0 | change, then meet again 2000 | never meet before the list ends 0 | pieces after the cut until they meet: median 8 90% 19 max 62 | centers before meeting, max 8
+2,000 random walks of 300 pieces, steps 1-20 | cut 4 | lists 2000 | unchanged 79 | change, then meet again 1921 | never meet before the list ends 0 | pieces after the cut until they meet: median 7 90% 19 max 54 | centers before meeting, max 8
+never-ending difference [(0, 42, None, None, 1, 10, 'going on')] [(0, 38, None, None, 5, 6, 'going on')]
+cut exactly before the first piece of a center: {'same': 27994}
+{'undecided': 87476, 'of these the next piece cannot be a return': 2660}
+plain example, shared price 30 20 25 15 19 9 28 21 26 [(1, 3, 3, 4, 20, 25, 'ended'), (6, 8, None, None, 21, 26, 'going on')]
+plain example, other side 30 20 25 15 19 9 40 33 38 [(1, 3, 3, 4, 20, 25, 'ended'), (6, 8, None, None, 33, 38, 'going on')]

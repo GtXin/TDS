@@ -1,0 +1,9 @@
+candidate,side,stage,denominator,outside,fits,follows,conflicts,silent,swallowed,inherited_outside,inherited_fits,inherited_follows,inherited_conflicts,inherited_silent,inherited_swallowed
+A,left,original,1270,925,270,49,26,0,0,0,0,19,7,0,0
+A,left,current,1270,925,269,48,27,0,1,0,0,18,6,0,1
+A,right,original,1270,962,243,34,24,0,7,0,0,6,4,0,7
+A,right,current,1270,962,245,33,30,0,0,0,0,7,8,0,0
+B,left,original,1270,925,270,50,25,0,0,0,0,19,7,0,0
+B,left,current,1270,925,270,50,24,0,1,0,0,18,6,0,1
+B,right,original,1270,962,243,37,21,0,7,0,0,6,4,0,7
+B,right,current,1270,962,245,36,27,0,0,0,0,7,8,0,0

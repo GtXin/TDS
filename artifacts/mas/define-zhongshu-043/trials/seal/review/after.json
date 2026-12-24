@@ -1,0 +1,50 @@
+{
+  "B": {
+    "rows": 46,
+    "reread": 1,
+    "now_agree": 1,
+    "same": 46,
+    "different": 0,
+    "actionable_union": 0,
+    "actionable_both": 0,
+    "actionable_only_one": 0,
+    "actionable_differences": 0,
+    "inherited_disagreements": 0,
+    "text1": {
+      "verdicts": {
+        "swallowed": 0,
+        "outside": 42,
+        "conflicts": 0,
+        "silent": 0,
+        "follows": 0,
+        "fits": 4
+      },
+      "inherited": {
+        "swallowed": 0,
+        "outside": 0,
+        "conflicts": 0,
+        "silent": 0,
+        "follows": 0,
+        "fits": 0
+      }
+    },
+    "text2": {
+      "verdicts": {
+        "swallowed": 0,
+        "outside": 42,
+        "conflicts": 0,
+        "silent": 0,
+        "follows": 0,
+        "fits": 4
+      },
+      "inherited": {
+        "swallowed": 0,
+        "outside": 0,
+        "conflicts": 0,
+        "silent": 0,
+        "follows": 0,
+        "fits": 0
+      }
+    }
+  }
+}

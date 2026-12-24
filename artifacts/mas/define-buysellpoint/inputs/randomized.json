@@ -1,0 +1,20 @@
+{
+ "seed_prices": 20261224050,
+ "seed_facts": 20261224051,
+ "length": [
+  4,
+  28
+ ],
+ "payload_sha256": "388852c27084d1d4ec73ab54ca3a95579e90bacc2e2c6a3f8f1e7939c9ef8253",
+ "gzip_sha256": "3443e51d13008b1f764c4a94364510b1e2c376ca4d67d4f217773f798818b22c",
+ "paths": 10000,
+ "stages_including_zero": 170429,
+ "segments": 160429,
+ "extreme_beyond_endpoint": 81046,
+ "paths_with_repeated_knot": 9395,
+ "direction_S": 4967,
+ "some_missing_fact": 3960,
+ "second_questions": 150429,
+ "direction_B": 5033,
+ "unique_price_chains": 10000
+}

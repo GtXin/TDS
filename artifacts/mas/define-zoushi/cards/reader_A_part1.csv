@@ -1,0 +1,276 @@
+reader,source,voice,role,sense,question,text,says
+A,L15:28,body,definition,,2;C3,对于市场走势，有一个是“不患”的，就是走势的三种分类：上涨、下跌、盘整。所有走势都可以分解成这三种情况。,"Early lesson: all movement splits into three kinds, up, down, consolidation."
+A,L15:30,body,definition,,1;2,首先必须明确的是，所有上涨、下跌、盘整都建立在一定的周期图表上，例如在日线上的盘整，在30分钟线上可能就是上涨或下跌，因此，一定的图表是判断的基础,The type of a movement depends on the chart level.
+A,L15:36,body,definition,,2,盘整：最近一个高点比前一高点高，且最近一个低点比前一低点低；或者最近一个高点比前一高点低，且最近一个低点比前一低点高。,Early (pre-center) definition of consolidation by highs and lows; later superseded.
+A,L15:46,body,claim,,4,转折，一般只有两种：一、“湿吻”后继续原趋势形成陷阱后回头制造出转折；二、出现盘整，以时间换空间地形成转折。,A reversal happens either after a trap at the end of the trend or through a consolidation.
+A,L15:48,body,claim,,2;C4,必须注意：没有趋势，没有背驰。在盘整中是无所谓“背驰”的，这点是必须特别明确的。,"Divergence exists only in trends, not in consolidations."
+A,L15:92,reply,claim,,4,形成趋势后再谈背驰.对于一段趋势来说背驰只会一次.,A trend has exactly one divergence; talk of divergence only once a trend exists.
+A,L15:150,reply,definition,,2,"形成趋势的才算面积,否则不断缠绕的,是盘整.",Repeated tangling without a trend is a consolidation.
+A,L15:234,reply,claim,,2,"盘整不是趋势,当然不算.",A consolidation is not a trend.
+A,L15:408,reply,claim,,2,因为如果是趋势，一定会有两次以上的缠绕，而没有趋势没有背驰。,A trend must have at least two tanglings (early analogue of two centers).
+A,L15:1244,reply,claim,,2;C4,背驰是趋势和趋势比，和盘整无关,"Divergence compares trend with trend, not consolidation."
+A,L15:1282-1,reply,claim,ended,4,要找盘整图形结束的，没结束的只不过是箱型，对比一下038004的完美5波就知道了。,A consolidation that has not ended is only a box; look for ended ones.
+A,L15:1282-2,reply,claim,qualified,4,993要盘整图形完美以后才可能大表现。,A big move comes only after the consolidation pattern is complete.
+A,L16:19-1,body,definition,,2,上涨、下跌构成趋势，如何判断趋势与盘整，是判断走势的核心问题,Up and down make trend; telling trend from consolidation is the core question.
+A,L16:19-2,body,claim,,1,一个最基本的问题就是，走势是分级别的，在30分钟上的上涨，可能在日线图上只是盘整的一段甚至是下跌中的反弹,A rise at one level may be only part of a consolidation or a rebound one level up.
+A,L16:21,body,definition,,1,上涨、下跌、盘整三种基本走势，有六种组合可能代表着三类不同的走势：,"Combinations of consecutive types: trap, reversal, relay."
+A,L16:25,body,definition,,1,反转式：上涨 盘整 下跌；下跌 盘整 上涨。,Reversal pattern: up-consolidation-down and the reverse.
+A,L16:27,body,definition,,1,中继式：上涨 盘整 上涨；下跌 盘整 下跌。,Relay pattern: up-consolidation-up and down-consolidation-down.
+A,L16:31,body,claim,,1;C3,市场的走势，都可能通过这三类走势得以分解和研究。,All movement can be decomposed by these patterns.
+A,L16:33,body,claim,,4,而在下跌时买入，唯一需要躲避的风险有两个：一、该段跌势未尽；二、该段跌势虽尽，但盘整后出现下一轮跌势。,A down movement may not yet be over; or be over and followed by consolidation then another down.
+A,L16:35,body,claim,,1,因为盘整后出现的结果有两种：上涨、下跌,After a consolidation comes either up or down.
+A,L16:39,body,claim,,1,如果是上涨下跌上涨，那意味着这种走势在上一级别的图形中是一个盘整,Up-down-up at one level is a consolidation one level up.
+A,L16:41-1,body,claim,,3;4,显然，这个下跌是跌破前面盘整的，否则就不会构成“盘整下跌”型，只会仍是盘整。,A down after consolidation must break below it; otherwise it is still the consolidation.
+A,L16:41-2,body,claim,,1,对于“上涨盘整下跌”的，也实质上构成高一级别的盘整,Up-consolidation-down is a consolidation one level up.
+A,L16:51,body,claim,,3,因为这股票将至少回升到“下跌盘整下跌”的盘整区域,"After first buy point of down-cons-down, price returns at least to the consolidation zone."
+A,L16:61,body,example,,3,2004年9月10日到2005年3月14日，构成盘整走势；,Example: dated boundaries of a consolidation in down-cons-down.
+A,L16:65,body,example,,3,也就是说，从2004年6月2日到2005年7月27日，构成标准的“下跌盘整下跌”的走势,Example: a full down-cons-down with start and end dates.
+A,L16:73,body,example,,3,11月22日10点到11月30日11点构成盘整；,Example: dated consolidation between two rises.
+A,L16:219,reply,definition,,2,只要走出盘整的形态就是盘整，和时间根本没关系。,"Consolidation is defined by shape, not duration."
+A,L16:231,reply,example,,1,该段走势在日线上只构成一个下跌,The same stretch is one down at daily level but down-cons-down at 30 min.
+A,L16:247,reply,claim,,4,注意，这里并不需要预测，只要看前面已经走出来的图形。,"Type is read from what has already printed, not predicted."
+A,L16:291,reply,claim,,2;C4,背驰是趋势与趋势之间的比较，你不先找出两段趋势来，哪里有背驰可言？,Divergence needs two trends first.
+A,L16:335,reply,claim,,2;C4,背驰是趋势与趋势之间的比较，你不先找出两段趋势来，哪里有背驰可言？,Duplicate: divergence needs two trends.
+A,L16:339,reply,example,,1,"你所的那段走势力，在5分钟图上是对的，是""下跌+盘整+下跌""，但在30分钟上就只是一个下跌。",Down-cons-down at 5 min is a single down at 30 min.
+A,L16:355,reply,claim,,4,"任何非盘整性的转折性上涨，都是在某一级别的""下跌+盘整+下跌""后形成的。下跌反之。",Any non-consolidation reversal up follows a down-cons-down of some level.
+A,L16:391,reply,definition,,2,日线上如果要构成下跌，要很明显地看出至少两个高点，两个低点。,A daily down needs at least two clear highs and two clear lows.
+A,L16:409,reply,example,,2,盘整，会构成各种不同的图形，这是一种特殊的盘整图形，叫顺势平台，这是盘整里最弱的一种。,A falling 'with-trend platform' (new low) still counts as a consolidation.
+A,L16:411,reply,definition,,2,由于现在没说到价值中枢的概念，所以有关趋势与盘整的最严格定义没法给出,The strict definition of trend and consolidation needs the center.
+A,L16:413,reply,definition,,2,所以现在各位先用这个通用的，但不完全严格的定义来找趋势与盘整，该定义唯一不精确的地方就是这个顺势平台,The high/low definition is provisional; its only flaw is the platform case.
+A,L16:423,reply,claim,,2;C4,背驰是趋势与趋势之间的比较，你不先找出两段趋势来，哪里有背驰可言？,Duplicate: divergence needs two trends.
+A,L16:427,reply,example,,1,"你所的那段走势力，在5分钟图上是对的，是""下跌+盘整+下跌""，但在30分钟上就只是一个下跌。",Duplicate: level changes the grouping.
+A,L16:439,reply,definition,,1;2,"注意，在一个级别的趋势里，必须出现明显的高、低点，这在30分钟里是没有的，而5分钟或者1分钟里是明显的。所以说在5分钟里是""下跌+盘整+下跌""，而30分钟里合起来只算一个下跌。",A trend at a level needs clear highs/lows at that level; lower-level types merge into one.
+A,L16:501,reply,claim,,4,趋势的改变往往是从其他级别的改变开始的,A change of trend often begins with a change at another level.
+A,L16:537,body,claim,,4,"再告诉各位一个缠中说禅定律：任何非盘整性的转折性上涨，都是在某一级别的""下跌+盘整+下跌""后形成的。下跌反之。",Duplicate of reversal law.
+A,L16:551,reply,claim,,4,"某一级别的""下跌+盘整+下跌""后，也必然导致某级别的非盘整性的转折性上涨。",Converse: a down-cons-down necessarily leads to a non-consolidation rise of some level.
+A,L16:555,reply,claim,,1,离开级别谈趋势是没意义的，30分钟的趋势，在日线上可能就是盘整,Trend is only meaningful at a level.
+A,L16:563,body,claim,,1,1、离开级别，无所谓趋势。,No trend apart from a level.
+A,L16:565,body,claim,,2;C4,背驰是前后趋势间的比较，也就是说，在同一级别图上存在两段同方向的趋势是出现背驰的前提。,Divergence presupposes two same-direction trends at one level.
+A,L16:567,body,definition,,1;3,3、趋势、盘整等，都必须要图上有明显的高低点。没有明显高低点的，只能构成趋势或盘整中的一段。,"Without clear highs/lows a stretch is only a part of a trend or consolidation, not a movement."
+A,L16:603,reply,claim,,3,答：某一级别中盘整低点是由低一级别的买点形成的；同理，某一级别中盘整高点是由低一级别的卖点形成的。,Highs/lows of a consolidation are made by lower-level sell/buy points.
+A,L16:985,reply,claim,,1;3,整个通道式的下跌只能算趋势中的一段，而不能算是趋势。,"A narrow channel down is only a part of a trend, not a trend."
+A,L16:987,reply,claim,,1,但如果看5分钟或30分钟线，这个日线上不能算趋势的，就能明显地显示出趋势图形的基本特征，在这些低级别中，趋势就是成立的。,The same stretch is a trend at lower levels.
+A,L16:991,body,claim,ended,C1,对于任何级别的图形，趋势与盘整都是要完成的。,Trends and consolidations at every level must complete.
+A,L17:21,body,claim,,2;C3,任何级别的所有走势，都能分解成趋势与盘整两类，而趋势又分为上涨与下跌两类。,All movement splits into trend and consolidation; trend into up and down.
+A,L17:29,body,claim,ended,C1,“缠中说禅技术分析基本原理一”：任何级别的任何走势类型终要完成。后面一句用更简练的话，就是“走势终完美”。,Principle 1: every movement type of every level must complete.
+A,L17:31,body,claim,,C1;C3,这个原理的重要性在于把实践中总结出来的、很难实用的、静态的“所有级别的走势都能分解成趋势与盘整”，转化成动态的、可以实用的“走势类型终要完成”,Principle 1 turns the static decomposition into a dynamic statement.
+A,L17:37,body,claim,,4,而在任何一个走势的当下，无论前面是盘整还是趋势，都有一个两难的问题：究竟是继续延续还是改变。,At any moment the current movement may continue or change; this cannot be decided.
+A,L17:41,body,claim,ended,C1,“走势终完美”，而走势“不患”地可以分解成趋势与盘整，换言之，“趋势终完美，盘整也终完美”。,Trends and consolidations both eventually complete.
+A,L17:43,body,claim,ended,4;C1,“走势终完美”这句话有两个不可分割的方面：任何走势，无论是趋势还是盘整，在图形上最终都要完成。另一方面，一旦某种类型的走势完成以后，就会转化为其他类型的走势,Each movement completes and then turns into a movement of another type.
+A,L17:45,body,definition,,1,为了深入研究这复杂问题，必须先引入缠中说禅走势中枢的概念：某级别走势类型中，被至少三个连续次级别走势类型所重叠的部分，称为缠中说禅走势中枢。,A center lies inside a movement type and is the overlap of three consecutive lower-level movements.
+A,L17:51,body,definition,ended,2,缠中说禅盘整：在任何级别的任何走势中，某完成的走势类型只包含一个缠中说禅走势中枢，就称为该级别的缠中说禅盘整。,A completed movement with exactly one center is a consolidation.
+A,L17:53,body,definition,ended,2,缠中说禅趋势：在任何级别的任何走势中，某完成的走势类型至少包含两个以上依次同向的缠中说禅走势中枢，就称为该级别的缠中说禅趋势。,A completed movement with two or more same-direction successive centers is a trend.
+A,L17:59,body,claim,ended,C2,“缠中说禅技术分析基本原理二”：任何级别任何完成的走势类型，必然包含一个以上的缠中说禅走势中枢。,Principle 2: every completed movement contains at least one center.
+A,L17:63,body,claim,,1;C3,“缠中说禅走势分解定理一”：任何级别的任何走势，都可以分解成同级别“盘整”、“下跌”与“上涨”三种走势类型的连接。,Decomposition theorem 1: any movement is a concatenation of same-level types.
+A,L17:65,body,claim,,3,“缠中说禅走势分解定理二“：任何级别的任何走势类型，都至少由三段以上次级别走势类型构成。,Decomposition theorem 2: each movement type has at least three lower-level pieces.
+A,L17:67-1,body,claim,ended,4,因为某种类型的走势完成以后就会转化为其他类型的走势，对于下跌的走势来说，一旦完成，只能转化为上涨与盘整,After a completed down comes only up or consolidation.
+A,L17:67-2,body,claim,qualified,3;4,因为上涨和盘整必然要在图形上完成，而上涨和盘整在图形上的要求，是必须包含三个以上的次级别运动，因此后面必须还至少有一个向上的次级别运动,"A movement needs at least three lower-level moves, so after two there must be a third."
+A,L17:77,body,claim,,4;C4,“缠中说禅趋势转折定律”：任何级别的上涨转折都是由某级别的第一类卖点构成的；任何的下跌转折都是由某级别的第一类买点构成的。,Every turn of an up is made by a first-kind sell point of some level.
+A,L17:85,body,example,,2,这唯一的原因就是因为后者在日线的下跌中并不构成日线级别的缠中说禅走势中枢，而在30分钟线上，这个中枢是明确的。,Whether down-cons-down holds at a level depends on a center at that level.
+A,L17:89-1,body,example,,2,其后的上涨，对600497驰宏锌锗， 2005年7月27日到10月25日，明确地出现在日线上的上涨走势,Example: a daily rise with two daily centers.
+A,L17:89-2,body,example,,2,而580991从2006年10月23日到12月13日，只构成日线上的盘整走势,Example: one daily center gives a daily consolidation.
+A,L17:91,body,example,,1,二、其后的第一段走势，一个是日线上涨，一个是日线盘整。,The first movement after the low differs in type.
+A,L17:95,body,claim,,3,1、 连接两相邻同级别缠中说禅走势中枢的一定是趋势吗？一定是次级别的趋势吗？,Exercise: what connects two adjacent centers.
+A,L17:97,body,claim,,4;C4,背驰是两相邻同向趋势间，后者比前者的走势力度减弱所造成的,Divergence: the later of two adjacent same-direction trends is weaker.
+A,L17:109,body,claim,,1,因为有了中枢的概念，盘整、趋势都包含其中的，那是比盘整、趋势更基本的概念。,The center is more basic than consolidation and trend.
+A,L17:217,reply,example,,3,都不对，是11月8日到11月28日，是三个次级趋势构成 。,Example: the daily center made by three lower-level moves.
+A,L17:239,body,example,,3,580991从11月8日到11月28日，三个次级趋势构成的日线中枢 。,Duplicate example of the center.
+A,L17:277,body,example,,3,580991从11月8日到11月28日，三个次级趋势构成的日线中枢 。,Duplicate example of the center.
+A,L17:333,reply,claim,,1,谁告诉你股票一定要走出“下跌+盘整+下跌”的？基本概念要搞清楚。,Down-cons-down is not obligatory.
+A,L17:353,body,example,,1,把一个好好的“上涨+盘整+上涨”弄成“上涨+盘整+下跌”,Type sequences applied to a macro situation.
+A,L17:553,reply,claim,,2;4,但一个中枢后的走势就是“盘整”，是错的，先把决定论的思维方式废掉才行。,One center so far does not decide that the movement is a consolidation.
+A,L17:599,body,claim,,3;4,这个意味着什么？意味着目前在周线级别上，只是一个大的走势类型的第一段,"Without a weekly center, the weekly movement is only at its first piece."
+A,L17:611,reply,definition,,2,这应该很清楚的，走势类型三种：上涨、下跌、盘整。上涨、下跌合起来叫趋势。,Three movement types; up and down together are trend.
+A,L17:641,reply,claim,,2,谁告诉你走势中枢一定要两个的，盘整有多少个？,A consolidation has one center; two are not needed.
+A,L17:669,reply,claim,,1,你的问题在于把“下跌+盘整+下跌”和“下跌”搞混了。,Down-cons-down is not the same as a single down.
+A,L17:671,reply,example,ended,4,580991，从上市到10月23日，在日线上构成“下跌”走势(娇：后期的盘整类型），其后是一个未完成的走势类型，暂时只构成一个中枢。,"A completed daily down, then an unfinished movement with one center so far."
+A,L17:673,reply,example,ended,1,而在30分钟线上，6月2日至10月23日是典型的“下跌+盘整+下跌”，是三种完成的走势类型的连接,At 30 min the same stretch is three completed movements.
+A,L17:763,body,definition,,2,走势类型：上涨、下跌、盘整。,"Movement types: up, down, consolidation."
+A,L17:771,body,definition,ended,2,缠中说禅趋势：在任何级别的任何走势中，某完成的走势类型至少包含两个以上依次同向的缠中说禅走势中枢，就称为该级别的缠中说禅趋势。该方向向上就称为上涨，向下就称为下跌。,Trend definition with direction naming up/down.
+A,L17:789,body,example,ended,4,580991，从上市到10月23日，在日线上构成“下跌”走势，其后是一个未完成的走势类型，暂时只构成一个中枢。,Duplicate: completed down then unfinished movement.
+A,L17:791,body,example,ended,1,而在30分钟线上，6月2日至10月23日是典型的“下跌+盘整+下跌”，是三种完成的走势类型的连接,Duplicate: three completed movements at 30 min.
+A,L17:885,reply,claim,,1,“下跌＋盘整＋下跌”不算什么法则，只是一种比较有用的形态，高级别盘整，低级别出现“下跌＋盘整＋下跌”的情况很常见,"Down-cons-down is a pattern, often inside a higher-level consolidation."
+A,L17:901,reply,example,,2,首先把级别明确，站在日线的角度，并没有什么背弛，因为根本就没有可比较的趋势。,At daily level there are no trends to compare.
+A,L17:959,reply,claim,,1,不要把“上涨+盘整+上涨”和单纯的“上涨”混淆了。前者是三个走势类型的连接构成，而后者是一个单纯的走势类型。,Up-cons-up is three movements; a single up is one movement.
+A,L17:971,reply,claim,,2,盘整不是一种走势类型吗？为什么都一定要构成趋势？,Consolidation is a movement type in its own right.
+A,L17:997,reply,example,,2,首先把级别明确，站在日线的角度，并没有什么背弛，因为根本就没有可比较的趋势。,Duplicate.
+A,L17:1103,reply,claim,ended,3,错，次级别的前三个走势类型都是完成的才构成该级别的中枢，完成的走势类型，在次级别图上是很明显的,A center needs its three lower-level movements to be completed.
+A,L17:1149-1,reply,claim,,1;2,如果你说的那些中枢都是同一级别的，就构成了上涨+下跌的走势。如果上面的中枢构成了更高级别的中枢，就构成“上涨+盘整+下跌”的走势。,Top center same level as others: up+down; if it is a higher-level center: up+cons+down.
+A,L17:1149-2,reply,claim,,1,这种走势，往往意味着在大级别中是一个大的盘整。,Up+cons+down is usually a big consolidation at the higher level.
+A,L17:1155,reply,claim,,2,这将会构成高一级别的中枢。而在本级别中，也将这看成一个中枢。在一个趋势中，中枢之间是绝对不重叠的。,Overlapping same-direction centers form one (larger) center; trend centers never overlap.
+A,L17:1165-1,reply,claim,,2,首先，任何级别的盘整，只含一个走势中枢,A consolidation contains just one center.
+A,L17:1165-2,reply,claim,ended,3,其高低点的形成，是由该次级别某种走势类型完成后转化，产生的第一类买卖点而来。这个高低点，是在走势中枢之外的,Consolidation highs/lows come from lower-level completions and lie outside the center.
+A,L17:1167,body,claim,ended,4,而怎么判断某种走势类型的完成呢？,Poses the question of how to tell a movement has completed.
+A,L18:20,body,definition,,2,走势类型：上涨、下跌、盘整。,"Movement types: up, down, consolidation."
+A,L18:22,body,definition,,2,趋势：上涨、下跌。,Trend: up and down.
+A,L18:24,body,definition,ended,3,注意，次级别的前三个走势类型都是完成的才构成该级别的缠中说禅走势中枢，完成的走势类型(娇：盘整和趋势），在次级别图上是很明显的,Center needs three completed lower-level movements.
+A,L18:26,body,definition,ended,2,缠中说禅盘整：在任何级别的任何走势中，某完成的走势类型只包含一个缠中说禅走势中枢，就称为该级别的缠中说禅盘整。,Consolidation definition (restated).
+A,L18:28,body,definition,ended,2,缠中说禅趋势：在任何级别的任何走势中，某完成的走势类型至少包含两个以上依次同向的缠中说禅走势中枢，就称为该级别的缠中说禅趋势。该方向向上就称为上涨，向下就称为下跌。注意，趋势中的缠中说禅走势中枢之间必须绝对不存在重叠。,Trend definition; centers in a trend must not overlap at all.
+A,L18:30,body,claim,ended,C1,“缠中说禅技术分析基本原理一”：任何级别的任何走势类型终要完成。,Principle 1 restated.
+A,L18:32,body,claim,ended,C2,“缠中说禅技术分析基本原理二”：任何级别任何完成的走势类型，必然包含一个以上的缠中说禅走势中枢。,Principle 2 restated.
+A,L18:34,body,claim,,C3,“缠中说禅走势分解定理一”：任何级别的任何走势，都可以分解成同级别“盘整”、“下跌”与“上涨”三种走势类型的连接。,Decomposition theorem 1 restated.
+A,L18:36,body,claim,,3,“缠中说禅走势分解定理二“：任何级别的任何走势类型，都至少由三段以上次级别走势类型构成。,Decomposition theorem 2 restated.
+A,L18:38-1,body,claim,ended,4,一个最简单的问题，如何判断一个走势类型完成了？这是技术分析里最核心的问题之一,Deciding that a movement has completed is a core problem.
+A,L18:38-2,body,claim,ended,4,例如，一旦判断知道了 “下跌”的结束，就知道随后必须要面对的是“盘整”与“上涨”,"Once a down has ended, what follows is consolidation or up."
+A,L18:40-1,body,claim,qualified,4,这里最大的也是唯一的难点在于“走势类型的延伸”。例如一个盘整，三个重叠的连续次级别走势类型后，盘整就可以随时完成,After three overlapping pieces a consolidation may complete at any time.
+A,L18:40-2,body,claim,qualified,4,也就是说，只要三个重叠的连续次级别走势类型走出来后，盘整随时结束都是完美的，但这可以不结束，可以不断延伸下去，不断围绕这缠中说禅中枢上上下下地延伸下去直到无穷都是可以的。,A qualified consolidation may end any time but may also extend indefinitely around its center.
+A,L18:42,body,claim,qualified,4,同样，面对趋势，形成两个依次同向的缠中说禅走势中枢后，任何趋势都可以随时结束而完美，但也可以不断地延伸下去，形成更多的中枢。,After two same-direction centers a trend may end any time or extend with more centers.
+A,L18:44-1,body,claim,,4,对于趋势来说，其“延伸”就在于同级别的同向“缠中说禅走势中枢”不断产生；而对于盘整来说，其“延伸”就在于不能产生新的“缠中说禅走势中枢”。,Trend extends by new same-direction centers; consolidation extends by producing no new center.
+A,L18:44-2,body,claim,qualified,2;4,由于“走势类型延伸”意味着当下的“走势类型”随时可以完成，因此相应的“类型”必然是确定的，因此“走势类型延伸”是否结束的判断关键就在于是否产生新的“缠中说禅走势中枢”。,During extension the type is already fixed; whether extension ends turns on a new center.
+A,L18:44-3,body,claim,,2,此外，由于趋势至少包含两个“缠中说禅走势中枢”，而盘整之有一个，因此趋势与盘整的判别关键也就在于是否产生新的“缠中说禅走势中枢”。,Trend vs consolidation is decided by whether a new center appears.
+A,L18:50,body,claim,,3,“缠中说禅走势中枢定理一”：在趋势中，连接两个同级别“缠中说禅走势中枢”的必然是次级别以下级别(娇注：次级别以及次级别以下级别）的走势类型。,"Inside a trend, the link between two centers is of lower level."
+A,L18:52,body,claim,,3,首先，这不必然是趋势，任何走势类型都可能，最极端的就是跳空缺口后形成新的“缠中说禅走势中枢”,"The link between centers can be any type, even a gap."
+A,L18:56,body,claim,,3,“缠中说禅走势中枢定理二”：在盘整中，无论是离开还是返回“缠中说禅走势中枢”的走势类型必然是次级别以下的。,"In a consolidation, leaving and returning moves are lower-level."
+A,L18:58,body,claim,,3,对于第二种情况，这个V型尖顶那根K线的极端位置就构成盘整中的高低点，这种情况十分常见。,Consolidation highs/lows are the extreme bar of a lowest-level V.
+A,L18:66,body,claim,,4,这定理三中的两个次级别走势的组合只有三种：趋势+盘整，趋势+反趋势，盘整+反趋势。,Breaking a center: leave and pullback combinations.
+A,L19:121,reply,claim,,2,关键是前后两个中枢不能有重叠，否则只是构成更大级别的盘整。,"Overlapping successive centers give a larger-level consolidation, not a trend."
+A,L19:133,reply,claim,,1,趋势+盘整中的趋势中的价值中枢与盘整中的价值中枢的级别是不同的，后者更高。,In trend+consolidation the consolidation's center is of higher level.
+A,L19:135,reply,claim,,3,如果以一个次级别的盘整类型离开中枢，返回当然不可能也是盘整类型，否则就构成一个大级别的盘整类型，这就与原中枢维持的前提矛盾了。,Leave and return both consolidations would make a larger consolidation.
+A,L19:137,reply,definition,,3,对于围绕中枢的运动，离开中枢的趋势是正趋势，返回的是反趋势。,"Terms for moves around a center: leaving = trend, returning = counter-trend."
+A,L19:155,reply,claim,,4;C4,背驰只可能出现一次，怎么可能一次又一次。,Divergence occurs only once (per trend).
+A,L19:279,reply,claim,,2,注意：中枢和盘整不是一回事情。当然，因为盘整只有一个中枢，所以很容易搞混。,"A center is not a consolidation, though a consolidation has one center."
+A,L19:349,reply,claim,,3,注意这样一个问题，中枢是以前三个次级别运动为准的，后面的是走势类型的延伸，在盘整的走势类型延伸中，其运动方式就是围绕这中枢的运动。,"Moves after the first three are extension of the movement, circling the center."
+A,L19:399,reply,definition,,2;4,带有一个中枢的走势类型就是盘整，但盘整可以不断延续下去，不断围绕中枢运动，这叫盘整的延伸。,A movement with one center is a consolidation; it may extend indefinitely.
+A,L19:401,reply,claim,,4,同样，趋势也可以延伸，好好研究17、18，里面都有。,Trends can extend too.
+A,L19:515,reply,claim,,1,怎么可能是连续三个下跌？下跌+下跌还是 下跌，只能算一个走势类型。,"Two consecutive downs are one movement type, not two."
+A,L19:529-1,reply,example,,1;3,就是把上市前看成一种上涨，开盘到低点的回试看成一个上涨中的30分钟中枢，昨天突破到今天的盘整开始形成第二个中枢,New stock: treat pre-listing as a rise; first pullback is a center inside a rise.
+A,L19:529-2,reply,claim,,4,所以还要等时间来确认中枢形成，相应就是确认突破的有效性。一旦确认，升势的延续就确认了。,The rise's continuation is confirmed only once the second center is confirmed.
+A,L19:805-1,reply,claim,qualified,4,一个典型的趋势延伸，就是2个中枢本来就可以完成趋势，但这个数量是可以一直延伸下去的，走出同级别的20个中枢也是可以的,Two centers suffice to complete a trend but it may extend to 20.
+A,L19:805-2,reply,claim,,4,就要首先至少形成一个日线级别的中枢才可能结束30分钟的这种上涨趋势延伸。,A 30-min trend extension can end only after a daily center forms.
+A,L19:849,reply,claim,,2;4,对该股，目前要判断的就是这30分钟的中枢形成后，是否能突破形成新的中枢，最终出现真正的趋势，因为目前是上市后第一个中枢，如果不能突破该中枢，就会陷入一个大的中枢盘整里,"With one center so far, trend only if a new center forms; else a big consolidation."
+A,L19:853,body,claim,,2,注意，走势类型的形成和什么涨停没关系，关键是处的位置。,"Movement type depends on position, not on limit-up bars."
+A,L19:895,reply,definition,,1,如果把趋势当成1，盘整当成0，走势类型就如同0、1，由此构成二进位的各种数字。,Movement types are the 0/1 digits from which all movement is built.
+A,L19:919,reply,claim,,C1,用走势类型必须完整的定理，尾市的跳水就在理所当然了。,Completion principle predicts a needed drop.
+A,L19:953,reply,claim,,C1,用走势类型必须完整的定理，尾市的跳水就在理所当然了。,Duplicate.
+A,L19:1111,body,claim,qualified,C1,特别其第二段向上是涨停然后第二天低开，根据走势必完美，就知道这个下跌是必然的。,Completion principle forces a further piece.
+A,L19:1117,body,claim,,C1,明白走势必完美的定理，这个问题是很简单的，这些短线位置都是可以精确把握的。,Completion principle used for short-term points.
+A,L19:1285,reply,claim,,1;3,这个当然，如在某级别上的上涨+盘整+下跌，在该级别中也可以说是N型，但不能说这就构成一个中枢，实际上，在上涨+盘整+下跌中，至少有5个该级别的中枢。,Up+cons+down at a level contains at least five centers of that level.
+A,L19:1307,reply,example,,3,今天早上9点半到10点，就是一个典型的离开中枢进一步形成趋势的走势,Leaving a center can begin a trend.
+A,L19:1309,reply,claim,,4,否则，就要玩盘整转上涨的游戏，这样，至少在5分钟图上又开始盘整，等待下一个突破契机了。,"If the key level is touched, a consolidation (not a rise) begins at 5 min."
+A,L19:1323,reply,claim,ended,4,而突破性的，在趋势完成前肯定不补。,Breakaway gaps are not filled before the trend completes.
+A,L19:1369,reply,claim,,2,对于趋势来说，如果真不形成中枢是好事情，证明上涨有动力。大盘从8月到现在，就没形成过日线上的中枢，所以才这么强。,A strong trend may go without forming a center at that level.
+A,L20:36,body,claim,,2,而在趋势里，同级别的前后缠中说禅走势中枢是不能有任何重叠的，这包括任何围绕走势中枢产生的任何瞬间波动之间的重叠,"In a trend, successive centers including their swings must not overlap."
+A,L20:38,body,claim,,2,这时候，就不能认为该走势类型是趋势，而只是产生一个更大级别的缠中说禅走势中枢,If swings touch the prior center's range it is not a trend but a larger center.
+A,L20:48,body,example,,2,如果该股票第二天开始继续开盘涨停，那么就形成一个一分钟级别上的趋势，这个趋势可以无限延伸下去,Successive limit-up days form a 1-min trend that can extend indefinitely.
+A,L20:50,body,claim,,2;4,换言之，走势中枢的延伸与不断产生新的走势中枢并相应围绕波动互不重叠而形成趋势，在这两种情况下（娇注：中枢延伸和趋势的情况下），一定不可能形成更大级别的走势中枢。,Center extension and trend (non-overlapping new centers) never yield a larger center.
+A,L20:54,body,claim,,4,缠中说禅走势级别延续定理一：在更大级别缠中说禅走势中枢产生前，该级别走势类型将延续。也就是说，只能是只具有该级别缠中说禅走势中枢的盘整或趋势的延续。,A movement of a level continues until a higher-level center forms.
+A,L20:56-1,body,claim,,4,要这个市场跌，现在这种最多只出现过日线走势中枢的走势，在周线走势中枢出现前，不可能结束。,A movement with daily centers cannot end before a weekly center appears.
+A,L20:56-2,body,claim,,4,要结束这种走势，首先要形成日线的中枢。,To end a movement with only 30-min centers a daily center must first form.
+A,L20:76,body,claim,,4,而且，第三类买卖点后，并不必然是趋势，也有进入更大级别盘整的可能,After a third-kind point: either trend or larger consolidation.
+A,L20:128,body,claim,,4,换言之，若有Zn，使得dn>ZG或gn<ZD，则必然产生高级别的走势中枢或趋势及延续。,A Z-leg clear of the center ends its extension: higher center or trend.
+A,L20:286,reply,claim,qualified,3,对日线中枢来说，次级别是30分钟，而次级别的完成，需要再次级别，也就是5分钟图上呈现3段走势类型。,A 30-min movement completes once it shows three 5-min movements.
+A,L20:392,reply,definition,,1;2,首先把概念搞清楚，次级别的上涨，就是在次级别的次级别上至少形成两个中枢，如果你说的次级别上涨+次级别盘整+次级别下跌，那就已经是次级别上的三段走势了，当然就构成本级别的中枢了。,"A lower-level up needs two centers; up+cons+down is three movements, not one."
+A,L21:20,body,claim,,4,在走势中的任何一个点，必然面临两种可能：走势类型的延续或转折。,At any point a movement either continues or turns.
+A,L21:22,body,claim,,2;C2,对于转折，被转折的前一段走势类型只能是下跌与盘整，而无论的下跌还是盘整，买点之前都必然有一个走势中枢存在。,"A turn up ends a down or a consolidation, each with a center before it."
+A,L21:30,body,claim,,4,中枢扩张导致一个更大级别的中枢，而中枢新生，就形成一个上涨的趋势，这就是第三类买点后必然出现的两种情况。,After a third buy point: center expansion (larger center) or new center (up trend).
+A,L21:34,body,claim,,2,换言之，一个上涨趋势确定后，不可能再有第一类与第二类买点，只可能有第三类买点。,Once an up trend is established only third-kind buy points occur.
+A,L21:36,body,claim,,4,而对于中枢延续的情况，中枢形成后随时都可以打破而结束延续,A center's extension can be broken and ended at any time.
+A,L21:38,body,claim,qualified,4,因为出现第一类买点后，必然只会出现盘整与上涨的走势类型，而第一买点出现后的第二段次级别走势低点就构成第二类买点，根据走势必完美的原则，其后必然有第三段向上的次级别走势出现,"After a first buy point only consolidation or up follows, needing a third lower-level piece."
+A,L21:48,body,claim,ended,4,站在年线的级别看，目前还在第一段的次级别上扬中，要出现第二段的季级别调整，首先要出现月线级别的中枢，目前连这个中枢都没出现，换言之，年线级别的第一段走势还没有任何完成的迹象,A piece of a movement cannot end before a center one level down forms.
+A,L21:190,reply,claim,qualified,3,工行这次下来的调整，必然需要一个走势类型完美的问题，例如一个日线级别的调整，就必然在30分钟上有三段走势,A daily-level pullback must contain three 30-min movements.
+A,L22:34,body,claim,qualified,C1;3,根据走势必完美，三个次级别是必须的，所以这几天的走势太正常了。,Completion requires three lower-level pieces.
+A,L22:102,reply,claim,,3,走势都分解成各级别的三种走势类型的组合，你怎么能把前面走势类型的放到后面来？,A piece belonging to an earlier movement cannot be assigned to the later one.
+A,L22:230,body,example,,3,就因为下来的第一波级别太低,A first leg of too low a level cannot complete the movement.
+A,L22:250,body,claim,qualified,C1;3,根据走势必完美，三个次级别是必须的，所以这几天的走势太正常了。,Duplicate.
+A,L22:284,reply,advice,,C1,唯一可以百分百断定的就是走势必完美。所以在第二段的高位就要走人,Only completion is certain; sell at the high of the second piece.
+A,L22:442,reply,claim,,4,对于工行来说，如果这次下来后，必然有一个日线级别的盘整或上涨，但再上去如果不能突破该中枢，那肯定还有一波日线级别的盘整或下跌，这样就把该中枢进一步扩展成周线的了。,After the drop comes a daily cons or up; failing to break the center leads to further daily cons/down and a weekly center.
+A,L22:550,reply,claim,,3,如果你觉得日线级别上产生背驰，那至少是两个日线级别的趋势可以比较，而连接这两个上涨趋势的，一定是至少周线上的中枢,Two daily trends are linked by at least a weekly center.
+A,L22:632-1,reply,claim,,2,日线向上不等于日线级别的上涨，这个向上可能是低级别走势造成的，这必须与各级别组合来看。,Going up on the daily chart is not a daily-level up movement.
+A,L22:632-2,reply,example,,3,这两个中枢间的连续不开板的涨停，只能算是一分钟的趋势。,Limit-up run between two centers is only a 1-min trend.
+A,L22:634,reply,claim,qualified,C1;C2,还有，走势必完美和什么两个中枢毫无关系，走势必完美意味着，任何一个走势图形的完成，必须包含三个以上的次级别趋走势类型。这和“任何的走势类型必须至少包含一个该级别的中枢”是等价的。,"Completion means at least three lower-level movements, equivalent to having one center; nothing to do with two centers."
+A,L23:658,reply,claim,,3,注意，回调形成的中枢一定是下、上、下方式的，当然，这里的下、上、下，可以有一段是以盘整的平走替代。,A center in a rise is down-up-down; one piece may be a sideways consolidation.
+A,L23:1158,body,claim,ended,3,两段之间的回抽，大盘是以走势类型完成的，已经看的比较明显了。,The pullback between the two trend legs is a completed movement.
+A,L23:1164,reply,claim,,3,当然，中间也是一个走势类型，可以明显看出三段来。,The middle link is itself a movement with three pieces.
+A,L24:22-1,body,claim,,1;3,同向趋势之间一定有一个盘整或反向趋势连接，把这三段分别称为A、B、C 段。显然，B 的中枢级别比A、C 里的中枢级别都要大，否则A、B、C 就连成一个大的趋势或大的中枢了。,Between two same-direction trends lies a consolidation/counter-trend B of higher center level.
+A,L24:22-2,body,claim,,3,A 段之前，一定是和B 同级别或更大级别的一个中枢，而且不可能是一个和A 逆向的趋势，否则这三段就会在一个大的中枢里了。,Before A there is a center at least of B's level.
+A,L24:24-1,body,claim,ended,1;3,归纳上述，用MACD 判断背驰的前提是，A、B、C 段在一个大的趋势里，其中A 之前已经有一个中枢，而B 是这个大趋势的另一个中枢,"A, B, C lie inside one big trend; B is that trend's second center."
+A,L24:24-2,body,claim,ended,4,而C 段的走势类型完成时对应的MACD 柱子面积（娇注：向上的看红柱子，向下看绿柱子）比A 段对应的面积要小，这时候就构成标准的背弛。,Divergence is judged when C as a movement completes.
+A,L24:36,body,claim,qualified,4,10 点40 的第二个红柱子，由于这时候的C 段还没有形成一个中枢，根据走势必完美，这C 段肯定没完，所以继续。,C without its own center has not completed.
+A,L24:40,body,claim,,4,背驰与盘整背驰的两种情况中，背驰是最重要的，一旦出现背驰，其回跌，一定至少重新回到B 段的中枢里,After trend divergence price returns at least into B's center.
+A,L24:54,body,claim,qualified,4,由于这时候的C段还没有形成一个中枢，根据走势必完美，这C段肯定没完，所以继续。,Duplicate.
+A,L24:118,reply,claim,,3,好好把上面的补一下，一个趋势，有两个中枢，因此至少就有6段走势，然后加上前面低部回拉的第一段，最后冲刺的一段，还有连接两个中枢的一段，至少有9段走势是明确无误的。,"A trend has at least nine lower-level pieces: entry, 3+link+3, exit."
+A,L24:148,reply,claim,,4,一般这种买点出现后，肯定会回升，但并不一定就能形成趋势上涨，还可能演化成复杂的中枢扩张,"After a third buy point, trend or complex center expansion."
+A,L24:162,reply,claim,,2,创出新高也不一定是趋势，要把概念明确区分。,A new high does not make a trend.
+A,L24:214,body,claim,qualified,4,由于这时候的C段还没有形成一个中枢，根据走势必完美，这C段肯定没完，所以继续。,Duplicate.
+A,L25:88,body,claim,ended,4,而牛市的第一波走势，还没有完成,The first wave has not completed.
+A,L25:118-1,reply,claim,,1;3,连接两同向趋势的盘整中枢，当然要比那两趋势的中枢级别高，否则就归到其中一个趋势去了。,"A consolidation center linking two trends is of higher level, else it joins one of the trends."
+A,L25:118-2,reply,advice,,2,搞明白中枢就可以，盘整不用管，只要把中枢的确立、延伸、扩展、新生等搞明白，自然就明白盘整。,Consolidation follows from understanding the center's lifecycle.
+A,L25:146,body,claim,,C2,但只要是完整的走势类型，就一定至少有一个中枢。,Every complete movement has at least one center.
+A,L25:186-1,reply,claim,,2,用高点比高点低、低点比低点低来定义下跌，这算是下跌，但用最精确的中枢来定义，这不构成下跌，只是一个中枢的复杂延伸构成，没有两个中枢。,Lower highs/lows is not a down if centers overlap; it is one center's extension.
+A,L25:186-2,reply,advice,,2,注意，有了中枢以后，对下跌、盘整的判断一定以中枢的角度看，其他的角度，都可以先放下了。,Type is to be judged by centers only.
+A,L25:218-1,reply,claim,,3;C2,日线的中枢，需要的是30分钟的3段走势，而30分钟的走势，需要的是至少有一个30分钟的中枢。,A movement needs a center of its own level.
+A,L25:218-2,reply,example,,3,而第三段下来，是一条直线的，在5分钟上也是一段单纯的5分钟的下跌走势，没有三段。其实这一段的30分钟走势，中枢是在下面的。,The third piece's center lies below; a straight drop is not yet a 30-min movement.
+A,L25:244,reply,claim,,3,在上升中形成中枢的地方必然对应着调整，当然是从高点开始算起，自然就是下上下的,"In a rise, the center starts from a high: down-up-down."
+A,L25:304,body,claim,,C1,走势必完美，因此123那天是必须走的，必然有一波下来,Completion forces another wave down.
+A,L25:564,reply,claim,,2,中枢和盘整根本就是两个不同层次的东西,Center and consolidation are different layers.
+A,L26:166,body,example,,4,上海的指数就是一个最好的例子，8月份上来到去年底，趋势中最多就是30分钟的中枢，从今年一开始延续到现在，先形成日线中枢，然后扩张为周线中枢,"A trend with 30-min centers, then a daily center expanding into a weekly one."
+A,L26:202,body,claim,,2;C4,一个盘整里怎么会有背驰，必须先找到两段趋势才有背驰可言。,No divergence inside a consolidation.
+A,L27:14-1,body,claim,,2;4,趋势，一定有至少两个同级别中枢，对于背驰来说，肯定不会发生在第一个中枢之后，肯定是至少是第二个中枢之后,A trend has at least two centers; divergence only after the second.
+A,L27:14-2,body,claim,,4,对于那种延伸的趋势来说，很有可能在发生第100个中枢以后才背驰,An extending trend may diverge only after many centers.
+A,L27:16,body,claim,,2,如果在第一个中枢就出现背驰，那不会是真正意义上的背驰，只能算是盘整背驰,Divergence after one center is only consolidation divergence.
+A,L27:22,body,definition,,4,这里，先补充一个定义：就是在某级别的某类型走势，如果构成背驰或盘整背驰，就把这段走势类型称为某级别的背驰段。,The diverging movement is called the divergence segment.
+A,L27:56,body,claim,,2,站在最大的级别看，所有股票都只有一个中枢，因此，站在大级别里，绝大多数的股票都其实是一个盘整,At the largest level every stock is a single consolidation.
+A,L27:170,body,claim,,4,周线第一段的探底中，这应该在最多是30分钟的背弛后结束。,First weekly piece ends after a divergence of at most 30-min level.
+A,L27:174,body,claim,,2;4,如果能上去，那周线的第一段就不会演化成下跌的趋势，一个2720上下的周线中枢将逐步形成，否则，就有在下面形成下跌的第二个中枢的可能,Whether it becomes a down trend depends on a second center forming below.
+A,L27:254-1,body,claim,,4,一般来说，一个下跌最多就是3、4个中枢，超过4个的极为罕见。,A down rarely has more than 3-4 centers.
+A,L27:254-2,body,claim,,2;C4,整个下跌必须有两个1分钟的中枢，显然02051410到02051436这一个只是第一个，所以其后的下跌，显然不可能构成趋势上的背弛,"With only one center so far, no trend divergence possible."
+A,L27:418,body,claim,,3;C1,现在的下跌很正常，走势必完美，这是中枢形成的第三段。,The current drop is the third piece of a forming center.
+A,L27:458,body,claim,,2,前面两个显然都不是，你首先要形成趋势，也就是要有两个中枢。最后一个出现后，就意味着进入背驰段,A trend needs two centers; after the last one comes the divergence segment.
+A,L27:502-1,reply,definition,,2,上涨、下跌当然都是趋势。至于同级别，就是有相同的中枢。,Up and down are trends; same level means same-level centers.
+A,L27:502-2,reply,claim,,1,一个大级别的盘整，同样可以分解成小级别的走势类型的连接。,A large-level consolidation decomposes into lower-level movements.
+A,L27:502-3,reply,claim,,C3,任何级别的图形，如果用该级别的中枢去分类，不到该中枢的，那必然有后面的走势使得中枢的级别达到该级别。超过该级别的，一定能分级别成该级别中枢的组合,Stretches below a level's center grow into it later; larger ones split into that level's centers.
+A,L27:534,body,claim,,3;C1,现在的下跌很正常，走势必完美，这是中枢形成的第三段,Duplicate.
+A,L28:40,body,claim,,2;4,如果能上去，那周线的第一段就不会演化成下跌的趋势，一个2720上下的周线中枢将逐步形成，否则，就有在下面形成下跌的第二个中枢的可能,Duplicate of L27:174.
+A,L28:126,body,claim,ended,4,因为前面跌得多，而且是趋势，所以一旦结束，发生背驰，就很有力度。,A trend ending by divergence gives a strong rebound.
+A,L28:186,body,claim,,4,这种背驰后走成盘整的，关键是看能否突破上去回来形成小级别的第三类买点，如果行，就冲起来了，否则，最多还是盘整。,"After divergence into consolidation, a third buy point decides up vs still consolidation."
+A,L28:216-1,body,claim,,2;4,这股票，最大问题就是下来没形成两个中枢，所以没跌透。所以大盘反弹，背驰后就形成盘整走势。,Without two centers the down is not exhausted; a consolidation follows.
+A,L28:216-2,body,claim,,1,毕竟盘整后上升、下降都是正常的。,Either direction can follow a consolidation.
+A,L28:218,body,claim,,4,注意，背驰后不必然出现V型反转，也可以形成盘整后再选择方向。所以为什么抢反弹都是必须跌透的，也就是至少两个以上中枢的原因。,After divergence: V reversal or consolidation; a full down needs two centers.
+A,L28:284,body,claim,,2;C4,整个下跌必须有两个1分钟的中枢，显然02051410到02051436这一个只是第一个，所以其后的下跌，显然不可能构成趋势上的背弛,Duplicate of L27:254.
+A,L28:298-1,body,claim,,3,跳空的级别是无限低的，不构成任何中枢中的一段。,A gap is of infinitely low level and is no piece of a center.
+A,L28:298-2,body,claim,ended,1,上涨、下跌都是完成了的走势类型，是比中枢以及连接中枢的要大的概念，不要搞混了。,"Up and down are completed movements, bigger than centers and their links."
+A,L28:298-3,body,definition,,2,走势类型的级别只与其中包含的中枢有关。例如，包含一个日线中枢的走势类型，那一定是日线级别的盘整，包含两个以上日线中枢的，那一定是日线级别的趋势。这和连接中枢的走势级别无关。,"Level and type come only from contained centers: one = consolidation, two+ = trend."
+A,L28:312,body,claim,,4,5分钟的背驰至少制造一个5分钟的走势类型，但还可以制造更大级别的，但这都要通过中枢的扩展完成。,"A 5-min divergence yields at least a 5-min movement, larger only via center expansion."
+A,L28:534,body,definition,,2,走势类型的级别只与其中包含的中枢有关。例如，包含一个日线中枢的走势类型，那一定是日线级别的盘整，包含两个以上日线中枢的，那一定是日线级别的趋势。这和连接中枢的走势级别无关。,Duplicate of L28:298.
+A,L28:538,reply,claim,,4,1分钟的背驰，通过中枢的扩展等最终形成比5分钟、甚至是日线的上涨，都是可能的,A 1-min divergence can lead to a larger rise via expansion.
+A,L28:566,body,claim,ended,3,完成的走势类型，构其中枢的三段连续走势，其高低点通常要破10均线，且5、10通常会湿吻，当然很明显。,Completed movements are visible: their center's pieces break the 10-MA.
+A,L28:578-1,reply,claim,ended,4,背驰出现后，首先会有一个5分钟级别的向下走势完成，然后有一个反抽，一个5分钟级别的向上走势，注意，这些走势都不一定是趋势，盘整也可以的。,After a 30-min divergence come 5-min movements of either type.
+A,L28:578-2,reply,claim,,4,第三类卖点，一般是没有马上形成下跌形成一个盘整，最后盘不住了，跌破中枢，次级别反抽不上中枢后形成的。,Third sell point arises when a consolidation finally breaks down.
+A,L29:33-1,body,claim,,4,在某级别的盘整中，或者说围绕某级别中枢的震荡、延续中，不存在转折的问题，除非站在次级别图形中，才有转折问题的探讨。,Within a consolidation there is no turn at that level.
+A,L29:33-2,body,claim,,4,对于上涨的转折，有两种情况：下跌与盘整；对于下跌的转折，也有两种情况：上涨与盘整。,"A turn of an up is into down or consolidation, and vice versa."
+A,L29:35,body,claim,,4;C4,缠中说禅背驰-转折定理：某级别趋势的背驰将导致该趋势最后一个中枢的级别扩展、该级别更大级别的盘整或该级别以上级别的反趋势。,"Divergence leads to last-center expansion, a larger consolidation, or a counter-trend."
+A,L29:41,body,claim,,4,这种只触及最后一个中枢的DD=min(dn)的反弹，就是背弛后最弱的反弹，这种反弹，将把最后一个中枢变成一个级别上的扩展,The weakest rebound expands the last center to a higher level.
+A,L29:49-1,body,claim,,1;4,两段走势类型的连接，就有两种情况出现：下跌+盘整，或者下跌+上涨。注意，这里的盘整的中枢级别一定大于下跌中的中枢级别，否则就和下跌的延伸或第一种该趋势最后一个中枢的级别扩展搞混了。,Down+consolidation requires a higher-level consolidation center.
+A,L29:49-2,body,claim,,1,而上涨的中枢，不一定大于上跌中的中枢，例如，一个5分钟级别的下跌后反过来是一个5分钟级别的上涨，这是很正常的，但如果是盘整，那就至少是30分钟级别的。,Down then up can be same level; down then consolidation needs higher level.
+A,L29:51,body,definition,,3,整个下跌，最一般的情况就是a+A+b+B+c，其中的a\b\c，其级别最多就是1分钟级别的，甚至最极端的情况，可以就是一个缺口。,"A down is a+A+b+B+c; links a,b,c are lower-level or even gaps."
+A,L29:53,body,claim,,1,如果该级别一样，那只有两种情况，下跌延伸或下跌最后一个中枢扩展，和“下跌+盘整”是不搭界的。,A same-level consolidation after a down is just extension or last-center expansion.
+A,L29:55-1,body,claim,ended,1;4,这区别大了，因为在“5分钟级别下跌+30分钟级别盘整”，也就是“下跌+盘整”中，下跌和盘整都是完成的走势类型，这意味着是两个走势类型的连接。而下跌最后一个中枢扩展，是一个未完成的走势类型的延续，还在一个走势类型里。,Down+cons is two completed movements; last-center expansion is one unfinished movement.
+A,L29:55-2,body,claim,,1;3,如果B+c发生中枢扩展，从5分钟扩展成30分钟的，那么a+A+b就是一个5分钟的走势类型,"If B+c expands, a+A+b is regrouped as one 5-min movement."
+A,L29:55-3,body,claim,qualified,C1,总之，是必须把走势类型给完成了，这和“下跌+盘整”的情况显然是不同的。,The movement must be completed in any case.
+A,L29:59,body,claim,,4,所以粗糙地说，也可以说背驰以后就意味着盘整和反趋势。,Roughly: divergence is followed by consolidation or counter-trend.
+A,L29:61-1,body,example,ended,4,在20070207的11点前后，一个1分钟的背驰制造了上涨的结束，其后进入一个中枢的震荡中,A 1-min divergence ended the 5-min rise.
+A,L29:61-2,body,claim,,4,后面只有两种演化的可能，就是一个30分钟以上级别的盘整，或者是一个30分钟以上的上涨，至于哪种情况，就必须看后面走势的演化。,Two possible continuations; must wait to see.
+A,L29:65,body,claim,,2,例如是盘整还是上涨，关键看突破第一个中枢后是否形成第三类买点,Consolidation vs up decided by a third buy point after the first center.
+A,L29:75,body,advice,qualified,C1,根据走势必完美，一定还有一个次级别的向上走势类型,Completion guarantees another lower-level up move.
+A,L29:235-1,reply,claim,,3,你不能把前面的归到后面来。,Pieces of the earlier movement cannot be moved into the later one.
+A,L29:235-2,reply,claim,ended,4;C4,一个趋势完成，最后一段都至少在次级别以下出现背驰。,A completed trend shows divergence at a lower level in its last piece.
+A,L29:235-3,reply,example,,3,按你那种分法的第一段，是前面一个走势类型的最后一个中枢，后面出现一个小背驰，然后再有一个大级别的中枢形成。,A center belongs to the earlier movement; the next movement has a larger center.
+A,L29:237,reply,claim,,1,请你把走势类型里的中枢延续，与“趋势+盘整”分清楚。,Center extension inside a movement differs from trend+consolidation.
+A,L29:305,reply,claim,,C1,用走势必完美，就知道第三段的下跌是必然的。,Completion forces the third piece.
+A,L29:351,reply,claim,,1,趋势＋盘整里，盘整的中枢级别肯定大于趋势里的中枢级别。,In trend+consolidation the consolidation's center is higher level.
+A,L29:357,reply,claim,,1,和趋势＋盘整一样,Consolidation+counter-trend: same level relation as trend+consolidation.
+A,L30:141,reply,claim,,2,== 这里和走势必完美无关了，目前的关键是否能形成第二个中枢的问题。,Whether it is a trend depends on a second center forming.
+A,L31:172,reply,claim,,3,35那个是前面走势类型的中枢，同一个走势类型的中枢，和下跌+盘整里盘整的中枢，要搞清楚区别。,A center may belong to the previous movement; distinguish from the consolidation's center.
+A,L31:230,reply,claim,ended,4,这个均线没什么关系，关键是次级别把原来的走势类型给完结了。如何完结，请看第29课。,"A movement is ended by the lower level, not by moving averages."
+A,L31:292-1,body,definition,,2,走势类型：趋势（娇注：上涨、下跌）、盘整。,"Movement types: trend (up, down), consolidation."
+A,L31:292-2,body,claim,qualified,C1;C2,中枢是最原始的，走势必完美是针对中枢必然形成说的，任何级别都不存在永远不形成中枢的走势，任何走势最终都必然形成某个走势类型或者他们的叠加。,Completion means a center must eventually form.
+A,L31:292-3,body,claim,,C3,任何市场的走势都必然可以分级别成相同级别走势类型的叠加。,Any movement splits into same-level movement types.
+A,L31:292-4,body,definition,,2,趋势和盘整的唯一区别，就是包含的相应级别中枢前者必须两个以上，而后者只能一个。,"Trend has two or more centers, consolidation exactly one."
+A,L31:320,reply,claim,,3,之前之后，都属于另外的走势类型，不能混在一起。,What lies before and after belongs to other movements.
+A,L31:360,body,claim,,2,回补不能着急，连中枢都不形成，意味着趋势很强烈，就一定要耐心等待中枢的出现。,A strong trend may proceed without forming a center.
+A,L31:478,reply,claim,,4;C4,这里会有两重，一是A与C之间的比较产生的盘整背弛，二是C内部的次级别背弛,A one-center movement turns via consolidation divergence and lower-level divergence.
+A,L32:28-1,body,claim,,3,注意，c段并不是天经地义一定要有的，就像a也不是天经地义一定要有的。,Entry piece a and exit piece c are not obligatory.
+A,L32:28-2,body,claim,,3;4,要出现c段，如同要出现b段，都必须有一个针对30分钟的第三类买点出现，这样才会有。,A link b or exit c arises only after a third buy point.
+A,L32:28-3,body,claim,,4,不背驰，就意味着还有第三个中枢出现，如此类推。,No divergence means another center follows.
+A,L32:28-4,body,claim,,1;4,当a+A+b时，你是不可能知道B的级别的，只是，只要b不背驰，那B至少和A同级别，但B完全有可能比A的级别大，那这时候，就不能说a+A+b+B+c就是某级别的上涨了，而是a+A+b成为一个a`，成为a`+B的意义了。,"If B is larger than A, a+A+b becomes one movement a` and the grouping changes."
+A,L32:186,reply,claim,,C2,而1分钟的走势类型，怎么都至少有一个1分钟的中枢,A movement contains at least one center of its level.

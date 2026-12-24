@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "role": "left",
+    "phase": "packet",
+    "scope": "open",
+    "authors": 1574,
+    "controls": 30,
+    "real_authors": 1544,
+    "parts": {
+      "1": {
+        "matches": 10,
+        "total": 10,
+        "passed": true
+      },
+      "2": {
+        "matches": 10,
+        "total": 10,
+        "passed": true
+      },
+      "3": {
+        "matches": 10,
+        "total": 10,
+        "passed": true
+      }
+    },
+    "all_complete_parts_passed": true
+  },
+  "missed_ids": []
+}

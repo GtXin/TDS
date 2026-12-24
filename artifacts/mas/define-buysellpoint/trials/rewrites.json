@@ -1,0 +1,25 @@
+{
+ "events": 32,
+ "cutoffs": 64,
+ "additional": [
+  2524,
+  2525
+ ],
+ "total": 122,
+ "prior": 120,
+ "emitted_changes": 12,
+ "withdrawn_queries": {
+  "A": {
+   "lost_Y": 2,
+   "lost_P": 4,
+   "lost_N": 788,
+   "shortenings": 12
+  },
+  "B": {
+   "lost_Y": 2,
+   "lost_P": 3,
+   "lost_N": 789,
+   "shortenings": 12
+  }
+ }
+}

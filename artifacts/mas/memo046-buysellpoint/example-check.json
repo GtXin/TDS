@@ -1,0 +1,562 @@
+{
+ "cases": {
+  "E1 minimal 3buy (L61:56 five pieces)": {
+   "points": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    17
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 3,
+     "q": 4,
+     "dir": "up"
+    }
+   ],
+   "A_strict_per_leave": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "A_strict_first_only": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "C_leave_after_core": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 3,
+     "q": 4,
+     "dir": "up"
+    }
+   ]
+  },
+  "E2 retest touches ZG": {
+   "points": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    16
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": null,
+     "q": null,
+     "dir": null
+    }
+   ],
+   "A_strict_per_leave": [],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 16
+    }
+   ],
+   "A_strict_first_only": [],
+   "C_leave_after_core": [],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": null,
+     "q": null,
+     "dir": null
+    }
+   ]
+  },
+  "E3 second leave": {
+   "points": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    15,
+    22,
+    18
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 5,
+     "q": 6,
+     "dir": "up"
+    }
+   ],
+   "A_strict_per_leave": [
+    {
+     "center_s": 0,
+     "q": 6,
+     "kind": "3buy",
+     "price": 18
+    }
+   ],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 6,
+     "kind": "3buy",
+     "price": 18
+    }
+   ],
+   "A_strict_first_only": [],
+   "C_leave_after_core": [
+    {
+     "center_s": 0,
+     "q": 6,
+     "kind": "3buy",
+     "price": 18
+    }
+   ],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 5,
+     "q": 6,
+     "dir": "up"
+    }
+   ]
+  },
+  "E4 minimal 3sell": {
+   "points": [
+    12,
+    18,
+    14,
+    17,
+    10,
+    13
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 14,
+     "ZG": 17,
+     "e": 3,
+     "q": 4,
+     "dir": "down"
+    }
+   ],
+   "A_strict_per_leave": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3sell",
+     "price": 13
+    }
+   ],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3sell",
+     "price": 13
+    }
+   ],
+   "A_strict_first_only": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3sell",
+     "price": 13
+    }
+   ],
+   "C_leave_after_core": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3sell",
+     "price": 13
+    }
+   ],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 14,
+     "ZG": 17,
+     "e": 3,
+     "q": 4,
+     "dir": "down"
+    }
+   ]
+  },
+  "E5 third member leaves (four pieces)": {
+   "points": [
+    10,
+    16,
+    12,
+    20,
+    17
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 12,
+     "ZG": 16,
+     "e": 2,
+     "q": 3,
+     "dir": "up"
+    }
+   ],
+   "A_strict_per_leave": [
+    {
+     "center_s": 0,
+     "q": 3,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 3,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "A_strict_first_only": [
+    {
+     "center_s": 0,
+     "q": 3,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "C_leave_after_core": [],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 12,
+     "ZG": 16,
+     "e": null,
+     "q": null,
+     "dir": null
+    }
+   ]
+  },
+  "E6 second leave after the end": {
+   "points": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    17,
+    10,
+    12
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 3,
+     "q": 4,
+     "dir": "up"
+    }
+   ],
+   "A_strict_per_leave": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "A_strict_first_only": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "C_leave_after_core": [
+    {
+     "center_s": 0,
+     "q": 4,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 3,
+     "q": 4,
+     "dir": "up"
+    }
+   ],
+   "literal_first_draft": [
+    {
+     "center_s": 0,
+     "e": 3,
+     "end_e": 3
+    },
+    {
+     "center_s": 0,
+     "e": 5,
+     "end_e": 3
+    }
+   ]
+  },
+  "E8 candidate C leaves the center open": {
+   "points": [
+    10,
+    16,
+    12,
+    20,
+    17,
+    25,
+    22,
+    30,
+    27,
+    35
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 12,
+     "ZG": 16,
+     "e": 2,
+     "q": 3,
+     "dir": "up"
+    },
+    {
+     "s": 4,
+     "ZD": 22,
+     "ZG": 25,
+     "e": 6,
+     "q": 7,
+     "dir": "up"
+    }
+   ],
+   "A_strict_per_leave": [
+    {
+     "center_s": 0,
+     "q": 3,
+     "kind": "3buy",
+     "price": 17
+    },
+    {
+     "center_s": 4,
+     "q": 7,
+     "kind": "3buy",
+     "price": 27
+    }
+   ],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 3,
+     "kind": "3buy",
+     "price": 17
+    },
+    {
+     "center_s": 4,
+     "q": 7,
+     "kind": "3buy",
+     "price": 27
+    }
+   ],
+   "A_strict_first_only": [
+    {
+     "center_s": 0,
+     "q": 3,
+     "kind": "3buy",
+     "price": 17
+    },
+    {
+     "center_s": 4,
+     "q": 7,
+     "kind": "3buy",
+     "price": 27
+    }
+   ],
+   "C_leave_after_core": [],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 12,
+     "ZG": 16,
+     "e": null,
+     "q": null,
+     "dir": null
+    }
+   ]
+  },
+  "E7 two centers, rebound from 8 runs through the core": {
+   "points": [
+    30,
+    22,
+    27,
+    24,
+    26,
+    18,
+    21,
+    12,
+    16,
+    13,
+    8,
+    20,
+    17
+   ],
+   "centers_022": [
+    {
+     "s": 0,
+     "ZD": 24,
+     "ZG": 27,
+     "e": 4,
+     "q": 5,
+     "dir": "down"
+    },
+    {
+     "s": 6,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 10,
+     "q": 11,
+     "dir": "up"
+    }
+   ],
+   "A_strict_per_leave": [
+    {
+     "center_s": 0,
+     "q": 5,
+     "kind": "3sell",
+     "price": 21
+    },
+    {
+     "center_s": 6,
+     "q": 11,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "B_closed_per_leave": [
+    {
+     "center_s": 0,
+     "q": 5,
+     "kind": "3sell",
+     "price": 21
+    },
+    {
+     "center_s": 6,
+     "q": 11,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "A_strict_first_only": [
+    {
+     "center_s": 0,
+     "q": 5,
+     "kind": "3sell",
+     "price": 21
+    }
+   ],
+   "C_leave_after_core": [
+    {
+     "center_s": 0,
+     "q": 5,
+     "kind": "3sell",
+     "price": 21
+    },
+    {
+     "center_s": 6,
+     "q": 11,
+     "kind": "3buy",
+     "price": 17
+    }
+   ],
+   "centers_C": [
+    {
+     "s": 0,
+     "ZD": 24,
+     "ZG": 27,
+     "e": 4,
+     "q": 5,
+     "dir": "down"
+    },
+    {
+     "s": 6,
+     "ZD": 13,
+     "ZG": 16,
+     "e": 10,
+     "q": 11,
+     "dir": "up"
+    }
+   ]
+  }
+ },
+ "random": {
+  "paths": 10000,
+  "segments_per_path": 12,
+  "grid": "integers 0..10",
+  "paths_with_center": 10000,
+  "paths_with_A": 7165,
+  "A_equals_022_end": 10000,
+  "A_differs_022_end": 0,
+  "B_differs_A": 4557,
+  "F_differs_P": 5414,
+  "A_points": 10167,
+  "A_points_leave_is_third_member": 2379,
+  "literal_after_end": 1648,
+  "literal_before_third_member": 3474,
+  "C_differs_A": 1999,
+  "C_last_center_open_3plus_untouched": 362,
+  "note": "A_equals_022_end compares the scan with itself (same loop bounds); it checks the script, not the definition. literal_* count the first draft's clauses read without position bounds."
+ }
+}

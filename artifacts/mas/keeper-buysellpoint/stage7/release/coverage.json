@@ -1,0 +1,40 @@
+{
+  "left/first": {
+    "source_count": 635,
+    "stream_count": 645,
+    "overlap_rows_included": 1005,
+    "book_sha256": "23722a268abf6b218a64b392d9bb8888e8fc14861c609b435e0ae0ae6532b2b1",
+    "table_sha256": "2c384aeb66d8f146dd58a0a062302e248c5cc76582beb9fbb0f00bc5639f93dc"
+  },
+  "left/second": {
+    "source_count": 635,
+    "stream_count": 645,
+    "overlap_rows_included": 933,
+    "book_sha256": "9a97a86fb840cba5d1c015b74c117261513ebfa1d8c5133ebe1a76b726f7c65f",
+    "table_sha256": "ffd56ac1995e9d7340a1b5f225d61f58ea8f65ef74dedbeafbc426cfb64c343a"
+  },
+  "left": {
+    "author_rows": 1270,
+    "context_rows": 644,
+    "visible": 1934
+  },
+  "right/first": {
+    "source_count": 635,
+    "stream_count": 645,
+    "overlap_rows_included": 1005,
+    "book_sha256": "9789e2ff2f02a047ca8ee33e203fed96789b10c73f34fbbc649002349ecca5fe",
+    "table_sha256": "594545dcd384178e33b5987ceb275ee1546b4233d185b325b05434e7f3698748"
+  },
+  "right/second": {
+    "source_count": 635,
+    "stream_count": 645,
+    "overlap_rows_included": 933,
+    "book_sha256": "c3f7bdee8cf3371bc300772054797467b8dbb3478a64c5d8050dafe98fe14404",
+    "table_sha256": "89de5ff8a8685d6395a1ac632de9cb3e4d391ef67adc77976df3b726e33501df"
+  },
+  "right": {
+    "author_rows": 1270,
+    "context_rows": 644,
+    "visible": 1934
+  }
+}

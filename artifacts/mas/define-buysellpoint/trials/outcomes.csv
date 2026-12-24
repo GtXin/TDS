@@ -1,0 +1,81 @@
+case,kind,rank,comparison,A,B,source
+T01,3,check,Y@17,Y@17,Y@17,L20:74-1
+T02,3,check,Y@13,Y@13,Y@13,L20:74-2
+T03,3,check,N,N,N,L20:74-2
+T04,3,check,N,N,N,L20:74-1
+T05,3,check,N,N,N,L20:74-2
+T06,3,open,N|Y@16,N,N,L20:74-1
+T07,3,open,N|Y@14,N,N,L20:74-2
+T08,3,check,P,P,P,自拟，T01/T04
+T09,3,check,P,P,P,自拟，T02/T05
+T10,3,check,N,N,N,自拟，T03
+T11,3,check,Y@17,Y@17,Y@17,自拟，ground 4
+T12,3,check,N,N,N,自拟，ground 4
+T13,3,check,N,N,N,L20:74-1
+T14,3,check,Y@17,Y@17,Y@17,L20:74-1
+T15,3,check,Y@13,Y@13,Y@13,L20:74-2
+T16,3,check,N,N,N,L20:76-4
+T17,3,open,Y@18|N,Y@18,N,L20:76-4
+T18,3,open,Y@18|N,Y@18,N,L20:76-4
+T19,3,check,N,N,N,L61:56-4
+T20,3,check,N,N,N,L61:56-4
+T21,3,check,N,N,N,自拟，ground 4
+T22,3,check,N,N,N,自拟，ground 4
+T23,3,check,N,N,N,自拟，ground 4
+T24,3,check,N,N,N,L20:74-1
+T25,3,open,N|Y@16,N,N,L20:74-1
+T26,3,check,N,N,N,L61:56-4
+T27,3,open,N|P,P,N,L20:76-4
+T28,3,check,N,N,N,自拟，ground 4
+T29,3,check,N,N,N,L61:56-4
+H71,3,check,Y@18,Y@18,Y@18,L61:40-5
+H74a,3,owner,Y@15,N,N,L61:56-5
+H74b,3,check,N,N,N,L61:56-3
+H74c,3,check,Y@15,Y@15,Y@15,L61:56-5
+H74d,3,check,N,N,N,L61:56-3
+H74e,3,check,P,P,P,自拟，H74c
+H74f,3,check,N,N,N,自拟，H74c
+C23,3,check,N,N,N,L20:76-4
+C24,3,open,Y@17|N,Y@17,Y@17,L21:40-2
+C25,3,anchors,Y@17,Y@17,Y@17,L20:74-1
+F01,1,check,Y@8,Y@8,Y@8,"L17:67-3,L21:36-2,L53:30-1"
+F02,1,check,Y@22,Y@22,Y@22,"L21:52-1,L53:30-1"
+F03,1,check,N,N,N,L53:30-6
+F04,1,check,N,N,N,L53:30-6
+F05,1,check,N,N,N,"L21:36-1,L53:30-1"
+F06,1,check,M,M,M,自拟，ground 6
+F07,1,check,N,N,N,L17:67-3
+F08,1,open,M|Y@8,M,M,"L53:30-1,L17:67-3"
+F09,1,check,N,N,N,L53:30-1
+F10,1,open,N|Y@8,N,N,L101:44-1
+S01,2,check,Y@17,Y@17,Y@17,L21:40-2
+S02,2,check,Y@15,Y@15,Y@15,"L61:56-1,L101:20-1"
+S03,2,check,Y@7,Y@7,Y@7,L101:34-1
+S04,2,open,Y@7|N,Y@7,Y@7,"L101:34-1,L53:30-4"
+S05,2,check,Y@23,Y@23,Y@23,"L101:20-1,L101:34-1"
+S06,2,check,Y@8,Y@8,Y@8,"L101:24-3,L53:30-4"
+S07,2,check,Y@10,Y@10,Y@10,L21:38-2
+S08,2,check,Y@14,Y@14,Y@14,L21:38-2
+S09,2,open,Y@17|Y@18,Y@17,Y@18,"L21:38-1,L101:24-1"
+S10,2,open,Y@17|Y@16,Y@17,Y@16,"L21:38-1,L101:24-1"
+S11,2,check,Y@18,Y@18,Y@18,L53:30-4
+S12,2,check,Y@9,Y@9,Y@9,L53:30-4
+S13,2,check,Y@7,Y@7,Y@7,L53:30-4
+S14,2,open,N|Y@7,N,N,L53:30-4
+S15,2,open,N|Y@14,N,N,"L101:42-2,L53:34-2"
+S16,2,check,M,M,M,自拟，ground 6
+S17,2,check,N,N,N,L101:24-3
+S18,2,check,N,N,N,L101:44-1
+S19,2,open,N|M|Y@9,M,Y@9,L53:30-4
+S20,2,check,Y@19,Y@19,Y@19,L101:20-1
+S21,2,open,N|Y@9,N,Y@9,L53:30-4
+S22,2,check,Y@22,Y@22,Y@22,"L101:20-1,L53:30-4"
+S23,2,open,Y@7|Y@9|N|M,Y@7,Y@9,"L53:30-4,L101:24-1"
+S26,2,open,Y@23|Y@21|N|M,Y@23,Y@21,"L53:30-4,L101:24-1"
+S24,2,open,Y@7|Y@9|N|M,N,N,"L53:30-4,L101:24-1"
+S27,2,open,Y@23|Y@21|N|M,N,N,"L53:30-4,L101:24-1"
+S25,2,open,Y@7|Y@9|N|M,M,M,"L53:30-4,L101:24-1"
+S28,2,open,Y@23|Y@21|N|M,M,M,"L53:30-4,L101:24-1"
+F11,1,probe,N,N,N,"L21:36-2,L21:52-1"
+F12,1,probe,N,N,N,"L21:36-2,L21:52-1"
+F13,1,probe,N,N,N,"L21:36-2,L21:52-1"

@@ -1,0 +1,11 @@
+row,reviewer,label_c1,label_c2,kept_or_changed,reason
+5,A,fits,fits,changed,"The rule leaves pieces before the first center untyped, so C3 is not made true on every path"
+7,A,follows,follows,changed,"C1's rule 5 not yet lets a one-center last movement turn into a trend; only its label is early"
+14,A,follows,follows,changed,"The type part is a may-sentence both rules allow; the buy-point part is outside"
+16,A,conflicts,conflicts,kept,"D5 path: up trend, overlapping 盘整 Z, then Z' entirely above Z gives a lone movement, neither a larger center nor a trend"
+24,A,conflicts,conflicts,kept,"D5 path: down trend, Z2 overlapping Z1, Z2>Z3>Z4 gives 盘整 Z2 plus a new 下跌 Z3–Z4, not one continuing decline"
+5,B,swallowed,swallowed,changed,"From the first center on both rules put every piece in one typed movement on every path; pieces before it are outside what is judged"
+7,B,follows,follows,kept,"c1 rule 5 marks it not yet and lets the type turn to trend"
+14,B,follows,follows,kept,"The may-part is allowed by both rules; follows and outside both lead to nothing"
+16,B,conflicts,conflicts,changed,"A's D5 path holds; same root as row 13"
+24,B,conflicts,conflicts,changed,"Down trend, Z2 overlapping Z1, then Z2>Z3>Z4: lone 盘整 plus new 下跌; D5 root"

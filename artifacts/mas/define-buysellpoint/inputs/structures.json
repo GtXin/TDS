@@ -1,0 +1,849 @@
+{
+ "strong/strong": {
+  "centers": [
+   [
+    1,
+    2766.0,
+    2824.0,
+    3,
+    4,
+    857
+   ],
+   [
+    4,
+    2616.0,
+    2655.0,
+    8,
+    9,
+    1814
+   ],
+   [
+    9,
+    2867.0,
+    2953.0,
+    12,
+    13,
+    2561
+   ],
+   [
+    13,
+    3051.0,
+    3124.0,
+    19,
+    20,
+    3984
+   ],
+   [
+    20,
+    2969.0,
+    2999.0,
+    24,
+    25,
+    4798
+   ],
+   [
+    25,
+    3055.0,
+    3095.0,
+    35,
+    36,
+    6339
+   ],
+   [
+    36,
+    2736.0,
+    2789.0,
+    40,
+    41,
+    8207
+   ],
+   [
+    41,
+    2965.0,
+    3034.0,
+    50,
+    51,
+    9494
+   ]
+  ],
+  "movements": [
+   {
+    "kind": "down",
+    "centers": [
+     0,
+     1
+    ],
+    "first_segment": 1,
+    "stop_segment": 9,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     2
+    ],
+    "first_segment": 9,
+    "stop_segment": 13,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     3
+    ],
+    "first_segment": 13,
+    "stop_segment": 20,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     4
+    ],
+    "first_segment": 20,
+    "stop_segment": 25,
+    "completed": true
+   },
+   {
+    "kind": "down",
+    "centers": [
+     5,
+     6
+    ],
+    "first_segment": 25,
+    "stop_segment": 41,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     7
+    ],
+    "first_segment": 41,
+    "stop_segment": 53,
+    "completed": false
+   }
+  ],
+  "outer": [
+   [
+    2766.0,
+    3116.0
+   ],
+   [
+    2549.0,
+    2731.0
+   ],
+   [
+    2820.0,
+    2985.0
+   ],
+   [
+    2861.0,
+    3168.0
+   ],
+   [
+    2921.0,
+    3121.0
+   ],
+   [
+    2852.0,
+    3190.0
+   ],
+   [
+    2712.0,
+    2827.0
+   ],
+   [
+    2823.0,
+    3204.0
+   ]
+  ],
+  "segments": 53,
+  "extra_extreme": 3
+ },
+ "strong/weak": {
+  "centers": [
+   [
+    1,
+    2766.0,
+    2824.0,
+    3,
+    4,
+    857
+   ],
+   [
+    4,
+    2616.0,
+    2655.0,
+    8,
+    9,
+    1814
+   ],
+   [
+    9,
+    2867.0,
+    2953.0,
+    14,
+    15,
+    2561
+   ],
+   [
+    15,
+    3051.0,
+    3124.0,
+    21,
+    22,
+    3984
+   ],
+   [
+    22,
+    2969.0,
+    2999.0,
+    26,
+    27,
+    4798
+   ],
+   [
+    27,
+    3055.0,
+    3095.0,
+    37,
+    38,
+    6339
+   ],
+   [
+    38,
+    2736.0,
+    2789.0,
+    44,
+    45,
+    8207
+   ],
+   [
+    45,
+    2965.0,
+    3034.0,
+    54,
+    55,
+    9494
+   ]
+  ],
+  "movements": [
+   {
+    "kind": "down",
+    "centers": [
+     0,
+     1
+    ],
+    "first_segment": 1,
+    "stop_segment": 9,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     2
+    ],
+    "first_segment": 9,
+    "stop_segment": 15,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     3
+    ],
+    "first_segment": 15,
+    "stop_segment": 22,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     4
+    ],
+    "first_segment": 22,
+    "stop_segment": 27,
+    "completed": true
+   },
+   {
+    "kind": "down",
+    "centers": [
+     5,
+     6
+    ],
+    "first_segment": 27,
+    "stop_segment": 45,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     7
+    ],
+    "first_segment": 45,
+    "stop_segment": 57,
+    "completed": false
+   }
+  ],
+  "outer": [
+   [
+    2766.0,
+    3116.0
+   ],
+   [
+    2549.0,
+    2731.0
+   ],
+   [
+    2820.0,
+    3025.0
+   ],
+   [
+    2861.0,
+    3168.0
+   ],
+   [
+    2921.0,
+    3121.0
+   ],
+   [
+    2852.0,
+    3190.0
+   ],
+   [
+    2712.0,
+    2827.0
+   ],
+   [
+    2823.0,
+    3204.0
+   ]
+  ],
+  "segments": 57,
+  "extra_extreme": 4
+ },
+ "weak/strong": {
+  "centers": [
+   [
+    1,
+    2808.0,
+    2844.0,
+    5,
+    6,
+    849
+   ],
+   [
+    6,
+    2616.0,
+    2655.0,
+    10,
+    11,
+    1542
+   ],
+   [
+    11,
+    2820.0,
+    2871.0,
+    20,
+    21,
+    2738
+   ],
+   [
+    21,
+    3004.0,
+    3075.0,
+    23,
+    24,
+    3228
+   ],
+   [
+    24,
+    2932.0,
+    2978.0,
+    34,
+    35,
+    4798
+   ],
+   [
+    35,
+    3055.0,
+    3095.0,
+    39,
+    40,
+    5498
+   ],
+   [
+    40,
+    2907.0,
+    2976.0,
+    42,
+    43,
+    5768
+   ],
+   [
+    43,
+    3031.0,
+    3085.0,
+    47,
+    48,
+    6315
+   ],
+   [
+    48,
+    2736.0,
+    2789.0,
+    56,
+    57,
+    7503
+   ],
+   [
+    57,
+    2823.0,
+    2847.0,
+    60,
+    61,
+    8291
+   ],
+   [
+    61,
+    2965.0,
+    3034.0,
+    74,
+    75,
+    9494
+   ],
+   [
+    75,
+    3055.0,
+    3097.0,
+    null,
+    null,
+    null
+   ]
+  ],
+  "movements": [
+   {
+    "kind": "down",
+    "centers": [
+     0,
+     1
+    ],
+    "first_segment": 1,
+    "stop_segment": 11,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     2
+    ],
+    "first_segment": 11,
+    "stop_segment": 21,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     3
+    ],
+    "first_segment": 21,
+    "stop_segment": 24,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     4
+    ],
+    "first_segment": 24,
+    "stop_segment": 35,
+    "completed": true
+   },
+   {
+    "kind": "down",
+    "centers": [
+     5,
+     6
+    ],
+    "first_segment": 35,
+    "stop_segment": 43,
+    "completed": true
+   },
+   {
+    "kind": "down",
+    "centers": [
+     7,
+     8
+    ],
+    "first_segment": 43,
+    "stop_segment": 57,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     9
+    ],
+    "first_segment": 57,
+    "stop_segment": 61,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     10
+    ],
+    "first_segment": 61,
+    "stop_segment": 75,
+    "completed": false
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     11
+    ],
+    "first_segment": 75,
+    "stop_segment": 79,
+    "completed": false
+   }
+  ],
+  "outer": [
+   [
+    2766.0,
+    3116.0
+   ],
+   [
+    2549.0,
+    2731.0
+   ],
+   [
+    2783.0,
+    3025.0
+   ],
+   [
+    3004.0,
+    3124.0
+   ],
+   [
+    2861.0,
+    3121.0
+   ],
+   [
+    3027.0,
+    3190.0
+   ],
+   [
+    2852.0,
+    2976.0
+   ],
+   [
+    2988.0,
+    3107.0
+   ],
+   [
+    2712.0,
+    2827.0
+   ],
+   [
+    2809.0,
+    3204.0
+   ],
+   [
+    2887.0,
+    3073.0
+   ],
+   [
+    3039.0,
+    3230.0
+   ]
+  ],
+  "segments": 79,
+  "extra_extreme": 5
+ },
+ "weak/weak": {
+  "centers": [
+   [
+    0,
+    3005.0,
+    3083.0,
+    2,
+    3,
+    386
+   ],
+   [
+    3,
+    2808.0,
+    2824.0,
+    6,
+    7,
+    849
+   ],
+   [
+    7,
+    2616.0,
+    2655.0,
+    11,
+    12,
+    1542
+   ],
+   [
+    12,
+    2820.0,
+    2871.0,
+    21,
+    22,
+    2561
+   ],
+   [
+    22,
+    3051.0,
+    3124.0,
+    26,
+    27,
+    3228
+   ],
+   [
+    27,
+    2932.0,
+    2978.0,
+    37,
+    38,
+    4535
+   ],
+   [
+    38,
+    3121.0,
+    3178.0,
+    40,
+    41,
+    4901
+   ],
+   [
+    41,
+    3055.0,
+    3095.0,
+    44,
+    45,
+    5498
+   ],
+   [
+    45,
+    2907.0,
+    2976.0,
+    47,
+    48,
+    5768
+   ],
+   [
+    48,
+    3031.0,
+    3085.0,
+    52,
+    53,
+    6315
+   ],
+   [
+    53,
+    2736.0,
+    2789.0,
+    61,
+    62,
+    7503
+   ],
+   [
+    62,
+    2823.0,
+    2847.0,
+    65,
+    66,
+    8122
+   ],
+   [
+    66,
+    2965.0,
+    3000.0,
+    74,
+    75,
+    8996
+   ],
+   [
+    75,
+    2924.0,
+    2944.0,
+    81,
+    82,
+    9377
+   ],
+   [
+    83,
+    3039.0,
+    3097.0,
+    null,
+    null,
+    null
+   ]
+  ],
+  "movements": [
+   {
+    "kind": "down",
+    "centers": [
+     0,
+     1,
+     2
+    ],
+    "first_segment": 0,
+    "stop_segment": 12,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     3
+    ],
+    "first_segment": 12,
+    "stop_segment": 22,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     4
+    ],
+    "first_segment": 22,
+    "stop_segment": 27,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     5
+    ],
+    "first_segment": 27,
+    "stop_segment": 38,
+    "completed": true
+   },
+   {
+    "kind": "down",
+    "centers": [
+     6,
+     7,
+     8
+    ],
+    "first_segment": 38,
+    "stop_segment": 48,
+    "completed": true
+   },
+   {
+    "kind": "down",
+    "centers": [
+     9,
+     10
+    ],
+    "first_segment": 48,
+    "stop_segment": 62,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     11
+    ],
+    "first_segment": 62,
+    "stop_segment": 66,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     12
+    ],
+    "first_segment": 66,
+    "stop_segment": 75,
+    "completed": true
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     13
+    ],
+    "first_segment": 75,
+    "stop_segment": 83,
+    "completed": false
+   },
+   {
+    "kind": "panzheng",
+    "centers": [
+     14
+    ],
+    "first_segment": 83,
+    "stop_segment": 89,
+    "completed": false
+   }
+  ],
+  "outer": [
+   [
+    2952.0,
+    3116.0
+   ],
+   [
+    2766.0,
+    2844.0
+   ],
+   [
+    2549.0,
+    2731.0
+   ],
+   [
+    2783.0,
+    3025.0
+   ],
+   [
+    3004.0,
+    3168.0
+   ],
+   [
+    2861.0,
+    3121.0
+   ],
+   [
+    3121.0,
+    3190.0
+   ],
+   [
+    3027.0,
+    3097.0
+   ],
+   [
+    2852.0,
+    2976.0
+   ],
+   [
+    2988.0,
+    3107.0
+   ],
+   [
+    2712.0,
+    2827.0
+   ],
+   [
+    2809.0,
+    3204.0
+   ],
+   [
+    2933.0,
+    3073.0
+   ],
+   [
+    2887.0,
+    2986.0
+   ],
+   [
+    2957.0,
+    3230.0
+   ]
+  ],
+  "segments": 89,
+  "extra_extreme": 8
+ }
+}

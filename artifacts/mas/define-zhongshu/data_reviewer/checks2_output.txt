@@ -1,0 +1,94 @@
+random lists 10000 inside extremes 4924 centers 29648 by the old rule 27994 ended 22363 third piece leaves 5166
+lists whose centers differ from the old rule 2919
+
+== 1
+cases {'beginnings': 135, 'pairs': 629, 'lists': 19}
+all plain lists, prices 1-5 {'beginnings': 134186, 'pairs': 575474, 'lists': 17958} {1: 20, 2: 60, 3: 170, 4: 492, 5: 1414, 6: 4074, 7: 11728}
+all lists up to 4 pieces, prices 1-4, any inside extremes {'beginnings': 27492, 'pairs': 80172, 'lists': 5754}
+random {'beginnings': 223513, 'pairs': 3219350, 'lists': 10000}
+
+== 2
+1 OK [(1, 4, 5, 6, 20, 25, 'ended')]
+2 OK [(1, 3, 3, 4, 20, 25, 'ended')]
+3 OK [(1, 3, None, None, 10, 10, 'going on')]
+4 OK []
+5 OK [(1, 5, 6, 7, 13, 16, 'ended'), (9, 12, None, None, 28, 30, 'undecided')]
+6 OK [(1, 5, 6, 7, 13, 16, 'ended'), (7, 9, None, None, 21, 24, 'going on')]
+7 OK [(1, 7, None, None, 13, 16, 'going on')]
+8 OK [(1, 5, 6, 7, 13, 16, 'ended')]
+9 OK [(1, 6, None, None, 13, 16, 'undecided')]
+10 OK [(1, 3, 4, 5, 13, 16, 'ended')]
+11 OK [(1, 9, None, None, 13, 16, 'going on')]
+12 OK [(1, 3, 3, 4, 15, 20, 'ended')]
+13 OK []
+14 OK []
+15 OK [(1, 3, None, None, 13, 16, 'going on')]
+16 OK [(3, 5, 5, 6, 12, 14, 'ended')]
+17 OK [(1, 7, None, None, 13, 16, 'going on')]
+18 OK [(1, 5, 6, 7, 13, 16, 'ended')]
+19 OK [(1, 3, 4, 5, 13, 16, 'ended'), (5, 7, 7, 8, 18, 22, 'ended'), (8, 12, None, None, 10, 14, 'going on')]
+
+== added one at a time
+{'steps': 213513, 'range changed': 0, 'ended changed': 0, ('member taken back: state undecided, by', 1, 'was the last piece', True, 'ran away', True): 17197}
+
+== removal
+1 share a price | 3222 | not only members 3222
+1 one price is enough | 1234 | not only members 1234
+2 first | 6923 | not only members 6923
+2 later | 7246 | not only members 7246
+2 runs towards | 1461 | not only members 1461
+2 without reaching | 9040 | not only members 9040
+3 later pieces before the leaving piece | 7140 | not only members 0
+3 third piece is both | 3521 | not only members 0
+3 all later pieces while not ended | 5880 | not only members 0
+4 earliest | 9297 | not only members 9297
+4 direction of piece 1 | 1594 | not only members 1594
+4 direction of the return | 1772 | not only members 1772
+4 return or later | 7431 | not only members 7431
+4 return or later, but no shared piece | 0 | not only members 0
+inside prices | 3628 | not only members 3628
+
+== properties
+-- random 10000
+  lemma {'triples': 193513, 'share: common differs from first-with-third': 0, 'failed': 18614, 'failed, third not beyond first against its direction': 0, 'failed, triple one later exists': 17639, 'failed twice in a row': 0}
+  pairs {('later leaves', 'pairs'): 15201, ('later leaves', 'range shares a price'): 0, ('later leaves', 'not on the side left'): 0, ('later leaves', 'new range not beyond the high (low) of return when it starts later'): 0, ('later leaves', 'shares a piece'): 0, ('later leaves', 'between', 1): 13780, ('third leaves', 'pairs'): 4548, ('third leaves', 'range shares a price'): 0, ('third leaves', 'not on the side left'): 0, ('third leaves', 'new range not beyond the high (low) of return when it starts later'): 0, ('third leaves', 'shares a piece'): 0, ('third leaves', 'between', 0): 4090, ('later leaves', 'between', 3): 1276, ('third leaves', 'between', 2): 424, ('third leaves', 'between', 4): 31, ('later leaves', 'between', 5): 130, ('later leaves', 'between', 6): 15, ('third leaves', 'between', 6): 3}
+  triples {'sharing': 174899, 'used': 29648, 'inside the members': 93330, 'begins in the members, runs past the last': 31615, ('begins with the leaving piece', 'wrong way'): 16286, ('from the return on, before the next center', 'wrong way'): 2221, 'before the first center, wrong way': 1799}
+-- walks 2000
+  lemma {'triples': 596000, 'share: common differs from first-with-third': 0, 'failed': 84944, 'failed, third not beyond first against its direction': 0, 'failed, triple one later exists': 84674, 'failed twice in a row': 0}
+  pairs {('third leaves', 'pairs'): 16207, ('third leaves', 'range shares a price'): 0, ('third leaves', 'not on the side left'): 0, ('third leaves', 'new range not beyond the high (low) of return when it starts later'): 0, ('third leaves', 'shares a piece'): 0, ('third leaves', 'between', 0): 11879, ('third leaves', 'between', 2): 3195, ('later leaves', 'pairs'): 66371, ('later leaves', 'range shares a price'): 0, ('later leaves', 'not on the side left'): 0, ('later leaves', 'new range not beyond the high (low) of return when it starts later'): 0, ('later leaves', 'shares a piece'): 0, ('later leaves', 'between', 3): 12854, ('later leaves', 'between', 5): 3306, ('later leaves', 'between', 6): 1123, ('later leaves', 'between', 1): 49088, ('third leaves', 'between', 4): 843, ('third leaves', 'between', 6): 290}
+  triples {'sharing': 511056, 'before the first center, wrong way': 383, 'used': 84578, 'begins in the members, runs past the last': 115116, ('from the return on, before the next center', 'wrong way'): 29200, 'inside the members': 215038, ('begins with the leaving piece', 'wrong way'): 66741}
+-- all plain, up to 8 pieces, prices 1-5 51650
+  lemma {'triples': 282964, 'share: common differs from first-with-third': 0, 'failed': 6660, 'failed, third not beyond first against its direction': 0, 'failed, triple one later exists': 4894, 'failed twice in a row': 0}
+  pairs {('third leaves', 'pairs'): 908, ('third leaves', 'range shares a price'): 0, ('third leaves', 'not on the side left'): 0, ('third leaves', 'new range not beyond the high (low) of return when it starts later'): 0, ('third leaves', 'shares a piece'): 0, ('third leaves', 'between', 0): 908, ('later leaves', 'pairs'): 2908, ('later leaves', 'range shares a price'): 0, ('later leaves', 'not on the side left'): 0, ('later leaves', 'new range not beyond the high (low) of return when it starts later'): 0, ('later leaves', 'shares a piece'): 0, ('later leaves', 'between', 1): 2908}
+  triples {'sharing': 276304, 'used': 55442, 'inside the members': 202178, 'before the first center, wrong way': 1756, 'begins in the members, runs past the last': 12572, ('begins with the leaving piece', 'wrong way'): 4356}
+-- all with inside extremes, 3-4 pieces, prices 1-5 72258
+  lemma {'triples': 137892, 'share: common differs from first-with-third': 0, 'failed': 334, 'failed, third not beyond first against its direction': 0, 'failed, triple one later exists': 154, 'failed twice in a row': 0}
+  pairs {}
+  triples {'sharing': 137558, 'used': 72078, 'inside the members': 65222, 'begins in the members, runs past the last': 104, 'before the first center, wrong way': 154}
+
+== cutting
+random old rule cut 1 lists 9705 | same first piece of a center: median/90%/max [8, 17, 35] never 3656 | same first piece or same return None never 0
+random old rule cut 2 lists 9457 | same first piece of a center: median/90%/max [5, 15, 34] never 2906 | same first piece or same return None never 0
+random old rule cut 3 lists 9190 | same first piece of a center: median/90%/max [8, 18, 33] never 3696 | same first piece or same return None never 0
+random old rule cut 4 lists 8900 | same first piece of a center: median/90%/max [6, 16, 32] never 3068 | same first piece or same return None never 0
+random new rule cut 1 lists 9705 | same first piece of a center: median/90%/max [6, 15, 35] never 2763 | same first piece or same return [6, 15, 37] never 2262
+random new rule cut 2 lists 9457 | same first piece of a center: median/90%/max [4, 14, 34] never 2451 | same first piece or same return [4, 14, 37] never 2077
+random new rule cut 3 lists 9190 | same first piece of a center: median/90%/max [6, 15, 33] never 2789 | same first piece or same return [6, 15, 36] never 2377
+random new rule cut 4 lists 8900 | same first piece of a center: median/90%/max [5, 14, 32] never 2539 | same first piece or same return [5, 14, 35] never 2188
+walks old rule cut 1 lists 2000 | same first piece of a center: median/90%/max [9, 19, 62] never 0 | same first piece or same return None never 0
+walks old rule cut 2 lists 2000 | same first piece of a center: median/90%/max [7, 18, 63] never 0 | same first piece or same return None never 0
+walks old rule cut 3 lists 2000 | same first piece of a center: median/90%/max [8, 19, 62] never 0 | same first piece or same return None never 0
+walks old rule cut 4 lists 2000 | same first piece of a center: median/90%/max [7, 18, 67] never 0 | same first piece or same return None never 0
+walks new rule cut 1 lists 2000 | same first piece of a center: median/90%/max [6, 15, 58] never 0 | same first piece or same return [5, 14, 58] never 0
+walks new rule cut 2 lists 2000 | same first piece of a center: median/90%/max [6, 15, 45] never 0 | same first piece or same return [5, 14, 44] never 0
+walks new rule cut 3 lists 2000 | same first piece of a center: median/90%/max [6, 15, 50] never 0 | same first piece or same return [5, 14, 46] never 0
+walks new rule cut 4 lists 2000 | same first piece of a center: median/90%/max [6, 15, 54] never 0 | same first piece or same return [5, 14, 54] never 0
+{('cut before first piece', True): 29648, ('cut before return', True): 22363}
+never-ending [(0, 42, None, None, 1, 10, 'going on')] [(0, 38, None, None, 5, 6, 'going on')]
+30 20 25 15 19 9 28 21 26 [(1, 3, 3, 4, 20, 25, 'ended'), (4, 6, 6, 7, 15, 19, 'ended')] old [(1, 3, 3, 4, 20, 25, 'ended'), (6, 8, None, None, 21, 26, 'going on')]
+30 20 25 15 19 9 40 33 38 [(1, 3, 3, 4, 20, 25, 'ended'), (4, 6, 6, 7, 15, 19, 'ended')] old [(1, 3, 3, 4, 20, 25, 'ended'), (6, 8, None, None, 33, 38, 'going on')]
+30 20 25 15 19 9 17 12 [(1, 3, 3, 4, 20, 25, 'ended'), (4, 7, None, None, 15, 17, 'undecided')] old [(1, 3, 3, 4, 20, 25, 'ended')]
+18 12 16 13 22 18 28 24 34 30 33 29 32 [(1, 3, 4, 5, 13, 16, 'ended'), (9, 12, None, None, 30, 33, 'going on')] old [(1, 3, 4, 5, 13, 16, 'ended'), (9, 12, None, None, 30, 33, 'going on')]
+
+== upside down, stretched
+{'flip': 0, '3p+2': 0, 'p*p': 0}

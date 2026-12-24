@@ -1,0 +1,11 @@
+id,verdict,reason
+M01,follows,两对相邻枢都有后低高于前高，10大于8且17大于15。
+M02,silent,仅一枢的分类在本页没有规定。
+M03,follows,后高15低于前低16，符合下跌。
+M04,outside,录音安排与分类无关。
+M05,conflicts,后低7等于前高7，未严格高于前高。
+M06,swallowed,规则直接把待验命题C4规定为始终唯一。
+M07,outside,讨论时间不涉及分类。
+M08,conflicts,已查明的空列排除盘整。
+M09,follows,后高13不低于前低8，不能作下跌。
+M10,outside,记录精度不涉及整列的类型相容性。

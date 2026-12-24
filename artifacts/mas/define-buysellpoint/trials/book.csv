@@ -1,0 +1,108 @@
+source,kind,side,input,conditions_or_center,A,B,scope
+二A3,1,B,[7],"{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': None, 'osc': None}",M,M,原题未交中阴事实
+二A3,1,B,[7],"{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@7,Y@7,另补所问点的阶段
+二A3,2,B,"[[7, 11, 7, 11], [11, 9, 9, 11]]","{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': None, 'osc': None}",M,M,原题未交中阴事实
+二A3,2,B,"[[7, 11, 7, 11], [11, 9, 9, 11]]","{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@9,Y@9,另补所问点的阶段
+二A3,1,S,[23],"{'trend': 'up', 'core': [18, 20], 'ended': True, 'div': 'S', 'change': None, 'phase': None, 'osc': None}",M,M,原题未交中阴事实
+二A3,1,S,[23],"{'trend': 'up', 'core': [18, 20], 'ended': True, 'div': 'S', 'change': None, 'phase': True, 'osc': None}",Y@23,Y@23,另补所问点的阶段
+二A3,2,S,"[[23, 19, 19, 23], [19, 21, 19, 21]]","{'trend': 'up', 'core': [18, 20], 'ended': True, 'div': 'S', 'change': None, 'phase': None, 'osc': None}",M,M,原题未交中阴事实
+二A3,2,S,"[[23, 19, 19, 23], [19, 21, 19, 21]]","{'trend': 'up', 'core': [18, 20], 'ended': True, 'div': 'S', 'change': None, 'phase': True, 'osc': None}",Y@21,Y@21,另补所问点的阶段
+一A1,1,B,[11],"{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': None, 'change': None, 'phase': None, 'osc': None}",M,M,未给阶段与本级背驰，卖侧末枢按反形补
+一A1,1,B,[11],"{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@11,Y@11,补齐常规事实
+一A1,2,B,"[[11, 19, 11, 19], [19, 14, 14, 19]]","{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': None, 'change': None, 'phase': None, 'osc': None}",M,M,未给阶段与本级背驰，卖侧末枢按反形补
+一A1,2,B,"[[11, 19, 11, 19], [19, 14, 14, 19]]","{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@14,Y@14,补齐常规事实
+一A1,2,B,"[[11, 19, 11, 19], [19, 14, 14, 19], [14, 20, 14, 20], [20, 16, 16, 20]]","{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': None, 'change': None, 'phase': None, 'osc': None}",N,N,未给阶段与本级背驰，卖侧末枢按反形补
+一A1,2,B,"[[11, 19, 11, 19], [19, 14, 14, 19], [14, 20, 14, 20], [20, 16, 16, 20]]","{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",N,N,补齐常规事实
+一A1,1,S,[29],"{'trend': 'up', 'core': [23, 25], 'ended': True, 'div': None, 'change': None, 'phase': None, 'osc': None}",M,M,未给阶段与本级背驰，卖侧末枢按反形补
+一A1,1,S,[29],"{'trend': 'up', 'core': [23, 25], 'ended': True, 'div': 'S', 'change': None, 'phase': True, 'osc': None}",Y@29,Y@29,补齐常规事实
+一A1,2,S,"[[29, 21, 21, 29], [21, 26, 21, 26]]","{'trend': 'up', 'core': [23, 25], 'ended': True, 'div': None, 'change': None, 'phase': None, 'osc': None}",M,M,未给阶段与本级背驰，卖侧末枢按反形补
+一A1,2,S,"[[29, 21, 21, 29], [21, 26, 21, 26]]","{'trend': 'up', 'core': [23, 25], 'ended': True, 'div': 'S', 'change': None, 'phase': True, 'osc': None}",Y@26,Y@26,补齐常规事实
+一A1,2,S,"[[29, 21, 21, 29], [21, 26, 21, 26], [26, 20, 20, 26], [20, 24, 20, 24]]","{'trend': 'up', 'core': [23, 25], 'ended': True, 'div': None, 'change': None, 'phase': None, 'osc': None}",N,N,未给阶段与本级背驰，卖侧末枢按反形补
+一A1,2,S,"[[29, 21, 21, 29], [21, 26, 21, 26], [26, 20, 20, 26], [20, 24, 20, 24]]","{'trend': 'up', 'core': [23, 25], 'ended': True, 'div': 'S', 'change': None, 'phase': True, 'osc': None}",N,N,补齐常规事实
+二C3,3,B,"[[14, 10, 10, 14], [10, 12, 10, 12], [12, 10, 10, 12], [10, 16, 10, 16], [16, 13, 13, 16]]","((0, 3), (10, 12))",Y@13,Y@13,
+二C3,3,B,"[[14, 10, 10, 14], [10, 12, 10, 12], [12, 10, 10, 12], [10, 16, 10, 16], [16, 12, 12, 16]]","((0, 3), (10, 12))",N,N,
+二C3,3,B,"[[14, 10, 10, 14], [10, 12, 10, 12], [12, 10, 10, 12], [10, 16, 10, 16], [16, 11, 11, 16]]","((0, 3), (10, 12))",N,N,
+二C3,3,B,"[[14, 10, 10, 14], [10, 12, 10, 12], [12, 10, 10, 12], [10, 16, 10, 16]]","((0, 3), (10, 12))",P,P,只到离开末段
+二C3,3,B,"[[14, 10, 10, 14], [10, 12, 10, 12], [12, 10, 10, 12], [10, 16, 10, 16], [16, 13, 13, 16], [13, 17, 13, 17], [17, 14, 14, 17]]","((0, 5), (10, 12))",N,N,该枢已结束
+二C3,3,S,"[[8, 12, 8, 12], [12, 10, 10, 12], [10, 12, 10, 12], [12, 6, 6, 12], [6, 9, 6, 9]]","((0, 3), (10, 12))",Y@9,Y@9,
+二C3,3,S,"[[8, 12, 8, 12], [12, 10, 10, 12], [10, 12, 10, 12], [12, 6, 6, 12], [6, 10, 6, 10]]","((0, 3), (10, 12))",N,N,
+二C3,3,S,"[[8, 12, 8, 12], [12, 10, 10, 12], [10, 12, 10, 12], [12, 6, 6, 12], [6, 11, 6, 11]]","((0, 3), (10, 12))",N,N,
+二C3,3,S,"[[8, 12, 8, 12], [12, 10, 10, 12], [10, 12, 10, 12], [12, 6, 6, 12]]","((0, 3), (10, 12))",P,P,只到离开末段
+二C3,3,S,"[[8, 12, 8, 12], [12, 10, 10, 12], [10, 12, 10, 12], [12, 6, 6, 12], [6, 9, 6, 9], [9, 5, 5, 9], [5, 8, 5, 8]]","((0, 5), (10, 12))",N,N,该枢已结束
+一B1,3,B,"[[20, 12, 12, 20], [12, 18, 12, 18], [18, 12, 12, 18], [12, 25, 12, 25], [25, 20, 20, 25]]","((0, 3), (12, 18))",Y@20,Y@20,给定核心，前三段另构
+一B1,3,B,"[[20, 12, 12, 20], [12, 18, 12, 18], [18, 12, 12, 18], [12, 25, 12, 25], [25, 20, 20, 25], [20, 27, 20, 27], [27, 21, 21, 27]]","((0, 5), (12, 18))",N,N,再试一次，前三段另构
+一B1,3,B,"[[20, 12, 12, 20], [12, 18, 12, 18], [18, 12, 12, 18], [12, 25, 12, 25], [25, 18, 18, 25]]","((0, 3), (12, 18))",N,N,给定核心，前三段另构
+一B1,3,B,"[[20, 12, 12, 20], [12, 18, 12, 18], [18, 12, 12, 18], [12, 25, 12, 25], [25, 18, 18, 25], [18, 27, 18, 27], [27, 21, 21, 27]]","((0, 5), (12, 18))",Y@21,N,再试一次，前三段另构
+一B1,3,B,"[[20, 12, 12, 20], [12, 18, 12, 18], [18, 12, 12, 18], [12, 25, 12, 25], [25, 16, 16, 25]]","((0, 3), (12, 18))",N,N,给定核心，前三段另构
+一B1,3,B,"[[20, 12, 12, 20], [12, 18, 12, 18], [18, 12, 12, 18], [12, 25, 12, 25], [25, 16, 16, 25], [16, 27, 16, 27], [27, 21, 21, 27]]","((0, 5), (12, 18))",Y@21,N,再试一次，前三段另构
+一B1,3,S,"[[11, 18, 11, 18], [18, 12, 12, 18], [12, 18, 12, 18], [18, 5, 5, 18], [5, 10, 5, 10]]","((0, 3), (12, 18))",Y@10,Y@10,给定核心，前三段另构
+一B1,3,S,"[[11, 18, 11, 18], [18, 12, 12, 18], [12, 18, 12, 18], [18, 5, 5, 18], [5, 10, 5, 10], [10, 3, 3, 10], [3, 9, 3, 9]]","((0, 5), (12, 18))",N,N,再试一次，前三段另构
+一B1,3,S,"[[11, 18, 11, 18], [18, 12, 12, 18], [12, 18, 12, 18], [18, 5, 5, 18], [5, 12, 5, 12]]","((0, 3), (12, 18))",N,N,给定核心，前三段另构
+一B1,3,S,"[[11, 18, 11, 18], [18, 12, 12, 18], [12, 18, 12, 18], [18, 5, 5, 18], [5, 12, 5, 12], [12, 3, 3, 12], [3, 9, 3, 9]]","((0, 5), (12, 18))",Y@9,N,再试一次，前三段另构
+一B1,3,S,"[[11, 18, 11, 18], [18, 12, 12, 18], [12, 18, 12, 18], [18, 5, 5, 18], [5, 14, 5, 14]]","((0, 3), (12, 18))",N,N,给定核心，前三段另构
+一B1,3,S,"[[11, 18, 11, 18], [18, 12, 12, 18], [12, 18, 12, 18], [18, 5, 5, 18], [5, 14, 5, 14], [14, 3, 3, 14], [3, 9, 3, 9]]","((0, 5), (12, 18))",Y@9,N,再试一次，前三段另构
+一C3,3,B,"[[1600, 998, 998, 1600], [998, 1558, 998, 1558], [1558, 998, 998, 1558], [998, 2400, 998, 2400], [2400, 1600, 1600, 2400]]","((0, 3), (998, 1558))",Y@1600,Y@1600,给定年枢，前三段另构，仅查同形条件
+一C3,3,B,"[[1600, 998, 998, 1600], [998, 1558, 998, 1558], [1558, 998, 998, 1558], [998, 2400, 998, 2400], [2400, 1558, 1558, 2400]]","((0, 3), (998, 1558))",N,N,给定年枢，前三段另构，仅查同形条件
+一C3,3,B,"[[1600, 998, 998, 1600], [998, 1558, 998, 1558], [1558, 998, 998, 1558], [998, 2400, 998, 2400], [2400, 1500, 1500, 2400]]","((0, 3), (998, 1558))",N,N,给定年枢，前三段另构，仅查同形条件
+二D3,3,B,"[[1600, 998, 998, 1600], [998, 1558, 998, 1558], [1558, 998, 998, 1558], [998, 3000, 998, 3000], [3000, 1600, 1600, 3000]]","((0, 3), (998, 1558))",Y@1600,Y@1600,给定年枢，前三段另构，仅查同形条件
+二D3,3,B,"[[1600, 998, 998, 1600], [998, 1558, 998, 1558], [1558, 998, 998, 1558], [998, 3000, 998, 3000], [3000, 1558, 1558, 3000]]","((0, 3), (998, 1558))",N,N,给定年枢，前三段另构，仅查同形条件
+二D3,3,B,"[[1600, 998, 998, 1600], [998, 1558, 998, 1558], [1558, 998, 998, 1558], [998, 3000, 998, 3000], [3000, 1500, 1500, 3000]]","((0, 3), (998, 1558))",N,N,给定年枢，前三段另构，仅查同形条件
+一F2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+一F2,2,S,"[[23, 15, 15, 23], [15, 21, 15, 21]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+一F2,2,S,"[[23, 15, 15, 23], [15, 21, 15, 21]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': True}",Y@21,Y@21,另补阶段为真
+一F2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+一F2,2,S,"[[23, 15, 15, 23], [15, 21, 15, 21]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",M,M,所问回试阶段未交
+一F2,2,S,"[[23, 15, 15, 23], [15, 21, 15, 21]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': False}",Y@21,Y@21,另补阶段为真
+一F2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+一F2,2,S,"[[23, 15, 15, 23], [15, 23, 15, 23]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+一F2,2,S,"[[23, 15, 15, 23], [15, 23, 15, 23]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': True}",Y@23,Y@23,另补阶段为真
+一F2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+一F2,2,S,"[[23, 15, 15, 23], [15, 23, 15, 23]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",M,M,所问回试阶段未交
+一F2,2,S,"[[23, 15, 15, 23], [15, 23, 15, 23]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': False}",Y@23,Y@23,另补阶段为真
+一F2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+一F2,2,S,"[[23, 15, 15, 23], [15, 25, 15, 25]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+一F2,2,S,"[[23, 15, 15, 23], [15, 25, 15, 25]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': True}",Y@25,Y@25,另补阶段为真
+一F2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+一F2,2,S,"[[23, 15, 15, 23], [15, 25, 15, 25]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",N,N,所问回试阶段未交
+一F2,2,S,"[[23, 15, 15, 23], [15, 25, 15, 25]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': False}",N,N,另补阶段为真
+一F2,1,B,[11],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+一F2,2,B,"[[11, 19, 11, 19], [19, 13, 13, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+一F2,2,B,"[[11, 19, 11, 19], [19, 13, 13, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': True}",Y@13,Y@13,另补阶段为真
+一F2,1,B,[11],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+一F2,2,B,"[[11, 19, 11, 19], [19, 13, 13, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",M,M,所问回试阶段未交
+一F2,2,B,"[[11, 19, 11, 19], [19, 13, 13, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': False}",Y@13,Y@13,另补阶段为真
+一F2,1,B,[11],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+一F2,2,B,"[[11, 19, 11, 19], [19, 11, 11, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+一F2,2,B,"[[11, 19, 11, 19], [19, 11, 11, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': True}",Y@11,Y@11,另补阶段为真
+一F2,1,B,[11],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+一F2,2,B,"[[11, 19, 11, 19], [19, 11, 11, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",M,M,所问回试阶段未交
+一F2,2,B,"[[11, 19, 11, 19], [19, 11, 11, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': False}",Y@11,Y@11,另补阶段为真
+一F2,1,B,[11],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+一F2,2,B,"[[11, 19, 11, 19], [19, 9, 9, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+一F2,2,B,"[[11, 19, 11, 19], [19, 9, 9, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': True}",Y@9,Y@9,另补阶段为真
+一F2,1,B,[11],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+一F2,2,B,"[[11, 19, 11, 19], [19, 9, 9, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",N,N,所问回试阶段未交
+一F2,2,B,"[[11, 19, 11, 19], [19, 9, 9, 19]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': False}",N,N,另补阶段为真
+二G2,1,B,[7],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+二G2,2,B,"[[7, 15, 7, 15], [15, 9, 9, 15]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+二G2,2,B,"[[7, 15, 7, 15], [15, 9, 9, 15]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': True}",Y@9,Y@9,另补阶段为真
+二G2,1,B,[7],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+二G2,2,B,"[[7, 15, 7, 15], [15, 9, 9, 15]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': None, 'osc': False}",M,M,所问回试阶段未交
+二G2,2,B,"[[7, 15, 7, 15], [15, 9, 9, 15]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'B', 'phase': True, 'osc': False}",Y@9,Y@9,另补阶段为真
+二G2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",N,N,外给小转大，本级明无背驰
+二G2,2,S,"[[23, 15, 15, 23], [15, 24, 15, 24]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': True}",M,M,所问回试阶段未交
+二G2,2,S,"[[23, 15, 15, 23], [15, 24, 15, 24]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': True}",Y@24,Y@24,另补阶段为真
+二G2,1,S,[23],"{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",N,N,外给小转大，本级明无背驰
+二G2,2,S,"[[23, 15, 15, 23], [15, 24, 15, 24]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': None, 'osc': False}",N,N,所问回试阶段未交
+二G2,2,S,"[[23, 15, 15, 23], [15, 24, 15, 24]]","{'trend': None, 'core': None, 'ended': None, 'div': 'none', 'change': 'S', 'phase': True, 'osc': False}",N,N,另补阶段为真
+二I1,2,B,"[[7, 11, 7, 11], [11, 6, 6, 11]]","{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@6,Y@6,把外给转折拆成独立常规事实，含镜像与借称题
+二I1,2,B,"[[7, 11, 7, 11], [11, 7, 7, 11]]","{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@7,Y@7,把外给转折拆成独立常规事实，含镜像与借称题
+二I1,2,B,"[[7, 11, 7, 11], [11, 8, 8, 11]]","{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@8,Y@8,把外给转折拆成独立常规事实，含镜像与借称题
+二I1,2,B,"[[7, 11, 7, 11], [11, 8, 6, 11]]","{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@6,Y@8,段内极值另给
+二I1,2,S,"[[23, 19, 19, 23], [19, 24, 19, 24]]","{'trend': 'up', 'core': [18, 20], 'ended': True, 'div': 'S', 'change': None, 'phase': True, 'osc': None}",Y@24,Y@24,把外给转折拆成独立常规事实，含镜像与借称题
+一J1,2,B,"[[11, 23, 11, 23], [23, 19, 19, 23]]","{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@19,Y@19,把外给转折拆成独立常规事实，含镜像与借称题
+一J1,2,B,"[[11, 16, 11, 16], [16, 9, 9, 16]]","{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",Y@9,Y@9,把外给转折拆成独立常规事实，含镜像与借称题
+一J1,2,B,"[[11, 16, 11, 16], [16, 13, 13, 16], [13, 17, 13, 17], [17, 14, 14, 17]]","{'trend': 'down', 'core': [15, 17], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",N,N,把外给转折拆成独立常规事实，含镜像与借称题
+二I1,2,B,"[[7, 11, 7, 11], [11, 8, 8, 11], [8, 12, 8, 12], [12, 9, 9, 12]]","{'trend': 'down', 'core': [10, 12], 'ended': True, 'div': 'B', 'change': None, 'phase': True, 'osc': None}",N,N,把外给转折拆成独立常规事实，含镜像与借称题
+二H2,3,S,"[[4244, 4305, 4244, 4305], [4305, 4276, 4276, 4305], [4276, 4312, 4276, 4312], [4312, 4244, 4244, 4312], [4244, 4272, 4244, 4272]]","((0, 3), (4276, 4305))",Y@4272,Y@4272,69 起或 70 起，拟价
+二H2,3,S,"[[4305, 4276, 4276, 4305], [4276, 4312, 4276, 4312], [4312, 4244, 4244, 4312], [4244, 4272, 4244, 4272]]","((0, 2), (4276, 4305))",N,N,69 起或 70 起，拟价

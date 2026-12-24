@@ -1,0 +1,211 @@
+reader,source,voice,role,sense,question,text,says
+B,L33:58,reply,claim,ended,C4;4,简单说，任何走势的结束，一定由于背驰，某级别的背驰，至少结束该级别的走势，这是没问题。,Every end of a movement is due to a divergence; a divergence of a level ends at least that level's movement.
+B,L33:160,reply,claim,,2,至于，盘整、趋势这些概念，其实没有也可以的，只是将就大家的习惯，唯一有效的就是中枢的概念，其他都是多余的。,Consolidation and trend are concessions to habit; only the center is essential.
+B,L33:174,reply,claim,,1;2,盘整+盘整还是盘整，但加多了就是级别大的盘整，这没有什么问题。,"Consolidation + consolidation stays consolidation, but enough of them make a consolidation of a higher level."
+B,L33:190,reply,advice,,4,盘整就要敢抛敢买，一旦出现第三类卖点进入破位急跌，就要等跌透，有一点级别的背驰再进入，这样才能既避开下跌，又不浪费盘整的震荡机会，,A third-class sell point breaking down marks the exit from the consolidation into a fall.
+B,L33:200,reply,example,ended,1;2;4,如果大盘真的延伸出6段形成周线盘整，也就是比去年5月后那次更大级别的调整，那也没什么大不了的，一个周线结束后，意味着一个向上的波动至少是上次上来波动的级别的，也就是一个1500点以上的向上过程将是可以预期的。,Six extension pieces turn the center into a weekly consolidation; after the weekly one ends an up move follows.
+B,L34:40,reply,example,,4,大盘只要不有效站稳2915，最终形成第三类买点，则下面这中枢依然不能摆脱。,"Until a third-class buy point forms, the movement stays held by the center below."
+B,L35:14,body,claim,,2,这两方面相互依存，如果没有走势类型，中枢也无法定义；而没有中枢，走势也无法分出类型。,"Center and movement type depend on each other: no type without center, no center without type."
+B,L35:16-1,body,definition,,2,有一个最低级别中枢的走势，就是最低级别的盘整走势类型；有两个最低级别中枢的走势，就是最低级别的趋势走势类型，如果第二个中枢比第一个高，那就是上涨走势类型，反之就是下跌走势类型。,"One center = consolidation; two centers = trend, up if the second is higher, down if lower."
+B,L35:16-2,body,definition,,1;2;4,一般来说，假设依次存在着N（娇注：N>2）个中枢，只要依次保持着第N个中枢比N-1个高的状态，那么就是上涨走势类型的延续；依次保持着第N个中枢比N-1个低的状态，就是下跌走势类型的延续。,"With N centers, the up (down) type continues as long as each center stays above (below) the previous one."
+B,L35:16-3,body,definition,ended,4,显然，根据上面的定义，在最低级别的上涨里，只要也只有出现依次第N个中枢不再高于、即等于或低于第N-1个的状态，才可说这最低级别的上涨结束。,An up movement ends only when a center is no longer higher than the previous one (equal or lower).
+B,L35:18,body,claim,,C3;2,有了该中枢定义，依照在最低级别上的分类方法，同样在高级别上可以把走势进行完全的分类，而这个过程可以逐级上推，,"With the center defined, movement at every level can be completely classified, level by level."
+B,L35:20-1,body,claim,,1,显然，站在任意一个固定级别里，走势类型是可以被严格划分的。,"At any fixed level, movement types can be strictly divided."
+B,L35:20-2,body,definition,,2;C2,5分钟走势类型，必须包含也最多包含5分钟级别中枢，至于是1个还是5个，都不影响是5分钟走势类型，只不过可被分类成是5分钟级别的盘整类型还是趋势类型而已。,"A movement of a level must contain centers of that level only (one or several), and is consolidation or trend accordingly."
+B,L35:22,body,claim,,3,但我们还可以通过拆散重分，使得一个高级别的走势类型必然就是由几个次级别的走势类型连接而成，由于中枢里至少有三段次级别走势类型，所以就有了 “缠中说禅走势分解定理二“：任何级别的任何走势类型，都至少由三段以上次级别走势类型构成。,Decomposition theorem 2: every movement type consists of at least three sub-level movements.
+B,L35:24-1,body,example,,1;3,其实，不妨假设B中有三段5分钟走势类型，分别表示为B1、B2、B3，那么a+B+b=a+ B1+B2+B3+b=（娇注： a+ B1）+B2+（娇注：B3+b），显然（娇注： a+ B1）、B2、（娇注：B3+b）都是5分钟走势类型，这就是该分解定理所说的东西。,a+B1+B2+B3+b regroups as (a+B1)+B2+(B3+b): pieces outside the center are absorbed into neighbours.
+B,L35:24-2,body,claim,,C3;1,只要明白了走势类型连接运算的结合性，那就不难同时明白 “缠中说禅走势分解定理一”：任何级别的任何走势，都可以分解成同级别“盘整”、“下跌”与“上涨”三种走势类型的连接。,"Decomposition theorem 1: any movement splits into a chain of consolidation, fall and rise of the same level."
+B,L35:28-1,body,example,,1,还是上面a+B+b的例子，站在5分钟级别的角度，这里有三个走势类型的连接，站在30分钟级别的角度，就只有一个走势类型。,The same stretch is three movements at 5-min level and one at 30-min level.
+B,L35:28-2,body,example,,C4;4,例如，5分钟级别上下上三段，意味着在5分钟级别上有2个底背驰、2个顶背驰，按买点买、卖点卖的原则，就有2次的完整操作；,"Three alternating movements carry a divergence at each turn (two bottom, two top)."
+B,L35:76-1,reply,example,,2,这次上来就是两个中枢2858下面一个，2911下面一个，从而形成30分钟级别的上涨，,"Two centers, the second higher, make a 30-min rise."
+B,L35:76-2,reply,example,,4,现在的问题是这个上涨是否延续，还是最后演化成a`+B型。,An open rise either continues or turns into a`+B (absorbed into a larger center).
+B,L36:16,body,claim,,1,因此，站在多义性的角度，根据该结合律，就不难知道，任何一段走势，都可以有很多不同的释义。,By associativity any stretch of movement admits many different readings.
+B,L36:20-1,body,claim,ended,4,更重要的是，在5分钟分解中完成的走势，在30分钟却不一定完成。,A movement completed in the 5-min decomposition need not be completed at 30-min.
+B,L36:20-2,body,example,other,4;C1,例如A+B，A、B都是5分钟的走势类型，那么A+B走势，对于30分钟的分解就是未完成的。根据走势必须完美的原则，未完成的走势必完成，,A+B of two 5-min movements is unfinished at 30-min; by 走势必完美 the unfinished one must complete.
+B,L36:22,body,example,,1;4,这时候，就可以把这些走势按5分钟级别重新分解，然后按中枢的定义重新组合走势，按结合律的方法，把原来的分解变成A`+B`+C`+D`+E`+F`，使得A`、B`、C`、D`、E`都是标准的只是30分钟级别，而最后的F`变成在30分钟意义上未完成的走势，这样进行分析，就会很明晰了。,Regroup so all but the last are standard 30-min movements and the last is unfinished at 30-min.
+B,L36:24-1,body,claim,ended,1;4;C1,任何围绕日线级别的震荡，最终都必然可以按如下方式进行分解：A30-1+A30-2+A30-3+…+A30-m30+a，a是未完成的30分钟走势类型，至少a依然围绕日线中枢继续震荡，那a一定最终会完成30分钟的走势类型。,"Oscillation round a daily center splits into 30-min movements plus an unfinished last one, which will complete."
+B,L36:24-2,body,claim,,1,显然，这里，m30<9，否则就会变成周的中枢了，这样整个的分解就要按日线来，而道理是一样的。,"Fewer than nine such movements, else the center becomes weekly."
+B,L36:92,reply,claim,,2;4,第三买点后能否出现上涨趋势而不是更大级别中枢，如何判断，这才是关键，,After a third buy point the open question is trend versus larger center.
+B,L37:18-1,body,definition,,2,当说a+A+b+B+c中有背驰时，首先要a+A+b+B+c是一个趋势。,Divergence in a+A+b+B+c requires it to be a trend.
+B,L37:18-2,body,definition,,1;2,而一个趋势，就意味着A、B是同级别的中枢，否则，就只能看成是其中较大中枢的一个震荡。,A trend means its centers are of the same level; otherwise it is an oscillation of the larger center.
+B,L37:18-3,body,example,,1;3,例如，如果A的级别比B大，就有a+A+b+B+c=a+A+（娇注：b+B+c），a与（娇注：b+B+c）就是围绕中枢A的一些小级别波动。,"If A is larger than B, b+B+c is regrouped as a small oscillation around A."
+B,L37:20,body,claim,,3;4,其次，c必然是次级别的，也就是说，c至少包含对B的一个第三类买卖点，否则，就可以看成是B中枢的小级别波动，完全可以用盘整背驰来处理。,The last leg c must contain a third-class point of B; otherwise it is still an oscillation of B.
+B,L37:22,body,claim,,2;3,还有，如果a+A+b+B+c是上涨，c一定要创出新高；a+A+b+B+c是下跌，c一定要创出新低。,"In a rise c must make a new high, in a fall a new low."
+B,L37:86,reply,claim,ended,4;C4,而背驰，必须在趋势中，因为背驰意味这一个趋势的结束，而盘整背驰不一定，可能还是同一个走势类型里。,Divergence (in a trend) means the trend ends; consolidation divergence may stay within the same movement.
+B,L37:98,reply,claim,,1;3,结合性里，归到前面括号的在同一式子里就不能归到后面的括号，A+（娇注：B+C）不等于（娇注：A+B）+（娇注：B+C）。,A piece grouped into one movement cannot also belong to the next; no sharing.
+B,L37:134-1,reply,claim,,2;4,没有绝对的规则可以预先区分盘整与趋势的，第三类买点后，必然面对两个选择，就是大级别盘整或一个趋势。,No rule tells consolidation from trend in advance; after a third buy point it is a larger consolidation or a trend.
+B,L37:134-2,reply,advice,,4,对盘整，就是制定好相应的操作策略，把筹码成本降下来，直到出现第三类买卖点为止。,A consolidation lasts until a third-class buy/sell point.
+B,L37:134-3,reply,definition,ended,4,像盘整延伸的问题，根本就无须去预测，只要走出第三类买卖点，自然就结束。,A consolidation's extension ends when a third-class buy/sell point appears.
+B,L38:20-1,body,definition,,1,所谓同级别分解，就是把所有走势按一固定级别的走势类型进行分解。,Same-level decomposition: split all movement into movement types of one fixed level.
+B,L38:20-2,body,claim,,1,根据“缠中说禅走势分解定理”，同级别分解具有唯一性，不存在任何含糊乱分解的可能。,Same-level decomposition is unique.
+B,L38:22,body,advice,,1;2,例如，以30分钟级别为操作标准的，就可用30分钟级别的分解进行操作，对任何图形，都分解成一段段30分钟走势类型的连接，操作中只选择其中的上涨和盘整类型，而避开所有下跌类型。,"Any chart is split into consecutive 30-min movement types, each up, consolidation or down."
+B,L38:24-1,body,claim,,1;4,对于这种同级别分解视角下的操作，永远只针对一个正在完成着的同级别中枢，一旦该中枢完成，就继续关注下一个同级别中枢。,"In same-level decomposition one follows one forming center; once complete, the next."
+B,L38:24-2,body,claim,,3,注意，在这种同级别的分解中，是不需要中枢延伸或扩展的概念的，对30分钟来说，只要5分钟级别的三段上下上或下上下类型有价格区间的重合就构成中枢。,No extension or expansion: any three overlapping sub-level pieces make a center.
+B,L38:24-3,body,definition,,1;2,如果这5分钟次级别延伸出（娇注：延伸成）6段，那么就当成两个30分钟盘整类型的连接，在这种分解中，是允许盘整+盘整情况的。,A center extended to six sub-pieces is read as two consolidations in a row; consolidation+consolidation allowed here.
+B,L38:24-4,body,claim,,1,注意，以前说不允许“盘整+盘整”是在非同级别分解方式下的，这在下面的课中会讲到，所以不要搞混了。,The ban on consolidation+consolidation holds only outside same-level decomposition.
+B,L38:28,body,definition,,1;2,因此，完全合理、不违反任何理论原则的，可以制定出这样的同级别分解规则：在某级别中，不定义中枢延伸，允许该级别上的盘整+盘整连接；与此同时，规定该级别以下的所有级别，都允许中枢延伸，不允许盘整+盘整连接；至于该级别以上级别，根本不考虑，因为所有走势都按该级别给分解了。,"Rule: at the chosen level no center extension and consolidation+consolidation allowed; below it, extension allowed and no consolidation+consolidation."
+B,L38:30,body,claim,,1,按照以上的同级别分解规则，用结合律很容易证明，这种分解下，其分解也是唯一的。,Under that rule the decomposition is unique.
+B,L38:38-1,body,advice,ended,3;4;C4,不妨从一个下跌背驰开始，以一个30分钟级别的分解为例子，按30分钟级别的同级别分解，必然首先出现向上的第一段走势类型，根据其内部结构可以判断其背驰或盘整背驰结束点，先卖出，然后必然有向下的第二段，这里有两种情况：1、不跌破第一段低点，重新买入，2、跌破第一段低点，如果与第一段前的向下段形成盘整背驰，也重新买入，否则继续观望，直到出现新的下跌背驰。,"From a down-divergence, successive same-level movements alternate; each ends at a divergence or consolidation divergence."
+B,L38:38-2,body,advice,,4,这个过程可以不断延续下去，直到下一段向上的30分钟走势类型相对前一段向上的走势类型出现不创新高或者盘整背驰为止，这就结束了向上段的运作。,The up-run ends when an up movement fails to make a new high or shows consolidation divergence against the previous up movement.
+B,L38:66,reply,claim,ended,4;C4,没背驰，就意味着走势类型没结束，还可以继续下去，当然没必要操作了。,No divergence means the movement type has not ended.
+B,L38:114,reply,claim,,4,第三类买卖点，和中枢延伸的结束是一回事情，关于中枢的延伸结束，前面都有严格的数学定义，可参考。,The third-class point is the same as the end of the center's extension.
+B,L38:134,reply,claim,qualified,3;4,两次回抽是指次次级别，一个次级别的走势，当然需要至少三段次次级别的走势，这样当然就有两次回抽，但站在次级别上看，次次级别的第二次回抽才是次级别回抽的完结，那时候次级别才走势完美。,A sub-level movement needs at least three sub-sub pieces; it is complete only after the second pullback.
+B,L38:152,reply,claim,ended,4;C4,背驰、盘整背驰，都是走势分段的依据，所谓第三类买卖对盘整结束的确认，最终也要看其内部结构的背驰、盘整背驰。,Divergence and consolidation divergence are the grounds for cutting movements; the third-class point confirming a consolidation's end also rests on them.
+B,L38:170-1,reply,claim,,1;2,同级别分解，当然都是同级别的中枢。不存在盘整中枢更大的问题。更大就分解成小的，这才叫同级别分解。,In same-level decomposition all centers are of that level; a larger one is split into smaller.
+B,L38:170-2,reply,definition,ended,3,当然不是，必须是前面走势类型的结束点。,"A movement may only start at the end point of the previous movement, not at any high or low."
+B,L39:30,body,example,,1;3,"对5分钟的同级别分解，以最典型的a+A为例子，一般情况下，a并不一定就是5分钟级别的走势类型，但通过结合运算，总能使得a+A中,a是一个5分钟的走势类型，而A，也分解为m段5分钟走势类型，则A=A1+A2+..+Am。","By regrouping, a is one 5-min movement and A splits into m 5-min movements."
+B,L39:32-1,body,example,,1,想考虑a+A是向上的情况，显然，Ai当I为奇数时是向下的，为偶数时是向上的，开始先有A1、A2出现，而且A1不能跌破a的低点，如果A2升破a的高点而A3不跌回a的高点，这样可以把a+ A1+A2+A3当成一个a`，还是5分钟级别的走势类型。,"If A2 breaks a's high and A3 does not return to it, a+A1+A2+A3 is still one 5-min movement."
+B,L39:32-2,body,example,,1,因此，这里可以一般性地考虑A3跌破a的高点情况，这样，A1、A2、A3必然构成30分钟中枢。,"If A3 falls back below a's high, A1-A3 form a 30-min center."
+B,L39:34,body,claim,,1;4,注意，在实际操作中下一个Ai+2是当下产生的，但这不会影响所有前面Ai+1的同级别唯一性分解。,New movements arise in real time but do not change the earlier unique same-level decomposition.
+B,L41:103,reply,claim,,1;2,概念错误，不是三个中枢扩张，三个5分钟中枢如果在同一趋势里，只是一个5分钟级别走势，不存在构成30分钟中枢的可能。,"Three 5-min centers in one trend are one 5-min movement, not a 30-min center."
+B,L41:181-1,reply,definition,,2,还是概念混乱，上涨、下跌都至少有两个以上次级别中枢，是3个次级别走势类型的重合部分构成中枢，而不是3个次级别中枢的重合构成中枢。,Rise and fall have at least two centers; a center is the overlap of three sub-level movements.
+B,L41:181-2,reply,claim,ended,4,构成中枢的次级别走势类型显然都是完成的，而次级别中枢对于次级别走势来说却不一定是完成的。,Sub-level movements making a center are completed; a sub-level center need not be.
+B,L41:257,reply,definition,,3,同级别分解，不允许盘整里的中枢延伸，因此3段次级别就是了，不存在任意的问题。,In same-level decomposition a consolidation has exactly three sub-level pieces.
+B,L42:106,reply,claim,,4,这个问题说过多次，趋势看背驰，盘整看第三类买卖点。,Trend: watch for divergence; consolidation: watch for the third-class point.
+B,L42:112-1,reply,definition,,1;2,一个30分钟的趋势，如果有N个30分钟的不延伸的中枢，根本不存在被分解的问题，只会被30分钟的同级别分解看成一个趋势。,A trend with N non-extended centers stays one trend.
+B,L42:112-2,reply,definition,,1;2,如果其中有一个中枢延伸出6段，那就自然被分解成两个30分钟的盘整，这没什么可难理解的。,"If one center extends to six pieces, the trend splits into two consolidations."
+B,L42:160,reply,definition,,2,那就要扩展成更大的中枢，如果是趋势中的同级别中枢，之间是不会有任何重叠的。,Same-level centers in a trend never overlap; overlapping ones expand into a larger center.
+B,L42:190,reply,definition,ended,4,第三类买卖点。,A consolidation ends with a third-class buy/sell point.
+B,L43:20-1,body,claim,,4;C4,转折必然由背驰导致，但背驰导致的转折并不一定是同一级别的。,"Every turn is caused by divergence, not necessarily of the same level."
+B,L43:20-2,body,claim,,4,在“教你炒股票29：转折的力度与级别”中有“缠中说禅背驰-转折定理：某级别趋势的背驰将导致该趋势最后一个中枢的级别扩展、该级别更大级别的盘整或该级别以上级别的反趋势。”,"Divergence of a trend leads to expansion of its last center, a larger consolidation, or an opposite trend."
+B,L43:20-3,body,claim,ended,4;C4,就是某级别的背驰必然导致该级别原走势类型的终止，进而开始该级别或以上级别的另外一个走势类型。,A divergence of a level terminates the movement type of that level and starts another.
+B,L43:22-1,body,claim,,1;2,由于不允许“上涨+上涨”、“下跌+下跌”的情况，所以，这定理对实际操作就很有意义了。,Rise+rise and fall+fall are not allowed.
+B,L43:22-2,body,claim,,2;4,例如，一个1分钟级别的顶背驰，就意味着必然导致一个至少1分钟级别的盘整或下跌走势类型，这就为背驰以后可能的走势以及级别给出了很明确的划定。,A 1-min top divergence brings at least a 1-min consolidation or fall.
+B,L43:22-3,body,claim,,2,有人经常问，为什么1分钟顶背驰后还涨，那有什么奇怪的，只要有一个1分钟的盘整，那就可以继续涨，这是1分钟顶背驰后可能的情况之一,After a top divergence a consolidation can follow and the price still rise.
+B,L43:30,body,claim,,4,例如，一个30分钟的走势类型，出现一个30分钟级别的背驰，那么这个背驰至少把走势拉向该30分钟走势最后一个中枢，当然就会跌破或升破相应的高点或低点。,A same-level divergence pulls the movement back at least to its last center.
+B,L43:34,body,claim,,4,这第二种情况，必然要先形成一个比1分钟级别要大的中枢，然后向下突破，最终形成回跌到B中的走势。,"With only a smaller-level divergence, a larger center must form first before falling back into B."
+B,L43:40,body,definition,ended,3;4;C4,以上两种情况，对走势的分解也是很有意义的，例如对一个30分钟的走势类型，其完结也同样有相应的两种情况，最普通的一种，例如出现一个30分钟的背驰，从而完成一个30分钟级别走势类型，在这种情况下，对该走势类型的分解就不存在任何含糊的地方，前后两个走势类型，就以该背驰点为分界；至于小级别背驰引发大级别转折的情况，这种情况比较复杂，但分解的原则是一致的，就是：,"A 30-min movement completes at a 30-min divergence, which is the boundary between the two movements; small-to-large case follows another principle."
+B,L43:42,body,definition,,1,缠中说禅走势类型分解原则：一个某级别的走势类型中，不可能出现比该级别更大的中枢，一旦出现，就证明这不是一个某级别的走势类型，而是更大级别走势类型的一部分或几个该级别走势类型的连接。,A movement of a level cannot contain a larger center; if one appears it is part of a larger movement or several movements.
+B,L43:46-1,body,example,ended,4,不妨还是以上面向上30分钟级别的a+A+b+B+c为例子，在c中出现一个1分钟级别背驰，不妨假设后面演化出一个30分钟中枢C，如果C和B没有任何重叠，那就意味着原来的a+A+b+B+c并不是一个完成了的30分钟走势类型，该走势类型将延伸为a+A+b+B+c+C，相应的分解要等到该走势类型完成了才可以进行；,"If the next center C does not overlap B, a+A+b+B+c had not completed; it extends to include C."
+B,L43:46-2,body,example,,1;3;4,如果C和B有重合，那么a+A+b+B+c+C=a+A+b+（娇注：B+c+C），其中（娇注：B+c+C）必然演化成(注：纯中枢分解）一个日线中枢，那么a+A+b+B+c只是一个日线级别走势类型的一部分，如果一定要按30分钟级别来进行同级别分解，那么该分解点就是那1分钟的背驰点，a+A+b+B+c+C=（娇注：a+A+b+B+c）+C。,"If C overlaps B, at same-level the cut is at the small-level divergence point; otherwise it belongs to a daily movement."
+B,L43:118,reply,advice,,4,这程序很清楚，一般都按盘整背驰来，但有一种特殊情况是不出现盘整背驰的，就是小级别变大级别的情况，这种情况，如果不破前期高点，那只是一个新中枢，所以当然持有，如果破了，那就一定要走，除非出现强力不背驰创新高的情况。,"Without consolidation divergence (small-to-large), not breaking the prior high means a new center, so hold."
+B,L43:166,reply,claim,,3,概念混乱，a\c也可以不存在，那不就只需要6段了，那还谈什么标准？标准就是都存在的那种。,In a trend a and c may be absent; the standard trend has all parts.
+B,L43:172,reply,claim,ended,4,C当然不一定是完成的。,The movement after the cut point is not necessarily completed.
+B,L44:42,body,advice,,4,那么，对于一个30分钟的走势类型，一个小于30分钟级别的顶背驰，必然首先至少要导致一个5分钟级别的向下走势，如果这个向下走势并没有回到构成最后一个30分钟中枢的第三类买点那个5分钟向下走势类型的高点，那么这个向下走势就不必要理睬，因为走势在可接受的范围内。,A smaller top divergence in a 30-min movement brings at least a 5-min down movement; watch whether it reaches the third-buy pullback high.
+B,L45:18,body,claim,ended,3;4;C1,假设你是按30分钟级别操作的，那么，在一个30分钟的买点买入后，就进入一个持股的操作中，根据本ID的理论，你很明确地知道，一个30分钟的卖点必然在前面等着，这卖点宣告从那30分钟买点开始的走势类型的结束。,A 30-min movement starts at a buy point and its end is announced by the next sell point of that level.
+B,L45:22,body,claim,,3;4,买卖点的生长过程，就是一个具体的走势类型的生灭过程。,Growth of buy/sell points is the birth and death of a movement type.
+B,L45:24-1,body,definition,qualified,4;C2,一个30分钟的走势类型，最低标准，就要形成一个30分钟的中枢，一旦这中枢形成，该走势类型随时结束都是符合理论的。,A movement needs at least one center of its level; once it has one it may end at any time.
+B,L45:24-2,body,claim,ended,4,这样，最弱的走势类型(注：上涨调整反之最强），就是该中枢一完成就结束。,The weakest movement ends as soon as its center completes.
+B,L45:26-1,body,example,ended,3;4,在该例子里，就是从a点开始，三段重叠的5分钟走势类型结束后，该30分钟走势类型就结束了。,"Weakest case: from a, after three overlapping 5-min movements the 30-min movement ends."
+B,L45:26-2,body,example,,3,用A1、A2、A3来依次代表这三段5分钟走势类型，显然，从a开始的这30分钟走势类型就可以用A1+A2+A3表示。,That movement is A1+A2+A3.
+B,L45:26-3,body,claim,,4,答案是否定的，不仅不可能事先知道是否真的要出现这种最弱的走势类型，而且走势类型的任何可能性都不可能被事先确认，这说明什么？,No possibility of a movement type can be confirmed in advance.
+B,L45:28,body,claim,,2,一切虽然不可以预测，但一切走势类型的可能结构与类型，却是可以分类的，每一类之间都有着明确的界限，因此，你唯一需要的，就是观察市场当下的走势，让市场去选择可能的结构与类型，然后根据市场的选择来选择。,Possible structures and types are classifiable with sharp boundaries; observe which the market picks.
+B,L45:32,body,claim,qualified,4,当第一个中枢形成后，走势类型可以随时结束，后面的分类比较复杂，今天时间太紧，写不完，在下堂课中将详细论述。,After the first center forms the movement may end at any time.
+B,L45:36,body,claim,,2;4,二、买卖点本质上是走势类型的生长状况与分类决定的，反过来，某些买卖点的出现，又使得走势类型的生长状况分类有一个明确的界定。,"Buy/sell points are fixed by movement growth and type, and some of them settle the type."
+B,L46:25,body,example,,2,两个中枢，显然不能有重叠的地方，否则就会转化成上面的情形。,"(Daily-bar analogue) two centers must not overlap, else it is the one-center case."
+B,L47:27-1,body,claim,qualified,4,而第三类卖点后面，至少都会出现一个次级别的跌势，也就是一个1分钟以下级别的向下走势是必须完美的。,After a third sell point at least one sub-level down movement must complete.
+B,L47:27-2,body,example,qualified,4,所以，站在纯理论推理的角度，可以100%确定地安排后面可能的回补，也就是，从11点08开始的向下走势至少要出现走势的完美。,The down movement from 11:08 must at least reach completion.
+B,L47:33,body,claim,,2;4,而且，你可以很明确地知道，在跌破1030到1330的中枢后，首先会有一个小的第三类卖点，小的第三类卖点后，有两种演化的可能，一是变成一个大一点级别的盘整（娇注：新类型和前走势盘背扩展），一个是形成下跌，至少再有两段向下,"After a small third sell point: a larger consolidation, or a fall with at least two more legs down."
+B,L48:61-1,reply,claim,,4,"在该级别不背驰，就面临两种选择：一、形成新中枢(娇：1,3买后新中枢 2，直接新中枢）。二、小级别转大级别","Without divergence at the level: a new center, or small-to-large."
+B,L48:61-2,reply,advice,,2;4,5分钟背驰，正常情况下只引发对5分钟走势类型的修正，一旦该修正的第一中枢级别大于5分钟，那就要先出来，因为这里至少要形成30分钟的盘整，这也是为什么需要第二类卖点的原因。,"A 5-min divergence normally corrects only the 5-min movement; if the correction's first center is larger, a 30-min consolidation follows."
+B,L48:109,reply,definition,qualified,4,对于趋势，有两个中枢后就可以随时结束，这是最基本的概念。,A trend may end at any time once it has two centers.
+B,L49:42,body,advice,,2;4,当然，还有更干脆的办法，就是不参与这种走势，因为此后只能是形成一个新的下跌中枢或者演化成一个更大级别的中枢，那完全可以等待这些完成后，再根据那时的走势来决定介入时机。,After a third sell point only a new down center or a larger center can follow.
+B,L49:48,body,claim,,2,前者，最坏的情况就是出现更大级别的中枢，这可以用其后走势是否出现盘整背驰来决定是否卖出，一旦不出现这种情况，就意味着一个向上走势去形成新中枢的过程，这种过程当然是最能获利的。,"After a third buy point: a larger center at worst, otherwise an up move forming a new center."
+B,L49:56-1,body,advice,ended,4;C4,那么，如果这个中枢完成的向上移动出现背驰，就要把所有筹码抛出，因为这个级别的走势类型完成，要等待下一个买点了。,A divergence in the move up from the completed center means the movement type of the level is complete.
+B,L49:56-2,body,claim,,2,如果不背驰，就意味着有一个新中枢的形成，注意，小级别转大级别其实并不复杂，一样可以看成一个新中枢，只是该中枢有可能和前面的重合，而趋势中是不可能出现的。,"No divergence means a new center; under small-to-large it may overlap the previous one, which cannot happen in a trend."
+B,L51:234,reply,claim,ended,1;2,B当然要出现第三类买点，否则B就没结束，都是围绕B的震荡，用盘整背驰就足以。,"Without a third buy point of B, B has not ended and it is still oscillation around B, not trend divergence."
+B,L51:236,reply,claim,ended,4,这里说的走势类型，都必须是完成的。,The movement types used here must be completed ones.
+B,L52:28-1,body,claim,,2,那么，市场的基本形态是什么，最基础的，就是反复说的以中枢、级别为基础的趋势与盘整。,"The basic forms of the market are trend and consolidation, built on center and level."
+B,L52:28-2,body,claim,,2;4,因为这个退出是在一个绝对的预测基础上的，就是后面必然是一个30分钟级别下跌或扩展成30分钟级别以上的盘整，这就是最有用、最绝对的预测，这才是真正的预测，这是被本ID的理论绝对保证的，或者说这是被市场参与者的贪嗔痴疑慢所绝对保证的。,After a 30-min top divergence what follows must be a 30-min fall or a consolidation expanded above 30-min.
+B,L52:282,reply,definition,,3,通过结合律，都可以把归到你说的这种标准形式上，也就是连接点都是高、低点。,By associativity movements can be put in standard form whose joints are highs and lows.
+B,L53:20,body,claim,ended,3,所以，这个原则是必须明确的，例如你决定用30分钟来操作、观察时，其实就已经先假定把所有完成的5分钟走势都看成线段了。,"At 30-min, completed 5-min movements are treated as segments without inner structure."
+B,L53:26,body,claim,,3,注意，a+B+c中，a和c的盘整背驰，其实都可以看成是B的中枢震荡，虽然a存在时，B还没出现，但也不妨这样看。,"In a+B+c, a and c can be viewed as oscillations of B even though B did not exist when a ran."
+B,L54:51,body,example,,4,d4g4是盘整背驰后的正常反弹，针对上面第一种分解，这只是第三类卖点后向一个新的同级中枢移动或形成更高级别中枢的一个中间状态，g4d5这段也是；针对第二种分解，由于g4=d2，所以d4g4是（娇注：d2g2+g2d3+d3g3）的中枢震荡，d5g5这段也是。,"After a third sell point, a rebound is an intermediate state toward a new same-level center or a higher one."
+B,L54:93,body,example,,2,从1115到1412，就是第三段，从而构成一个大的5分钟中枢，第三段是一个典型的趋势，二个中枢，最后一段在1分钟图上标准的1分钟以下级别背驰,The third piece of a 5-min center is itself a trend with two centers ending in divergence.
+B,L54:169,reply,claim,,2;4,这问题不能搞混了，趋势是形成中的，刚背驰回来，归根结底都是造成中枢震荡，震荡出第三类买卖点才有趋势的可能。,"Trend is in formation; after a divergence comes center oscillation, and only a third-class point makes trend possible."
+B,L56:58,body,example,,1,昨天走势其实就这么简单，就是5个1分钟以下走势类型的组合。,The day is five sub-1-min movement types in a row.
+B,L56:70,body,claim,,4;C4,这个例子说明，一个大的盘整背驰段的内部结构，完全可以不必有该级别的背驰，完全可以小级别转大级别,A consolidation-divergence leg need not contain a divergence of its level; small-to-large suffices.
+B,L56:104,body,claim,,2;4,后面的反弹，如本ID所指出的，第三卖点后不趋势就构成更大中枢，所以现在原来的1分钟中枢已经扩张到5分钟中枢。,"After a third sell point, without a trend a larger center forms."
+B,L57:28,body,definition,,3,对着图，首先要确定最小分析级别，也就是说，这级别以下的都可以看成是线段，而站在最小分析级别的角度，每一线段就是其次级别走势类型，三个线段重合部分就构成最小分析级别的中枢。,At the smallest analysis level each segment counts as a sub-level movement; three overlapping segments form a center.
+B,L57:30,body,claim,,2;C2,因为这都不是1分钟的走势类型，里面没有1分钟的中枢，所以都是1分钟以下级别的，,A stretch without a 1-min center is not a 1-min movement type.
+B,L57:42,body,example,,1,当行情走到6点时，34、45、56这三段，就可以看成是一个1分钟中枢了，当然，这种分法和原来[4087，4122]中枢的分解不同，但站在多义性的角度，这是绝对符合结合律的，当然是一个分解的方法。,A different grouping of segments into a center is allowed by associativity.
+B,L59:41,body,claim,ended,4;C4,一般来说，线段的结束与大级别的走势段是一样的，在趋势中用背驰来确认，其他情况用盘整背驰来确认，如果有突发性事件，就要看第二类的买卖点，其道理是一样的，只是所用到的级别特别小而已。,"Ends of movements are confirmed by divergence in a trend, by consolidation divergence otherwise, and by the second-class point after shocks."
+B,L59:51-1,body,example,,2;C2,例如，1-19，就构成一个5分钟的走势类型，而这走势，最终确认并没有形成两个5分钟的中枢，所以只能算是一个盘整。,A 5-min movement finally having only one 5-min center counts as consolidation.
+B,L59:51-2,body,example,ended,3;4,而从19开始到45，由于41低于32，所以这走势至少有一个5分钟的中枢，但这新的5分钟走势类型并没有最终完成。,The next movement starts at 19 where the previous ended; it has at least one center but has not completed.
+B,L59:53-1,body,example,ended,4,但无论如何分解，19-45至少是一个未完成5分钟走势类型的结论不变。,Under any decomposition 19-45 is at least an unfinished 5-min movement.
+B,L59:53-2,body,example,,2;4,因此，如果41开始的上升最终形成5分钟中枢后不与22-31这5分钟中枢重叠，那么这19开始的走势类型就是5分钟的上涨趋势了。,"If a new 5-min center forms above without overlap, the movement from 19 is a 5-min up trend."
+B,L59:71,body,claim,ended,4;C4,其实这问题很简单，从低位上来的筹码，当发现单边走势结束，进入较大级别震荡时候，其标志就是出现顶背驰或盘整背驰，这就要求减磅，然后等震荡下来，出现底背驰或盘整背驰再回补，这样差价才出来，成本才下降。,"A one-way movement ends, entering larger oscillation, marked by top divergence or consolidation divergence."
+B,L60:46,body,claim,,4,但这里的未完成，是站在人观察的级别上说的，因为所谓的走势，首先是你观察的走势，没有离开你观察的走势。,Unfinished is said relative to the observer's level.
+B,L60:48,body,advice,,4;C4,因此，在该图中，如果你是按30分钟级别操作的，46-47的波动就可以不管的，从3404开始的反弹，一个标准的5分钟级别的上涨，因此你的持有就至少一直等待这5分钟级别的上涨出现背驰或突发破坏为止。,A 5-min rise is held until divergence or a sudden break.
+B,L60:54,body,example,,4,如果46不再被触及，那就是超强走势，意味着3404点开始的5分钟上涨走势依然延续。,The 5-min rise continues as long as the previous center's top is not touched again.
+B,L61:40,body,claim,,2;4,按照本ID的理论，其后无非只有两种情况，中枢级别扩展或者走出新的中枢上移。,After a third buy point: center expansion or a new higher center.
+B,L63:23,body,definition,,2,有了线段，就可以定义1分钟的中枢，然后就是1分钟的走势类型，然后按照递归的方法，可以逐步定义5分钟、30分钟、日、周、月、季度、年的中枢和走势类型。,"Segments give 1-min centers, then 1-min movement types, then higher ones recursively."
+B,L63:25,body,claim,ended,4,而有了5、30、日等图，就把相应已经完成的走势类型记号上，实际上，在1分钟图上需要记住的，只是最近一个未完成的1分钟走势类型。,Only the latest 1-min movement is unfinished; earlier ones are completed.
+B,L64:417,reply,claim,ended,4,如果还是比原中枢级别小，那就意味着原来的趋势并没有结束，还是原来中枢的中枢震荡。,A new center smaller than the last center means the trend has not ended; still oscillation of that center.
+B,L64:447,reply,definition,,2,线段构成1分钟中枢，然后这就是原料，再按定义构筑更大级别的中枢和走势类型，后面这些和线段无关。,Segments build the 1-min center; larger centers and movements are built from it by definition.
+B,L65:107,body,claim,,2;C2,还有，根据最严格的定义，对背驰等概念，一定要存在最低级别的中枢后，才有最低级别的走势类型，才会有背驰等概念的存在，,Only once a lowest-level center exists is there a lowest-level movement type.
+B,L65:187,body,claim,,3,严格意义上说，把线段当成最小级别走势类型的次级别是不对的，当然，在不严格的意义上，可以类似地这样认为，但两者是有本质区别的。,"Strictly, a segment is not the sub-level of the smallest movement type, only loosely."
+B,L65:189,body,claim,,2,而分型、笔、线段，并没有违反中枢的递归意义，只是用一种方法来确认具有操作意义的最小级别中枢与走势类型，其后的一切，依然按照递归的定义来。,"Fractal, stroke, segment fix the smallest operable center and movement; the rest is recursive."
+B,L67:172,reply,claim,ended,4,例如，某中枢震荡的结束就是形成该中枢的第三类买卖点，这在课程里说过N次了，所以还是请先把课程研究一下。,Asked how a movement is known to have completed: the end of a center's oscillation is its third-class point.
+B,L69:37,body,claim,other,C1,例如，第二个绿箭头走出来后，这图形未完成的性质就是百分百确定了，但所有图形必然完成，走势必完美。,All figures must complete; movement must be complete.
+B,L69:39,body,claim,other,C1,其实，本ID的理论的关键不是什么中枢、走势类型，而是走势必完美，这才是本ID理论的核心。,走势必完美 is the core of the theory.
+B,L69:203-1,body,example,ended,1;3;4,1-14是一个1分钟的上涨走势，从14-27，是一个5分钟的中枢，27-32，是对该5分钟中枢的离开，该离开与回抽依然没有完成，就看明后两天的发展。,"A 1-min rise, then a 5-min center, then a leaving that has not completed."
+B,L69:203-2,body,example,,4,如果能形成第三类买点，那么其后就看是否形成背驰性走势，否则，就要在14-27的区间形成30分钟的中枢了。,"If a third buy point forms, watch for divergence; otherwise a 30-min center forms."
+B,L70:28,body,claim,,2;4,1：向上出现第三类买点，走出1分钟向上走势类型，然后构成新的5分钟中枢；,"After a 5-min center: third buy point, a 1-min up movement, then a new 5-min center."
+B,L70:32,body,claim,,2;4,2、向下出现第三类卖点，走出1分钟线向下走势类型，构成新的5分钟中枢。,"Or a third sell point, a 1-min down movement, a new 5-min center."
+B,L70:36,body,example,ended,4,因为17-38构成完美的1分钟上涨走势，目前，围绕这1分钟上涨走势的最后一个1分钟中枢32-35，正扩展出新的5分钟中枢的雏形。,17-38 is a completed 1-min rise; around its last center a new 5-min center is forming.
+B,L72:69,body,definition,,3,分型-笔-线段-最小级别中枢-各级别中枢、走势类型,"Construction chain: fractal, stroke, segment, smallest center, centers and movement types of each level."
+B,L72:75,body,claim,,2,例如，最开始时，说上涨、盘整，都是用高、低点之类的东西，因为当时没说中枢，所以不可能严格定义，后来说了中枢，就可以给出严格定义。,Early high/low definitions of rise and consolidation were loose; strict ones come with the center.
+B,L73:21,body,definition,,2,显然，站在走势类型同级别的角度，中枢上移就是意味着该级别的上涨走势，而中枢震荡，有可能是该级别的盘整，或者是该级别上涨中的新中枢形成后的延续过程。,Center moving up = rise of that level; center oscillation = consolidation or the continuation of a rise after a new center.
+B,L73:103-1,body,claim,,2;4,然后，后面唯一的两种可能，更大级别中枢，与继续中枢上移直到出现新的1分钟中枢。,"After a third buy point: a larger center, or the center moves up until a new 1-min center."
+B,L73:103-2,body,example,ended,3;4,因此，从短线看，从49开始的1分钟上涨走势什么时候结束，就是短线唯一的主题。,The 1-min rise from 49 is open; when it ends is the question.
+B,L76:68,body,example,,2;4,从纯技术的角度，下图中，62-71的5分钟中枢突破后，71-80是一个标准的1分钟上涨，也就是次级别的离开，而80-83是一个标准的1分钟盘整回拉，也就是说83是教科书式的62-71的5分钟第三类买点，其后的走势无非两种：形成更大级别震荡，或者是5分钟中枢上移的延续。,"After a 5-min third buy point: larger oscillation, or continued upward move of 5-min centers."
+B,L76:72,body,example,,2,现在，最坏的情况就是形成一个30分钟的中枢，最好的就是继续5分钟的上涨，直到形成新的5分钟中枢。,Worst: a 30-min center; best: the 5-min rise continues to a new 5-min center.
+B,L77:35,body,claim,,4,而一旦缺口回补后不再新高、新低，那么就意味着原来的趋势发生逆转，这是衰竭性缺口的特征，,A filled gap without new extreme means the trend reverses.
+B,L78:72,body,definition,,3,经过标准化处理后，所有向上线段都是以最低点开始最高点结束，向下线段都是以最高点开始最低点结束，这样，所以线段的连接，就形成一条延续不断、首尾相连的折线，这样，复杂的图形，就会十分地标准化，也为后面的中枢、走势类型等分析提供了最标准且基础的部件。,"Standardised segments, joined end to end, are the basic parts for centers and movement types."
+B,L79:49,body,advice,,4;C4,4、如果股票没出现3的情况，那一定是进入新一轮该级别的中枢上移中，一定要持有到该上移的走势(注:5分3买对应5分趋背）出现背驰后至少卖掉一半,The upward move of centers is held until it shows divergence.
+B,L80:126,body,example,,2;4,不行，就构成这5分钟中枢的第三类卖点，后面至少要扩展成为30分钟中枢，最恶劣的，就是一个5分钟级别的下跌。,"A third sell point leads at least to a 30-min center, at worst a 5-min fall."
+B,L80:178,body,example,,4,这意味着，后来，突破该中枢继续上行，突破5265点，第三类卖点不成立，76-85开始的中枢震荡依旧。,The third sell point failed; the center oscillation continues.
+B,L80:182,body,example,ended,3;4,显然，目前这个93开始的1分钟走势并没有结束，96-99是第一个中枢如果是盘整走势，那么99开始的向上就要和93-96的形成盘整背驰，如果不形成，这走势就强了，理论上大盘完全可以再创新高。,The 1-min movement from 93 has not ended; whether consolidation divergence forms decides.
+B,L80:242,body,example,,2;C2,也就是93开始的回抽，是一个标准的线段类上涨，连1分钟中枢还没构成。,A segment-type rise without a 1-min center yet.
+B,L80:288,body,claim,ended,4,从中可以看出，一个线段上涨如何演化出一个1分钟走势类型，后面，继续看这走势类型如何生长，到最终的完成。,A segment rise grows into a 1-min movement type which grows to its completion.
+B,L80:466,reply,example,,1;2,当然是5分钟走势，看成是5分钟的中枢震荡。,"Two non-overlapping 1-min centers, the second extended to nine pieces: treat as 5-min center oscillation, not an unfinished 1-min trend."
+B,L81:91,body,claim,,C3;2,如果你是按30分钟操作的，什么顶呀底呀，只要按照节奏来，绝对不参与30分钟级别的下跌，那么这世界在你眼里，就只有三种活动，30分钟级别的上涨、盘整、下跌，世纪大顶、火里刀上也一样可以逍遥游，其他级别的操作也是一样的。,"At a chosen level there are only three activities: rise, consolidation, fall."
+B,L81:95,body,example,ended,4,注意，目前这个离开原来5分钟中枢的走势并没有完成，所以还谈不上回抽,"The movement leaving the 5-min center is not complete, so no pullback yet."
+B,L82:96,body,example,,4,现在的走势十分简单，一个1分钟的走势正离开前面那5分钟中枢，这1分钟走势什么时候能完成，就看后面的走势了，而完成以后的回拉才是最重要的，是否能形成第三类卖点，这才是最近走势的关键，,"A 1-min movement leaving the 5-min center; when it completes, the pullback decides the third sell point."
+B,L83:69,body,example,ended,4,例如下图中，132的第三类卖点后，到137的1分钟完成，走势极端标准完美。,After the third sell point the 1-min movement completes at 137.
+B,L83:75,body,example,ended,2;4,节后的走势，十分清楚，就是首先要完成这个1分钟的离开，从目前的情况看，这1分钟的离开走势是首先是线段的类上涨的可能性太大了，除非有特别的大消息，当线段类上涨结束后，必然形成1分钟中枢，该中枢后，1分钟的走势无论是盘整还是上涨，等1分钟走势完成后，关键是看反抽能否形成前面5分钟中枢的第三类买点了，如果形成，大盘将继续攻击上行，否则就继续向30分钟中枢的震荡陷进去。,"After a segment rise a 1-min center forms; when the 1-min movement completes, the pullback decides."
+B,L84:47,body,claim,,4;C4,这走势，可能不断地中枢上移，但这走势的结束，是可以精确地判断的，其判断的标准，就是背弛，整个社会大结构的背弛。,(Analogy) a movement may move centers up repeatedly but its end is judged by divergence.
+B,L84:71,body,claim,,4,一个最低级别不到的走势类型，可以生长100年不长成更高级别的，级别与时间，本质上没有太大的关系。,A movement can grow for a hundred years without becoming higher level; level is not time.
+B,L84:117,body,example,,4,因为任何跌破3100点的走势都将导致2年多以来的中枢上移趋势被破坏。,Falling below a level breaks the trend of rising centers.
+B,L87:79,body,example,ended,4,195以后，针对这个调整来说，任何的卖出，都是太晚了，这意味着随时面临下跌走势的结束。,After 195 the fall may end at any time.
+B,L88:28-1,body,claim,,3,但这一点是一个中阴阶段与新的走势类型确立阶段的分界点，195出来以后，新的走势类型最开始的形态就确立了，也就是至少是一个线段的类下跌走势。,The third sell point marks where the new movement type is established.
+B,L88:28-2,body,example,,3,这时候，分析的重心，就可以移到191开始的新走势类型上了。,"The new movement begins at 191, before the confirming point 195."
+B,L88:32,body,example,ended,4,当191后面的走势演化出的1分钟走势结束后，这1分钟级别的记号才再增加一个,A new 1-min mark is added only when the 1-min movement after 191 ends.
+B,L88:50-1,body,claim,,2,中阴阶段，无一例外，都是表现为不同级别的盘整（娇注：注意，这是只从截取这一阶段的形态说，并不是说新的走势类型一定是盘整）。,The intermediate stage always appears as a consolidation of some level.
+B,L88:50-2,body,claim,,3,也就是围绕前一走势的某一部分所构成的中枢震荡，即使是所谓的V型反转，也一样，只是震荡的区域回得更深而已。,It is a center oscillation around a part of the previous movement.
+B,L88:54,body,claim,,1;2,注意，中阴阶段结束后，不一定就是真正的反转，也可以是继续延续前一走势类型的方向，例如上涨+盘整+上涨，这样的结构是完全合理的。,Rise+consolidation+rise is allowed.
+B,L88:56,body,claim,,1;2,但，上涨+盘整+下跌，上涨+下跌等等，同样是可能的选择。,Rise+consolidation+fall and rise+fall are allowed.
+B,L88:168,body,example,,2;4,注意，这个1分钟下跌，搞出来了三个中枢，然后在今天一个完美的底背驰。,A 1-min fall with three centers ends in bottom divergence.
+B,L89:25,body,claim,,2,大概很多人都想，上次说的中阴阶段也没什么特别的，其实也是一个盘整，和其他的盘整也没什么不同。如果有这种想法，就有大问题了。,The intermediate stage is not just another consolidation.
+B,L89:29,body,claim,,C3,例如，有人都知道，市场不是上就是下或者就是盘整，这本质上是废话。,"The market is up, down or consolidating; a truism that is an axiom."
+B,L89:59,body,claim,,2,一般性的，我们可以以5分钟中枢后就出现第三类买卖点为例子，那么，这个1分钟的走势，就演化为5分钟的走势类型了，至于是只有一个中枢的盘整，还是二个中枢的趋势，那用背驰的力度判断就可以把握，这也是幼儿园问题。,After a third-class point the 1-min movement becomes a 5-min type; one center or two is judged by divergence strength.
+B,L89:65-1,body,definition,,2,这里，必须再次说明，本ID理论的盘整和一般所说的区间震荡盘整的概念不是一回事，指数从10000点跌到0也可以是一个盘整，只要中间只有一个中枢。,Consolidation is not range trading; a fall from 10000 to 0 is consolidation if it has only one center.
+B,L89:65-2,body,definition,,2,中枢如果是苹果，那么盘整就是只有一个苹果的苹果树，而趋势就是可以有两个以上直到无穷个苹果的苹果树。,Consolidation = tree with one apple (center); trend = tree with two or more.
+B,L91:50,body,example,ended,4,如果用更精细一点的分析，就是5209点下来的这个1分钟下跌走势究竟在什么位置结束，如果在4778点上结束，那么最坏的情况还不至于马上发生，也就是说，大盘的反抽最坏也能走成类似三角形之类的收敛形式，否则，这1分钟下跌，将是一轮大级别下跌的第一段，后面至少要等这个级别的下跌结束，才有中线站稳的可能。,Where the 1-min fall ends decides whether it is the first leg of a larger fall.
+B,L91:252,body,claim,,4;C4,站在1分钟走势类型的角度，这里不存在背驰的问题，顶背驰必须发生在中枢第三类买点之后，连第三类买点都没出现，哪里会有背驰？,Top divergence occurs only after a third buy point of the center.
+B,L91:258,body,advice,ended,4,注意，纯理论上说，一般第二个中枢以后的第三类买点都没有介入价值，你只要持有等到整个走势类型完成就可以,Hold until the whole movement type completes.
+B,L91:264-1,body,claim,,2,即使是在这里震荡出5分钟甚至30分钟中枢，最终只要出现第三类买点，就可以延伸出5分钟或30分钟的上涨类型，这在中线上更牛。,Any center followed by a third buy point can extend into a rise of that level.
+B,L91:264-2,body,claim,,2,站在中枢角度，第一个5分钟中枢太高，反而不一定是好事，因为，一旦不能构成第二个，就只能是盘整走势，这样，反而后面回杀的力量更大。,Without a second center it can only be a consolidation.
+B,L92:76,body,example,,2;4,下面的问题，很简单，就是这5分钟的走势类型究竟是一个上涨还是盘整，如果是上涨，这是第一个中枢。,"Whether the 5-min movement is rise or consolidation is open; if rise, this is its first center."
+B,L96:201,body,example,qualified,4,这些图形后一般就是制造第二类卖点，然后后面的就是走势必须完美，再杀一波下来,After the second sell point the movement must complete with another leg down.
+B,L98:106-1,body,example,ended,3,一、下面最大的机会，就是6124点下来30分钟走势类型结束后的向上30分钟走势类型，这机会在酝酿中，也就是在中阴阶段。,"After the 30-min movement from 6124 ends, a 30-min up movement follows."
+B,L98:106-2,body,example,,2,但那30分钟的向上类型，最坏的情况，就是一个盘整，并不一定走出上涨类型，这是必须明确的。,"The next up movement may be a consolidation, not necessarily a rise."
+B,L99:33,body,example,,1;3,也就是说，a+b+c+d+e+f= a+b+c+（娇注：d+e+f），a+b+c+d+e是一个线段类上涨，c+d+e的重合部分构成最后的一个类中枢，f是类背驰后的回调，这时候，就可以马上构成一个1分钟的中枢，然后后面直接继续上涨，构成1分钟的上涨是完全合理的。,A segment-type rise can be split so its last quasi-center joins the next 1-min center.
+B,L99:37,body,definition,,1;3,换言之，划分的原则很明确，就是必须保证中枢的确立，在这前提下，可以根据结合律，使得连接中枢的走势保持最完美的形态。,"Division must first secure the centers; within that, associativity shapes the linking movements."
+B,L99:41-1,body,claim,ended,4,由此可见，因为划分中的这种情况，我们就很明确地知道，走势的最大特点就是，连接中枢的走势级别一定小于中枢，换言之，一个走势级别完成后必然面临至少大一级别的中枢震荡。,Movements linking centers are smaller than the centers; a completed movement is followed by at least a one-level-higher center oscillation.
+B,L99:41-2,body,claim,ended,4,例如，一个5分钟的上涨结束后，必然至少要有一个30分钟的中枢震荡，这就是任何走势的必然结论，没有任何走势可以逃脱。,After a 5-min rise ends there must be at least a 30-min center oscillation.
+B,L99:43,body,claim,,3;4,首先，任何一个后续的更大级别中枢震荡，必然至少要落在前一走势类型的最后一个中枢范围里，这是一个必然结论。,The following larger oscillation must reach at least into the last center of the previous movement.
+B,L99:59,body,example,,2,从4431点的回升，目前已经至少是1分钟走势类型的，第一个中枢在4575点上下，后面就看能不能在其上形成新的中枢，如果行，就继续强势。,A 1-min movement with its first center; whether a new center forms above decides.
+B,L99:169,body,claim,,3;4,评论：由于上次4195点对应的是一个30分钟中枢的盘整背驰，从纯技术的角度，这也可以构成底部，因为a+A+b+B+c里，c并不一定要存在的，可以直接从B就向上反转，这就对应着盘整背驰点的情况。,In a+A+b+B+c the last leg c need not exist; it can reverse straight from B (consolidation divergence).
+B,L100:109,body,example,,2,无论哪种情况，都对应一个1分钟的走势类型，现在唯一需要市场去确认的，是这类型是盘整还是上涨。,Either way a 1-min movement; only its type is open.
+B,L101:54,body,definition,other,C1;C3;1,所谓走势必完美，就是本ID所给出的分型、笔、线段、不同级别走势类型所对应的递归函数，能将行情的任何走势唯一地分解。,走势必完美 means the recursive functions decompose any market movement uniquely.
+B,L101:58,body,claim,other,C1;C3;1,本ID理论最牛的地方，就是把仿佛毫无头绪的股票走势，给出了唯一分解定理，也就是走势必完美,走势必完美 is the unique decomposition theorem.
+B,L102:28,body,claim,other,C1;C3;2,而由于走势必完美，所以走势就是可以完全分类的，而所有的分类，都有明确的界限，这样，任何的走势都成为可控的。,"Because movement must complete, movement can be completely classified with clear boundaries."
+B,L102:232,body,example,,4,由于这次下跌只是1分钟级别的，对于原来的30分钟震荡并不能制造真正的破坏，所以，站在6124点下来的30分钟下跌角度，真正的背驰并没有出现。,A 1-min fall cannot break the 30-min oscillation; the 30-min fall's divergence has not appeared.
+B,L102:312-1,body,example,,2;4,技术上，现在在4000点下又搞出一个1分钟中枢，也就是这次1分钟的下跌已经有3个中枢了，一般来说，这意味着短线的反弹随时出现,A 1-min fall with three centers; a rebound can come at any time.
+B,L102:312-2,body,claim,ended,4;C4,至于这个1分钟下跌结束制造的反弹是背驰还是盘整背驰产生的，本质上没多大差别。,The fall's end may come from divergence or consolidation divergence; no essential difference.
+B,L106:128,body,example,,2;4,2762点下的三角反弹构成2924点下来的第一个中枢，然后是新一段的下跌，那么，后面的演化无非两种：两段力度对比（娇注：30或60分钟），后一段强于前一段，则还需要一个中枢后的下跌背驰才有机会完成2924点开始的下跌；反之，则2924点下来只是盘整走势，只需要一个中枢，其后将快速回到2679点之上。,"Type of the fall from 2924 is decided by comparing the two legs' strength: a trend needing another center, or a consolidation with one."
+B,L106:130,body,example,,4,大的角度，目前7月3日开始的中枢震荡暂时还没出现第三类卖点，依然可以看成是该中枢震荡的延续，除非2924点开始的向下次级别走势类型完成后，其后的次级别反弹不能重回该中枢，才能确认中枢的彻底破坏。,The center oscillation continues until a third sell point.
+B,L106:132,body,example,ended,3,因此，综上所述，目前最大的短线机会，就是2924点下来的走势类型结束点构成的买点，其后至少有一个2924点下来同一级别的反弹。,The end point of the movement from 2924 is a buy point followed by a rebound of the same level.
+B,L106:178,body,definition,,2;3,这等于标准的下跌走势a+A+b+B+c中的c不出现，读过课程的都知道，只要有A和B，a、c不出现不改变下跌的性质，趋势与盘整在于中枢数量，这是最基本的常识。,"With A and B present, absent a or c do not change a fall; trend vs consolidation is the number of centers."

@@ -1,0 +1,39 @@
+{
+  "python": "3.11.16",
+  "runtime": {
+    "yaml": "6.0.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "pymupdf": "2.2",
+    "pypandoc": "1.17",
+    "typst": "0.15.2",
+    "pandoc": "3.9"
+  },
+  "skills": [
+    "tech-writing",
+    "tech-math-writing",
+    "tech-figures",
+    "deep-reader",
+    "paper-reading",
+    "textbook-anything",
+    "learning-graph-generator",
+    "data-table-design",
+    "math-proof-review"
+  ],
+  "agents": [
+    "tech-drafter",
+    "tech-math-reviewer",
+    "tech-pedagogy-reviewer",
+    "tech-researcher",
+    "tech-visuals"
+  ],
+  "claude": {
+    "installed": true,
+    "live_agent_execution": "not tested by doctor",
+    "version": "2.1.358 (Claude Code)",
+    "logged_in": true
+  },
+  "errors": []
+}

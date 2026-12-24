@@ -1,0 +1,3 @@
+Sample peaks [ '2015-02-26', '2015-03-20', '2015-04-28' ]
+Sample gaps and rise [ [ 116, 60.185921049084754 ], [ 116, 10.833276633083756 ] ]
+Synthetic controls passed. Unchanged, up, down. Six missing dates capped at three. Group maxima tied across boundaries resolve to days 8, 18, 35.

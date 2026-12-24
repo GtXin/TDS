@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Bellbound • AAPL Sky Post</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#13272f;color:#fff7e6;overscroll-behavior:none}
+body{display:grid;place-items:center;font-family:"Arial Rounded MT Bold","Trebuchet MS",sans-serif}
+canvas{display:block;touch-action:none;outline:none}
+main{position:relative;touch-action:none}
+.a11y{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+noscript{display:block;position:fixed;top:20%;left:10%}
+</style>
+</head>
+<body><main>
+<input hidden type="file" id="choose" accept=".csv,text/csv">
+<canvas id="game" tabindex="0" aria-label="Bellbound, a handmade platform adventure on historic Apple stock prices" aria-describedby="help"></canvas>
+<div id="help" class="a11y">Run with A and D or the arrow keys. Jump with Space, W or Up. Jump again in the air. Reach the brass bell at the right. P or Escape pauses, M toggles audio, L toggles the price lens, C opens the chart, R returns to a checkpoint. Tab cycles buttons and Enter activates one.</div>
+<div id="live" class="a11y" role="status" aria-live="polite"></div>
+</main>
+<noscript>Enable JavaScript to play Bellbound offline.</noscript>
+<script>
+(()=>{'use strict';
+const sessions=/*DATA*/;
+/*CODE*/
+})();
+</script>
+</body></html>

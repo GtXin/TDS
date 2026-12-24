@@ -1,0 +1,106 @@
+{
+  "route": {
+    "page_pt": [
+      487,
+      108
+    ],
+    "pixels": [
+      2435,
+      540
+    ],
+    "label_count": 14,
+    "overlapping_text_bounds": 0,
+    "clipped_text_bounds": 0,
+    "minimum_text_pt": 9.8,
+    "minimum_text_contrast": 5.83,
+    "font": "Arial",
+    "sha256": {
+      "png": "330fe2d2bce8e6d574d34939a8d6a47c7b213f71089a1350ac80c38fff164cb3",
+      "svg": "3cd740ed161471ebe3788cae1dbd26f7a949eac1425ea92afb23a56063f0d388"
+    },
+    "headings": [
+      "000 — Background",
+      "000-a — Reading the Course",
+      "001 — Two Weekends",
+      "001-a — The First Jump",
+      "001-b — The Second Jump",
+      "002 — Route Check"
+    ]
+  },
+  "readings": {
+    "page_pt": [
+      487,
+      184
+    ],
+    "pixels": [
+      2435,
+      920
+    ],
+    "label_count": 24,
+    "overlapping_text_bounds": 0,
+    "clipped_text_bounds": 0,
+    "minimum_text_pt": 9.5,
+    "minimum_text_contrast": 5.83,
+    "font": "Arial",
+    "sha256": {
+      "png": "435183c9abd35228081affddc992def8e83acfddd3348de9d5a4b6ef0b2bb289",
+      "svg": "69c38564509015ca16d85ddade5ffeead6d04bf0cf62f1a0cd87b13368795660"
+    },
+    "source_sha256": "24c7604edfd5afe862ddb9f9535e2fd7351f43711bfc442bca52055e15e37bcd",
+    "trading_dates": [
+      "2015-02-17",
+      "2015-02-18",
+      "2015-02-19",
+      "2015-02-20",
+      "2015-02-23",
+      "2015-02-24",
+      "2015-02-25",
+      "2015-02-26",
+      "2015-02-27",
+      "2015-03-02",
+      "2015-03-03",
+      "2015-03-04",
+      "2015-03-05",
+      "2015-03-06",
+      "2015-03-09",
+      "2015-03-10",
+      "2015-03-11"
+    ],
+    "shares": [
+      63152400,
+      44891700,
+      37362400,
+      48948400,
+      70974100,
+      69228100,
+      74711700,
+      91287500,
+      62014800,
+      48096700,
+      37816300,
+      31666300,
+      56517100,
+      72842100,
+      88528500,
+      68856600,
+      68939000
+    ],
+    "volume_pt_per_million": 1.14,
+    "trading_day_step_pt": 12.25,
+    "maximum_day": 8,
+    "second_day": 15,
+    "cent_price": [
+      12846,
+      12909,
+      12925
+    ],
+    "price_y_pt": [
+      32.0,
+      125.87,
+      149.70999999999998
+    ],
+    "price_pt_per_cent": 1.49,
+    "rise_cents": 63,
+    "fall_cents": 16
+  }
+}

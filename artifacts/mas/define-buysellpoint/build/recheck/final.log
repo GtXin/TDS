@@ -1,0 +1,224 @@
+references/proj009data/dce-kqm-m-15m.csv: OK
+artifacts/mas/memo022-zs/baseline-hashes.json: OK
+artifacts/mas/memo022-zs/results.json: OK
+artifacts/mas/memo022-zs/chart-source.json: OK
+src/chanlab/algo/_xianduan_events.py: OK
+src/chanlab/algo/_xianduan_features.py: OK
+src/chanlab/algo/_xianduan_select.py: OK
+src/chanlab/algo/_zhongshu_input.py: OK
+src/chanlab/algo/_zhongshu_scan.py: OK
+src/chanlab/algo/_zoushi_scan.py: OK
+src/chanlab/algo/bi.py: OK
+src/chanlab/algo/chan_table.py: OK
+src/chanlab/algo/fenxing.py: OK
+src/chanlab/algo/kline.py: OK
+src/chanlab/algo/merged_kline.py: OK
+src/chanlab/algo/xianduan.py: OK
+src/chanlab/algo/zhongshu.py: OK
+artifacts/mas/define-zhongshu-043/inputs/extract.py: OK
+artifacts/mas/define-buysellpoint/inputs/real.json: OK
+artifacts/mas/define-buysellpoint/inputs/anchors.json: OK
+artifacts/mas/define-buysellpoint/inputs/structures.json: OK
+frame.md: OK
+ground.md: OK
+protocol.md: OK
+public.csv: OK
+coverage.md: OK
+voices.md: OK
+attribution.md: OK
+sentences.csv: OK
+charts.txt: OK
+sources.tsv: OK
+senses.md: OK
+cards.csv: OK
+case-trace.csv: OK
+cases.csv: OK
+fixtures.py: OK
+decisions.md: OK
+claims.md: OK
+query.md: OK
+prepare.py: OK
+inputs/real.json: OK
+inputs/anchors.json: OK
+inputs/synthetic-anchors.json: OK
+inputs/randomized.py: OK
+inputs/randomized.json: OK
+inputs/randomized.jsonl.gz: OK
+trials/plan.md: OK
+candidates/proposal.md: OK
+reading/adjustments.csv: OK
+reading/five-key.md: OK
+reading/five-questions.md: OK
+reading/join.md: OK
+reading/join.py: OK
+reading/joined.csv: OK
+reading/one/cards.csv: OK
+reading/one/cases.md: OK
+reading/one/extra.csv: OK
+reading/one/five.md: OK
+reading/one/reconcile.md: OK
+reading/one/report.md: OK
+reading/one/sorted.csv: OK
+reading/two/build.py: OK
+reading/two/cards.csv: OK
+reading/two/cases.md: OK
+reading/two/check.md: OK
+reading/two/check.py: OK
+reading/two/extra.csv: OK
+reading/two/five.md: OK
+reading/two/report.md: OK
+candidates/A-rule.md: OK
+candidates/A-test.md: OK
+candidates/B-rule.md: OK
+candidates/B-test.md: OK
+candidates/cut.md: OK
+trials/plan.md: OK
+trials/data/io.md: OK
+trials/simpler.md: OK
+before-proposals.sha256: OK
+trials/data/from_rule.md: OK
+trials/data/from_rule.py: OK
+trials/data/from_test.md: OK
+trials/data/from_test.py: OK
+
+inputs/replay
+Direct raw snapshots [1, 2, 4, 19, 84, 121, 255, 359, 360, 386, 387, 391, 392, 393, 450, 500, 501, 621, 702, 703, 729, 730, 731, 744, 745, 746, 810, 837, 838, 839, 847, 848, 849, 850, 857, 858, 865, 866, 877, 999, 1000, 1607, 1608, 1811, 1812, 1813, 1814, 1815, 2417, 3000, 4567, 5000, 6019, 7100, 8512, 9317, 10059, 10060]
+strong/strong Counter({'bars': 10060, 'direct_segments': 542, 'previous_prices': 500, 'different': 241, 'evidence_or_source_alone': 178, 'direct_snapshots': 58, 'final_segments': 53, 'added': 41, 'redrawn': 22}) first changes [518, 542, 566, 745, 2228]
+strong/weak Counter({'bars': 10060, 'direct_segments': 573, 'previous_prices': 500, 'different': 258, 'evidence_or_source_alone': 185, 'direct_snapshots': 58, 'final_segments': 57, 'added': 42, 'redrawn': 31}) first changes [518, 542, 566, 745, 2525]
+weak/strong Counter({'bars': 10060, 'direct_segments': 789, 'previous_prices': 500, 'different': 296, 'evidence_or_source_alone': 204, 'final_segments': 79, 'added': 61, 'direct_snapshots': 58, 'redrawn': 31}) first changes [360, 542, 745, 1696, 1848]
+weak/weak Counter({'bars': 10060, 'direct_segments': 888, 'previous_prices': 500, 'different': 343, 'evidence_or_source_alone': 237, 'final_segments': 89, 'added': 70, 'direct_snapshots': 58, 'redrawn': 36}) first changes [542, 745, 1696, 1848, 2037]
+
+trials/diagnostics
+synthetic 61 {"rows": [{"start": 66, "core": [11, 16], "attempts": [[68, "S", -11], [69, "B", 2]], "closed": true, "terminal": 69, "confirmation": 70, "point": 71, "side": "B", "price": 18, "end": 18, "raw_end": 5, "reused_third": false, "first_departure": false, "first_same_side": true}, {"start": 70, "core": [18, 22], "attempts": [[72, "S", 3]], "closed": true, "terminal": 72, "confirmation": 73, "point": 74, "side": "S", "price": 15, "end": 15, "raw_end": 8, "reused_third": true, "first_departure": true, "first_same_side": true}], "groups": [["up", [0, 1], false]], "outers": [[10, 17], [18, 24]]}
+amended {"rows": [{"start": 0, "core": [24, 27], "attempts": [[4, "S", 3]], "closed": true, "terminal": 4, "confirmation": 5, "point": 6, "side": "S", "price": 21, "end": 21, "raw_end": 6, "reused_third": false, "first_departure": true, "first_same_side": true}, {"start": 6, "core": [13, 16], "attempts": [[10, "S", -7], [11, "B", 1]], "closed": true, "terminal": 11, "confirmation": 12, "point": 13, "side": "B", "price": 17, "end": 17, "raw_end": 13, "reused_third": false, "first_departure": false, "first_same_side": true}], "groups": [["down", [0, 1], false]], "outers": [[22, 30], [8, 21]]}
+combined {'formed': 43, 'touches': 0, 'closed': 41, 'S': 17, 'third_as_exit': 7, 'first_attempt': 11, 'first_per_side': 13, 'anchor_differs_from_terminal_of_retest': 0, 'point_matches_end_price': 41, 'multihit': 0, 'B': 24}
+by mode {'strong/strong': {'formed': 8, 'touches': 0, 'closed': 8, 'S': 3, 'third_as_exit': 1, 'first_attempt': 2, 'first_per_side': 2, 'anchor_differs_from_terminal_of_retest': 0, 'point_matches_end_price': 8, 'multihit': 0, 'B': 5}, 'strong/weak': {'formed': 8, 'touches': 0, 'closed': 8, 'S': 3, 'third_as_exit': 1, 'first_attempt': 1, 'first_per_side': 1, 'anchor_differs_from_terminal_of_retest': 0, 'point_matches_end_price': 8, 'multihit': 0, 'B': 5}, 'weak/strong': {'formed': 12, 'touches': 0, 'closed': 11, 'S': 4, 'third_as_exit': 2, 'first_attempt': 3, 'first_per_side': 4, 'anchor_differs_from_terminal_of_retest': 0, 'point_matches_end_price': 11, 'multihit': 0, 'B': 7}, 'weak/weak': {'formed': 15, 'touches': 0, 'closed': 14, 'S': 7, 'third_as_exit': 3, 'first_attempt': 5, 'first_per_side': 6, 'anchor_differs_from_terminal_of_retest': 0, 'point_matches_end_price': 14, 'multihit': 0, 'B': 7}}
+
+trials/ownership
+origin 66 [(4, 'B', 18, 0, 11, 16, 5), (4, 'B', 18, 1, 11, 17, 4), (7, 'S', 15, 3, 18, 22, 5), (7, 'S', 15, 4, 18, 22, 4)]
+grid {'eligible': 15, 'equal_lows': 6}
+bi-strong_xd-strong {'common_visible': 8, 'common_owned': 5, 'only022': 0, 'only043B': 0, 'count_extra_points_all5': 0, 'count_recoveries_for_four': 0} {'owners': 35, 'points': 7, 'ambiguous': 7, 'largest': 12, 'multiple_even_core_equal': 8}
+bi-strong_xd-weak {'common_visible': 8, 'common_owned': 5, 'only022': 0, 'only043B': 0, 'count_extra_points_all5': 0, 'count_recoveries_for_four': 0} {'owners': 39, 'points': 7, 'ambiguous': 7, 'largest': 12, 'multiple_even_core_equal': 9}
+bi-weak_xd-strong {'common_visible': 9, 'common_owned': 5, 'only022': 2, 'only043B': 0, 'count_extra_points_all5': 4, 'count_recoveries_for_four': 2} {'owners': 57, 'points': 13, 'ambiguous': 11, 'largest': 12, 'multiple_even_core_equal': 11}
+bi-weak_xd-weak {'common_visible': 10, 'common_owned': 5, 'only022': 4, 'only043B': 1, 'count_extra_points_all5': 4, 'count_recoveries_for_four': 2} {'owners': 61, 'points': 15, 'ambiguous': 14, 'largest': 9, 'multiple_even_core_equal': 13}
+sum {'022': {'owners': 41, 'points': 41, 'largest': 1}, '043B': {'owners': 36, 'points': 36, 'largest': 1}, 'all': {'owners': 223, 'points': 45, 'ambiguous': 42, 'largest': 13, 'multiple_even_core_equal': 50}, 'all5': {'owners': 192, 'points': 42, 'ambiguous': 39, 'largest': 12, 'multiple_even_core_equal': 41}, '022filter5': {'owners': 34, 'points': 34, 'largest': 1}, 'compare': {'common_visible': 35, 'common_owned': 20, 'only022': 6, 'count_extra_points_all5': 8, 'count_recoveries_for_four': 4, 'only043B': 1}}
+
+trials/compare-owners
+Counter({'full022': 41, 'full043': 36, 'visible': 35, 'same_core': 27, 'same_start': 20})
+
+trials/rerun
+strong/strong 10060 {'appearances': 9, 'after_evidence': 0, 'multiple_anchors': 0, 'interior': 1, 'steps_with_loss': 1, 'final': 8, 'unique': 9, 'losses': 1, 'owner_changes': 1, 'evidence_updates': 21, 'reappearances': 0, 'ever_lost': 1, 'latest_earlier': 5, 'latest_later': 0}
+{'visible': ('B', 1607, 2820.0), 'time': '2025-02-13T01:00:00+00:00', 'owner': (4, 8, 9, 2616.0, 2655.0, 772, 1187, 1539, 1607), 'hits': 1, 'evidence': 1814, 'evidence_time': '2025-02-26T01:00:00+00:00', 'visible_n': [1812], 'ownership_n': [1812], 'first_visible': '2025-02-25T14:15:00+00:00', 'first_owner': '2025-02-25T14:15:00+00:00', 'gap_from_price': 204, 'gap_from_final_evidence': -3, 'owner_gap_from_final_evidence': -3}
+strong/weak 10060 {'appearances': 9, 'after_evidence': 0, 'multiple_anchors': 0, 'interior': 1, 'steps_with_loss': 1, 'final': 8, 'unique': 9, 'losses': 1, 'owner_changes': 6, 'evidence_updates': 32, 'reappearances': 0, 'ever_lost': 1, 'latest_earlier': 5, 'latest_later': 0}
+{'visible': ('B', 1607, 2820.0), 'time': '2025-02-13T01:00:00+00:00', 'owner': (4, 8, 9, 2616.0, 2655.0, 772, 1187, 1539, 1607), 'hits': 1, 'evidence': 1814, 'evidence_time': '2025-02-26T01:00:00+00:00', 'visible_n': [1812], 'ownership_n': [1812], 'first_visible': '2025-02-25T14:15:00+00:00', 'first_owner': '2025-02-25T14:15:00+00:00', 'gap_from_price': 204, 'gap_from_final_evidence': -3, 'owner_gap_from_final_evidence': -3}
+weak/strong 10060 {'appearances': 13, 'after_evidence': 0, 'multiple_anchors': 0, 'interior': 1, 'steps_with_loss': 2, 'final': 11, 'unique': 13, 'losses': 2, 'owner_changes': 5, 'evidence_updates': 39, 'reappearances': 0, 'ever_lost': 2, 'latest_earlier': 6, 'latest_later': 0}
+weak/weak 10060 {'appearances': 17, 'after_evidence': 1, 'multiple_anchors': 0, 'interior': 0, 'steps_with_loss': 3, 'final': 14, 'unique': 16, 'losses': 3, 'owner_changes': 4, 'evidence_updates': 57, 'reappearances': 1, 'ever_lost': 3, 'latest_earlier': 9, 'latest_later': 0}
+{'visible': ('S', 358, 2844.0), 'time': '2024-11-19T01:00:00+00:00', 'owner': (0, 2, 3, 3005.0, 3083.0, 28, 270, 324, 358), 'hits': 1, 'evidence': 386, 'evidence_time': '2024-11-20T02:30:00+00:00', 'visible_n': [387], 'ownership_n': [387], 'first_visible': '2024-11-20T02:30:00+00:00', 'first_owner': '2024-11-20T02:30:00+00:00', 'gap_from_price': 28, 'gap_from_final_evidence': 0, 'owner_gap_from_final_evidence': 0}
+all {'appearances': 48, 'interior': 3, 'steps_with_loss': 7, 'final': 41, 'unique': 47, 'losses': 7, 'owner_changes': 16, 'evidence_updates': 149, 'ever_lost': 7, 'latest_earlier': 25, 'after_evidence': 1, 'reappearances': 1}
+
+trials/visibility_table
+{'initial_or_reappearance': 48, 'same_label_changed_q_end': 16, 'first_interior': 3, 'in_last': 41, 'first_before_final_evidence': 25, 'first_full_shape_before_final_evidence': 22, 'delay': [18, 38, 350], 'offset': [-98, -3, 0], 'exact_offset': [-29, -1, 52]}
+
+trials/trace
+n=744..745 [([[216, 719, 2683.0], [219, 727, 2655.0]], [(34, 37)]), ([[216, 719, 2683.0], [223, 741, 2636.0]], [(24, 27)])]
+row 702 2024-12-09T14:45:00+00:00 row 1607 2025-02-13T01:00:00+00:00
+730 2024-12-11T01:45:00+00:00 5 {'segment': [31, 34], 'type': 'no_gap', 'depends_on_pen_endpoint': 37, 'fx': [219, 727, 2655.0], 'right_window': [729, 729]}
+744 2024-12-11T13:30:00+00:00 5 {'segment': [31, 34], 'type': 'no_gap', 'depends_on_pen_endpoint': 37, 'fx': [219, 727, 2655.0], 'right_window': [729, 730]}
+745 2024-12-11T13:45:00+00:00 3 -
+838 2024-12-17T14:00:00+00:00 5 {'segment': [39, 42], 'type': 'direct_071', 'depends_on_pen_endpoint': 45, 'fx': [249, 836, 2590.0], 'right_window': [837, 837]}
+1812 2025-02-25T14:15:00+00:00 11 {'segment': [76, 79], 'type': 'gap', 'depends_on_pen_endpoint': 93, 'fx': [549, 1809, 2870.0], 'right_window': [1811, 1811]}
+1813 2025-02-25T14:30:00+00:00 11 {'segment': [76, 79], 'type': 'gap', 'depends_on_pen_endpoint': 93, 'fx': [549, 1809, 2870.0], 'right_window': [1811, 1812]}
+1814 2025-02-25T14:45:00+00:00 11 {'segment': [76, 79], 'type': 'gap', 'depends_on_pen_endpoint': 93, 'fx': [549, 1809, 2870.0], 'right_window': [1811, 1812]}
+1815 2025-02-26T01:00:00+00:00 11 {'segment': [76, 79], 'type': 'gap', 'depends_on_pen_endpoint': 93, 'fx': [551, 1813, 2867.0], 'right_window': [1814, 1814]}
+10060 2026-08-19T06:45:00+00:00 53 {'segment': [76, 79], 'type': 'gap', 'depends_on_pen_endpoint': 93, 'fx': [551, 1813, 2867.0], 'right_window': [1814, 1814]}
+
+inputs/audit_events
+events 36 adjacent lengths 72 missing 0
+passed 11394 rows 62 extra cutoffs 120 total 4edc43190c6736835e97cb3ad6d46cf75ca029614f2b6026320da0af3e92c064
+
+trials/verify
+cases {'A': {'check': Counter({'observations': 53, 'listed': 53}), 'owner': Counter({'observations': 1, 'other': 1}), 'anchors': Counter({'observations': 1, 'listed': 1}), 'probe': Counter({'observations': 3, 'listed': 3}), 'open': Counter({'observations': 22, 'listed': 22}), 'mismatches': ['H74a'], 'out_of_readings': []}, 'B': {'check': Counter({'observations': 53, 'listed': 53}), 'owner': Counter({'observations': 1, 'other': 1}), 'anchors': Counter({'observations': 1, 'listed': 1}), 'probe': Counter({'observations': 3, 'listed': 3}), 'open': Counter({'observations': 22, 'listed': 22}), 'mismatches': ['H74a'], 'out_of_readings': []}}
+real {'A': Counter({'queries': 490658, 'N': 489340, 'old_compared': 471264, 'Y': 1211, 'snapshots': 282, 'P': 107, 'pairs_of_witnesses': 107}), 'B': Counter({'queries': 490658, 'N': 489844, 'old_compared': 471264, 'Y': 755, 'snapshots': 282, 'P': 59, 'pairs_of_witnesses': 59})}
+2000 0.4
+4000 0.8
+6000 1.3
+8000 1.7
+10000 2.1
+generated {'A': Counter({'queries': 19130298, 'N': 18987136, 'old_compared': 16497420, 'snapshots': 170429, 'type_2_N': 147565, 'Y': 93396, 'P': 49766, 'pairs_of_witnesses': 49766, 'type_1_N': 6170, 'type_1_M': 1952, 'type_1_Y': 1878, 'type_2_Y': 1799, 'type_2_M': 1065}), 'B': Counter({'queries': 19130298, 'N': 19058680, 'old_compared': 16497420, 'snapshots': 170429, 'type_2_N': 147525, 'Y': 47216, 'P': 24402, 'pairs_of_witnesses': 24402, 'type_1_N': 6170, 'type_1_M': 1952, 'type_2_Y': 1912, 'type_1_Y': 1878, 'type_2_M': 992})} Counter({'answers': 71544, 'chains_finished_differently': 6106, 'conditional_2': 703, 'conditional_1': 0})
+rolling {'A': Counter({'queries': 61815940, 'old_comparable': 61795752, 'N': 61637350, 'Y': 162744, 'snapshots': 40240, 'same_prices': 39906, 'P': 15846, 'old_no_longer_asked': 794, 'distinct_steps': 334, 'steps_changed': 7, 'changed_Y->Y': 3, 'changed_N->P': 2, 'changed_Y->absent': 2}), 'B': Counter({'queries': 61815940, 'old_comparable': 61795752, 'N': 61706407, 'Y': 99102, 'snapshots': 40240, 'same_prices': 39906, 'P': 10431, 'old_no_longer_asked': 794, 'distinct_steps': 334, 'steps_changed': 5, 'changed_Y->absent': 2, 'changed_Y->Y': 2, 'changed_N->P': 1})}
+done 2.6
+
+trials/ablation
+tested 2000
+tested 4000
+tested 6000
+tested 8000
+tested 10000
+groups 255 nonempty 196
+untouched on random ['A/3/omit_exit_if_complete', 'A/1/inclusive_core', 'B/1/inclusive_core', 'A/2/inclusive_core', 'A/2/later_retests', 'B/2/inclusive_core', 'B/2/later_retests']
+
+trials/simpler
+added {'added': 23}
+chains 2000
+chains 4000
+chains 6000
+chains 8000
+chains 10000
+cuts {'added': 23, 'frozen': Counter({'questions_per_candidate': 1530, 'snapshots': 255, 'conditions': 41, 'A_P': 36, 'A_Y': 34, 'B_P': 32, 'B_Y': 31}), 'fixed_real': Counter({'questions_per_candidate': 490658, 'A_Y': 1211, 'B_Y': 755, 'snapshots': 282, 'A_P': 107, 'B_P': 59}), 'random': Counter({'questions_per_candidate': 19130298, 'snapshots': 170429, 'conditions': 160429, 'A_Y': 93396, 'A_P': 49766, 'B_Y': 47216, 'B_P': 24402}), 'raw_changed': Counter({'questions_per_candidate': 1962498, 'A_Y': 4930, 'B_Y': 3047, 'snapshots': 1138, 'A_P': 485, 'B_P': 261}), 'fact_grid': Counter({'fills_checked_per_candidate': 864864, 'calls_per_candidate': 169344, 'unequal_state': 8208, 'price_only': 694})}
+
+trials/book
+107 Counter({'一F2': 36, '一A1': 12, '一B1': 12, '二G2': 12, '二C3': 10, '二A3': 8, '二I1': 6, '一C3': 3, '二D3': 3, '一J1': 3, '二H2': 2})
+Counter({('N', 'N'): 45, ('M', 'M'): 21, ('Y@9', 'Y@9'): 6, ('Y@23', 'Y@23'): 3, ('Y@21', 'Y@21'): 3, ('Y@11', 'Y@11'): 3, ('Y@13', 'Y@13'): 3, ('Y@7', 'Y@7'): 2, ('P', 'P'): 2, ('Y@21', 'N'): 2, ('Y@9', 'N'): 2, ('Y@1600', 'Y@1600'): 2, ('Y@24', 'Y@24'): 2, ('Y@14', 'Y@14'): 1, ('Y@29', 'Y@29'): 1, ('Y@26', 'Y@26'): 1, ('Y@20', 'Y@20'): 1, ('Y@10', 'Y@10'): 1, ('Y@25', 'Y@25'): 1, ('Y@6', 'Y@6'): 1, ('Y@8', 'Y@8'): 1, ('Y@6', 'Y@8'): 1, ('Y@19', 'Y@19'): 1, ('Y@4272', 'Y@4272'): 1})
+
+trials/label_replay
+A {'screens': 40240, 'screen_Y': 162744, 'locate_calls': 4930, 'new': 38, 'appeared': 39, 'interior_at_appearance': 3, 'owner_change': 14, 'q_end_alone': 14, 'final_B': 22, 'earlier_than_last_evidence': 21, 'shape_earlier_than_last_evidence': 18, 'final_S': 12, 'final': 34, 'lost': 5, 'back': 1, 'delay': [18, 42.0, 350]}
+B {'screens': 40240, 'screen_Y': 99102, 'locate_calls': 3047, 'new': 20, 'appeared': 21, 'interior_at_appearance': 1, 'owner_change': 7, 'q_end_alone': 7, 'final_B': 10, 'earlier_than_last_evidence': 11, 'shape_earlier_than_last_evidence': 10, 'final': 17, 'lost': 4, 'final_S': 7, 'back': 1, 'delay': [19, 83, 350]}
+
+trials/check_rewrites
+{'events': 32, 'cutoffs': 64, 'additional': [2524, 2525], 'total': 122, 'prior': 120, 'emitted_changes': 12, 'withdrawn_queries': {'A': Counter({'lost_N': 788, 'shortenings': 12, 'lost_P': 4, 'lost_Y': 2}), 'B': Counter({'lost_N': 789, 'shortenings': 12, 'lost_P': 3, 'lost_Y': 2})}}
+
+trials/restart
+{'A': {'from_q': [(4, 'B', 18, 0, 11, 16)], 'from_e': [(4, 'B', 18, 0, 11, 16), (7, 'S', 15, 3, 18, 22)]}, 'B': {'from_q': [(4, 'B', 18, 0, 11, 16)], 'from_e': [(4, 'B', 18, 0, 11, 16), (7, 'S', 15, 3, 18, 22)]}}
+Counter({'A_new': 38, 'A_original': 34, 'A_common': 34, 'B_original': 17, 'B_new': 12, 'B_lost': 10, 'B_common': 7, 'B_gained': 5, 'paths': 4, 'center_list_differs': 4, 'A_changed': 4, 'A_gained': 4, 'B_changed': 4, 'B_positions_changed': 4, 'A_positions_changed': 2, 'A_same_start': 1, 'B_same_start': 1, 'A_lost': 0}) Counter({'A_new': 11878, 'A_original': 10497, 'A_common': 10117, 'paths': 10000, 'A_same_start': 6555, 'B_new': 5560, 'B_original': 4848, 'center_list_differs': 4060, 'B_common': 3911, 'A_changed': 3549, 'B_same_start': 2746, 'B_changed': 2586, 'B_positions_changed': 1940, 'A_gained': 1761, 'B_gained': 1649, 'A_positions_changed': 1576, 'B_lost': 937, 'A_lost': 380})
+
+trials/bounds
+real {'chains': 4, 'start_list_changed': 0, 'selected': 43, 'core_changed_at_original_start': 3, 'A_full_diff': 0, 'A_positions_diff': 0, 'B_full_diff': 0, 'B_positions_diff': 0} generated {'chains': 10000, 'start_list_changed': 558, 'selected': 20854, 'core_changed_at_original_start': 4076, 'endpoints_only': 2507, 'A_full_diff': 781, 'A_positions_diff': 585, 'B_full_diff': 522, 'B_positions_diff': 377}
+
+trials/review/score
+Five questions, A, including additional hypotheses: 20 checks
+
+trials/prices
+Counter({'snapshots': 170429, 'A_P': 49766, 'A_room': 38499, 'A_midpoint_fractional': 27990, 'B_P': 24402, 'A_room_S': 19275, 'A_room_B': 19224, 'B_room': 18416, 'B_midpoint_fractional': 13861, 'A_adjacent': 11267, 'B_room_S': 9220, 'B_room_B': 9196, 'B_adjacent': 5986, 'A_adjacent_S': 5759, 'A_adjacent_B': 5508, 'B_adjacent_S': 3028, 'B_adjacent_B': 2958})
+Counter({'snapshots': 282, 'A_P': 107, 'A_room': 107, 'B_P': 59, 'B_room': 59, 'A_room_S': 55, 'A_midpoint_fractional': 52, 'A_room_B': 52, 'B_midpoint_fractional': 32, 'B_room_S': 31, 'B_room_B': 28})
+Counter({'snapshots': 40240, 'A_P': 15846, 'A_room': 15812, 'B_P': 10431, 'B_room': 10397, 'A_room_S': 9067, 'A_midpoint_fractional': 7224, 'A_room_B': 6745, 'B_room_S': 5984, 'B_midpoint_fractional': 4947, 'B_room_B': 4413, 'A_adjacent': 34, 'A_adjacent_S': 34, 'B_adjacent': 34, 'B_adjacent_S': 34})
+New direct check, combined 19 141
+trials/diagnostics.json: OK
+trials/labels.json: OK
+trials/matched.json: OK
+trials/ownership.json: OK
+trials/restart.json: OK
+trials/rewrites.json: OK
+trials/shorter.json: OK
+trials/trace.json: OK
+trials/verification.json: OK
+trials/visibility-summary.json: OK
+trials/visibility.json: OK
+trials/witnesses.json: OK
+trials/appeared.csv: OK
+trials/book.csv: OK
+trials/changed-end.csv: OK
+trials/coordinates.csv: OK
+trials/effects.csv: OK
+trials/final-visibility.csv: OK
+trials/label-events.csv: OK
+trials/labels-final.csv: OK
+trials/matched.csv: OK
+trials/outcomes.csv: OK
+trials/raw-changes.csv: OK
+trials/rewrites.csv: OK
+trials/supplement.csv: OK
+inputs/replay-check.json: OK
+inputs/event-checks.json: OK
+trials/prices.json: OK
+trials/bounds.json: OK
+trials/review/calls.json: OK

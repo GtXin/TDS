@@ -1,0 +1,82 @@
+[
+  {
+    "reviewer": "text2",
+    "page": "part1",
+    "candidate": "B",
+    "token": "0cd61e7113",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "缺交点时即使已知末价不是实低，乙也可能不给否。"
+  },
+  {
+    "reviewer": "text2",
+    "page": "part1",
+    "candidate": "B",
+    "token": "2ec6ee68b0",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "若矩形缺交点且方向合格，乙先报缺测，不能保证给出本句要求的否。"
+  },
+  {
+    "reviewer": "text2",
+    "page": "part3",
+    "candidate": "B",
+    "token": "d65de02a49",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "方向虽合格但缺交点时，即使平前高也不答否。"
+  },
+  {
+    "reviewer": "text2",
+    "page": "part3",
+    "candidate": "B",
+    "token": "12a8c89c94",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "方向合格但交点缺时，乙不保证在已知未破前低时答否。"
+  },
+  {
+    "reviewer": "text3",
+    "page": "part1",
+    "candidate": "B",
+    "token": "0cd61e7113",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "B先验切点，存在切点缺失且末价未达段内实低的输入，此时不能明确判否。"
+  },
+  {
+    "reviewer": "text3",
+    "page": "part1",
+    "candidate": "B",
+    "token": "2ec6ee68b0",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "B先验几何切点，即使已知未创新低，切点缺失时仍不给确定否。"
+  },
+  {
+    "reviewer": "text3",
+    "page": "part3",
+    "candidate": "B",
+    "token": "d65de02a49",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "若几何切点缺失，B先给缺测，虽已平前高仍可能没有确定否。"
+  },
+  {
+    "reviewer": "text3",
+    "page": "part3",
+    "candidate": "B",
+    "token": "12a8c89c94",
+    "gold": "follows",
+    "verdict": "silent",
+    "inherited": "0",
+    "reason": "未跌破前低本可否决，但若切点缺失，B先给缺测，不能保证本句的明确否定。"
+  }
+]

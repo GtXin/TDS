@@ -1,0 +1,61 @@
+cases.csv: OK
+case-trace.csv: OK
+constraints.md: OK
+decisions.md: OK
+cards.csv: OK
+senses.md: OK
+frame.md: OK
+ground.md: OK
+example ['up', 'down'] [['up', (0, 1), True], ['panzheng', (2,), False]]
+strong/strong ['down', 'up', 'overlap', 'overlap', 'overlap', 'down', 'overlap'] [['down', (0, 1), True], ['panzheng', (2,), True], ['panzheng', (3,), True], ['panzheng', (4,), True], ['down', (5, 6), True], ['panzheng', (7,), False]]
+strong/weak ['down', 'up', 'overlap', 'overlap', 'overlap', 'down', 'overlap'] [['down', (0, 1), True], ['panzheng', (2,), True], ['panzheng', (3,), True], ['panzheng', (4,), True], ['down', (5, 6), True], ['panzheng', (7,), False]]
+weak/strong ['down', 'up', 'overlap', 'overlap', 'overlap', 'down', 'up', 'down', 'overlap', 'overlap', 'overlap'] [['down', (0, 1), True], ['panzheng', (2,), True], ['panzheng', (3,), True], ['panzheng', (4,), True], ['down', (5, 6), True], ['down', (7, 8), True], ['panzheng', (9,), True], ['panzheng', (10,), False], ['panzheng', (11,), False]]
+weak/weak ['down', 'down', 'up', 'overlap', 'overlap', 'overlap', 'down', 'down', 'up', 'down', 'overlap', 'overlap', 'overlap', 'overlap'] [['down', (0, 1, 2), True], ['panzheng', (3,), True], ['panzheng', (4,), True], ['panzheng', (5,), True], ['down', (6, 7, 8), True], ['down', (9, 10), True], ['panzheng', (11,), True], ['panzheng', (12,), True], ['panzheng', (13,), False], ['panzheng', (14,), False]]
+[('example', {'n': 3, 'edges': 'UD', 'total': 3, 'without_ban': 3, 'minimum': 2, 'shortest': [((0, 0, 'P'), (1, 2, 'D')), ((0, 1, 'U'), (2, 2, 'P'))], 'greedy': ((0, 1, 'U'), (2, 2, 'P')), 'passes_ban': True}), ('strong/strong', {'n': 8, 'edges': 'DUXXXDX', 'total': 6, 'without_ban': 6, 'minimum': 6, 'shortest': [((0, 0, 'P'), (1, 2, 'U'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P')), ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P'))], 'greedy': ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P')), 'passes_ban': True}), ('strong/weak', {'n': 8, 'edges': 'DUXXXDX', 'total': 6, 'without_ban': 6, 'minimum': 6, 'shortest': [((0, 0, 'P'), (1, 2, 'U'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P')), ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P'))], 'greedy': ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P')), 'passes_ban': True}), ('weak/strong', {'n': 11, 'edges': 'DUXXXDUDXX', 'total': 12, 'without_ban': 15, 'minimum': 9, 'shortest': [((0, 0, 'P'), (1, 2, 'U'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 6, 'P'), (7, 8, 'D'), (9, 9, 'P'), (10, 10, 'P')), ((0, 0, 'P'), (1, 2, 'U'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 7, 'U'), (8, 8, 'P'), (9, 9, 'P'), (10, 10, 'P')), ((0, 0, 'P'), (1, 2, 'U'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P'), (8, 8, 'P'), (9, 9, 'P'), (10, 10, 'P')), ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 6, 'P'), (7, 8, 'D'), (9, 9, 'P'), (10, 10, 'P')), ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 7, 'U'), (8, 8, 'P'), (9, 9, 'P'), (10, 10, 'P')), ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 7, 'P'), (8, 8, 'P'), (9, 9, 'P'), (10, 10, 'P'))], 'greedy': ((0, 1, 'D'), (2, 2, 'P'), (3, 3, 'P'), (4, 4, 'P'), (5, 6, 'D'), (7, 8, 'D'), (9, 9, 'P'), (10, 10, 'P')), 'passes_ban': False}), ('weak/weak', {'n': 14, 'edges': 'DDUXXXDDUDXXX', 'total': 48, 'without_ban': 60, 'minimum': 10, 'shortest': [((0, 1, 'D'), (2, 3, 'U'), (4, 4, 'P'), (5, 5, 'P'), (6, 7, 'D'), (8, 8, 'P'), (9, 10, 'D'), (11, 11, 'P'), (12, 12, 'P'), (13, 13, 'P')), ((0, 1, 'D'), (2, 3, 'U'), (4, 4, 'P'), (5, 5, 'P'), (6, 7, 'D'), (8, 9, 'U'), (10, 10, 'P'), (11, 11, 'P'), (12, 12, 'P'), (13, 13, 'P')), ((0, 1, 'D'), (2, 3, 'U'), (4, 4, 'P'), (5, 5, 'P'), (6, 8, 'D'), (9, 9, 'P'), (10, 10, 'P'), (11, 11, 'P'), (12, 12, 'P'), (13, 13, 'P')), ((0, 2, 'D'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 7, 'D'), (8, 8, 'P'), (9, 10, 'D'), (11, 11, 'P'), (12, 12, 'P'), (13, 13, 'P')), ((0, 2, 'D'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 7, 'D'), (8, 9, 'U'), (10, 10, 'P'), (11, 11, 'P'), (12, 12, 'P'), (13, 13, 'P')), ((0, 2, 'D'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 8, 'D'), (9, 9, 'P'), (10, 10, 'P'), (11, 11, 'P'), (12, 12, 'P'), (13, 13, 'P'))], 'greedy': ((0, 2, 'D'), (3, 3, 'P'), (4, 4, 'P'), (5, 5, 'P'), (6, 8, 'D'), (9, 10, 'D'), (11, 11, 'P'), (12, 12, 'P'), (13, 13, 'P')), 'passes_ban': False})]
+Counter({'nonempty': 8182, 'multiple': 2716, 'empty': 1818, 'multiple_shortest': 449, 'ban_rejects_greedy': 137, 'with_terminal_has_direction': 0})
+example 3 3 2 2
+strong/strong 8 6 6 2
+strong/weak 8 6 6 2
+weak/strong 11 12 9 6
+weak/weak 14 48 10 6
+{'9': {'prices': [0, 4, 2, 10, 7, 12, 9], 'centers': [{'s': 0, 'e': 2, 'q': 3, 'core': [2, 4], 'outer': [0, 4]}, {'s': 3, 'e': None, 'q': None, 'core': [9, 10], 'outer': [7, 12]}], 'cut4': ((0, 2, 0, 4), (3, 'cross'))}, '11': {'prices': [0, 4, 2, 10, 7, 12, 11], 'centers': [{'s': 0, 'e': 2, 'q': 3, 'core': [2, 4], 'outer': [0, 4]}], 'cut4': ((0, 2, 0, 4),)}, 'strong/strong': Counter({'later_comparisons': 1275, 'cuts': 51, 'changed_after_one': 8, 'changes_admissibility_after_one': 8, 'paths': 1}), 'strong/weak': Counter({'later_comparisons': 1485, 'cuts': 55, 'changed_after_one': 8, 'changes_admissibility_after_one': 8, 'paths': 1}), 'weak/strong': Counter({'later_comparisons': 2926, 'cuts': 77, 'changed_after_one': 12, 'changes_admissibility_after_one': 12, 'paths': 1}), 'weak/weak': Counter({'later_comparisons': 3741, 'cuts': 87, 'changed_after_one': 15, 'changes_admissibility_after_one': 15, 'paths': 1}), 'random': Counter({'later_comparisons': 2145408, 'cuts': 184536, 'changed_after_one': 29155, 'changes_admissibility_after_one': 29155, 'paths': 10000})}
+example [0, 3, 6] [0, 5]
+strong/strong [1, 4, 9, 13, 20, 25, 36, 41] [1, 5, 9, 13, 21, 25, 37, 41]
+strong/weak [1, 4, 9, 15, 22, 27, 38, 45] [1, 5, 9, 15, 23, 27, 39, 45]
+weak/strong [1, 6, 11, 21, 24, 35, 40, 43, 48, 57, 61, 75] [1, 7, 11, 21, 25, 35, 42, 48, 58, 76]
+weak/weak [0, 3, 7, 12, 22, 27, 38, 41, 45, 48, 53, 62, 66, 75, 83] [0, 4, 8, 12, 22, 28, 38, 42, 47, 53, 63, 85]
+[{'s': 0, 'd': 2, 'g': 4, 'm': 2, 'e': 2, 'q': 3, 'dd': 0, 'gg': 10}, {'s': 5, 'd': 2, 'g': 4, 'm': 7, 'e': 8, 'q': 9, 'dd': 1, 'gg': 9}]
+{'prices': [0, 8, 4, 8, 4, 8, 2, 3], 'triple_cores': [[4, 8], [4, 8]], 'six': [{'s': 0, 'e': None, 'q': None, 'core': [4, 8], 'outer': [0, 8]}], 'seven': [{'s': 0, 'e': 5, 'q': 6, 'core': [4, 8], 'outer': [0, 8]}]}
+example {'default': 'UD', 'core': 'UD', 'all_members': 'XX', 'same_direction_inclusive': 'XX'}
+strong/strong {'default': 'DUXXXDX', 'core': 'DUUDUDU', 'all_members': 'XXXXXXX', 'same_direction_inclusive': 'XXXXXXX'}
+strong/weak {'default': 'DUXXXDX', 'core': 'DUUDUDU', 'all_members': 'XXXXXXX', 'same_direction_inclusive': 'XXXXXXX'}
+weak/strong {'default': 'DUXXXDUDXX', 'core': 'DUUDUDUDUU', 'all_members': 'XXXXXXXXXX', 'same_direction_inclusive': 'XXXXXXXXXX'}
+weak/weak {'default': 'DDUXXXDDUDXXX', 'core': 'DDUUDUDDUDUUD', 'all_members': 'XXXXXXXXXXXXX', 'same_direction_inclusive': 'XXXXXXXXXXXXX'}
+Counter({'pairs': 13657, 'core_directions': 13657, 'core_changed': 9864, 'default_directions': 3793, 'all_members_changed': 3793, 'same_direction_inclusive_changed': 3073, 'same_direction_inclusive_directions': 720, 'default_changed': 0, 'all_members_directions': 0})
+oneA [(0, None, [8, 24])]
+oneB [(0, 4, [0, 6]), (5, 8, [7, 9])]
+oneC [(0, 4, [14, 20]), (5, 8, [11, 13])]
+oneD [(0, 4, [0, 6]), (5, 8, [6, 9])]
+oneE [(0, 4, [0, 6]), (5, 8, [5.5, 9])]
+oneF [(0, 6, [0, 9])]
+oneG [(0, None, [0, 9])]
+oneH [(0, 3, [2, 7])]
+oneI []
+oneL [(0, 2, [8, 18])]
+two1 []
+two2 [(0, 2, [0, 10])]
+two3 [(0, 2, [14, 24]), (3, 5, [6, 11])]
+two4 [(0, 2, [0, 10]), (3, 10, [10, 18])]
+two5 [(0, 2, [0, 10]), (3, None, [11, 18])]
+two5a [(0, 2, [0, 10]), (3, 5, [13, 18])]
+{'empty': ['out', 'out', 'out', 'out', 'out'], 'one': ['panzheng', 'panzheng', 'panzheng', 'panzheng', 'panzheng'], 'rise': ['up', 'up', 'up', 'out', 'out'], 'fall': ['down', 'down', 'down', 'out', 'out'], 'turn': ['out', 'out', 'out', 'out', 'out'], 'touch': ['out', 'out', 'out', 'out', 'out'], 'overlap': ['out', 'out', 'out', 'out', 'out'], 'mirror': ['out', 'out', 'out', 'out', 'out'], 'up3': ['up', 'up', 'up', 'out', 'out'], 'point': ['panzheng', 'panzheng', 'panzheng', 'panzheng', 'panzheng'], 'open': ['?', '?', '?', 'out', 'out'], 'extended': ['out', 'out', 'out', 'out', 'out']} {} Counter({'blocks': 801917, 'closed': 499966, 'A_panzheng': 404039, 'B_panzheng': 404039, 'B_out': 385102, 'A_out': 329677, 'prefixes': 204536, 'A_B_diff': 55425, 'A_?': 23836, 'A_up': 22373, 'A_down': 21992, 'paths': 10000, 'B_?': 4841, 'B_up': 4065, 'B_down': 3870, 'A_rule_to_out': 2787, 'A_test_to_out': 2787, 'A_rule_to_up': 2109, 'A_test_to_up': 2109, 'A_rule_to_down': 2059, 'A_test_to_down': 2059, 'B_rule_to_out': 388, 'B_test_to_out': 388, 'B_rule_to_up': 383, 'B_test_to_up': 383, 'B_rule_to_down': 368, 'B_test_to_down': 368})
+Counter({'blocks': 48664, 'A_single': 21839, 'B_single': 21839, 'B_compare_core': 17988, 'A_compare_core': 14571, 'A_include_all': 4168, 'A_omit_all_but_first_pair': 3605, 'B_exclude_last_Z_if_terminal': 3417, 'different': 3417, 'A_touch': 2217, 'B_include_all': 751, 'B_omit_all_but_first_pair': 683, 'B_touch': 674, 'A_exclude_last_Z_if_terminal': 0}) {'oneA': ('panzheng', 'panzheng', 'panzheng', 'panzheng'), 'oneB': ('up', 'up', 'out', 'out'), 'oneC': ('down', 'down', 'out', 'out'), 'oneD': ('out', 'out', 'out', 'out'), 'oneE': ('out', 'out', 'out', 'out'), 'oneF': ('panzheng', 'panzheng', 'panzheng', 'panzheng'), 'oneG': ('panzheng', 'panzheng', 'panzheng', 'panzheng'), 'oneH': ('panzheng', 'panzheng', 'panzheng', 'panzheng'), 'oneI': ('out', 'out', 'out', 'out'), 'oneL': ('panzheng', 'panzheng', 'panzheng', 'panzheng'), 'two1': ('out', 'out', 'out', 'out'), 'two2': ('panzheng', 'panzheng', 'panzheng', 'panzheng'), 'two3': ('down', 'down', 'out', 'out'), 'two4': ('out', 'out', 'out', 'out'), 'two5': ('?', '?', 'out', 'out'), 'two5a': ('up', 'up', 'out', 'out')}
+[{'s': 0, 'e': 3, 'q': 4, 'core': [1, 3], 'outer': [0, 4]}, {'s': 4, 'e': 7, 'q': 8, 'core': [8, 9], 'outer': [4, 10]}]
+{'strong/strong': Counter({'eligible': 22, 'unknown': 14, 'out': 14, 'up': 8, 'down': 6, 'forced_member': 6}), 'strong/weak': Counter({'eligible': 26, 'unknown': 14, 'out': 14, 'down': 8, 'up': 6, 'forced_member': 2}), 'weak/strong': Counter({'eligible': 34, 'unknown': 23, 'out': 23, 'down': 12, 'forced_member': 12, 'up': 11}), 'weak/weak': Counter({'eligible': 52, 'unknown': 33, 'out': 33, 'down': 20, 'forced_member': 14, 'up': 13}), 'random': Counter({'eligible': 31116, 'unknown': 23836, 'out': 23836, 'forced_member': 16556, 'up': 12042, 'down': 11794})}
+{'strong/strong': Counter({'above': 4, 'unknown': 2, 'up': 2, 'out': 2}), 'strong/weak': Counter(), 'weak/strong': Counter(), 'weak/weak': Counter({'above': 4, 'unknown': 2, 'down': 2, 'out': 2}), 'random': Counter({'above': 9526, 'unknown': 4841, 'out': 4841, 'down': 2459, 'up': 2382, 'cross': 156})}
+{'strong/strong': Counter({'comparisons': 918, 'open': 187}), 'strong/weak': Counter({'comparisons': 986, 'open': 207}), 'weak/strong': Counter({'comparisons': 2349, 'open': 370}), 'weak/weak': Counter({'comparisons': 4134, 'open': 499}), 'random': Counter({'comparisons': 801917, 'open': 301951}), 'overshoot': Counter({'comparisons': 47236, 'open': 26061}), 'hand': Counter({'comparisons': 207, 'open': 78})}
+case differences 1 []
+case differences 3 ['rise', 'fall', 'up3', 'open']
+real totals {'A_?': 84, 'B_?': 4, 'blocks': 8387, 'A_B_diff': 985}
+real bounds {'cuts': 270, 'later_comparisons': 9427, 'changed_after_one': 43}
+synthetic 801917 23836 4841

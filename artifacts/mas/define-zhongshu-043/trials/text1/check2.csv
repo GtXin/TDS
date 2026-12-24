@@ -1,0 +1,11 @@
+token,verdict,reason
+C201,conflicts,周五即使高于上界仍不结束。
+C202,follows,周五无条件不结束。
+C203,outside,图色无关结束。
+C204,silent,非周五收低于下界没有规定。
+C205,conflicts,等于上界仍在闭区间内。
+C206,follows,周五和其余日期区间内均不结束。
+C207,outside,交投清淡与结束判据无关。
+C208,outside,休息建议不定区间结束。
+C209,follows,非周五且16高于15。
+C210,swallowed,待验命题因周五一律排除已成立。

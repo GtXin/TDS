@@ -1,0 +1,7 @@
+strong 1 1194 480
+weak 1 1428 682
+Direct raw snapshots []
+strong/strong Counter({'bars': 500, 'previous_prices': 500, 'different': 3, 'evidence_or_source_alone': 2, 'added': 1}) first changes []
+strong/weak Counter({'bars': 500, 'previous_prices': 500, 'different': 3, 'evidence_or_source_alone': 2, 'added': 1}) first changes []
+weak/strong Counter({'bars': 500, 'previous_prices': 500, 'different': 5, 'added': 2, 'evidence_or_source_alone': 2, 'redrawn': 1}) first changes [360]
+weak/weak Counter({'bars': 500, 'previous_prices': 500, 'different': 6, 'added': 4, 'evidence_or_source_alone': 2}) first changes []

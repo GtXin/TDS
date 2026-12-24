@@ -1,0 +1,55 @@
+{
+  "A": {
+    "pairs": {
+      "fits / fits": 177,
+      "outside / outside": 1130,
+      "fits / outside": 9,
+      "follows / follows": 100,
+      "conflicts / conflicts": 35,
+      "outside / fits": 23,
+      "silent / fits": 22,
+      "fits / follows": 8,
+      "follows / conflicts": 4,
+      "fits / conflicts": 6,
+      "follows / outside": 5,
+      "follows / fits": 3,
+      "silent / silent": 9,
+      "fits / silent": 1,
+      "outside / follows": 5,
+      "conflicts / follows": 3,
+      "conflicts / outside": 1,
+      "silent / conflicts": 1,
+      "silent / outside": 2
+    },
+    "disagree": 93,
+    "actions": 84,
+    "unresolved_difference": 40,
+    "inherited_any": 40
+  },
+  "B": {
+    "pairs": {
+      "fits / fits": 177,
+      "outside / outside": 1130,
+      "fits / outside": 9,
+      "follows / follows": 105,
+      "conflicts / conflicts": 32,
+      "outside / fits": 23,
+      "silent / fits": 22,
+      "fits / follows": 8,
+      "follows / conflicts": 5,
+      "fits / conflicts": 6,
+      "follows / outside": 5,
+      "follows / fits": 3,
+      "silent / silent": 9,
+      "fits / silent": 1,
+      "outside / follows": 5,
+      "conflicts / outside": 1,
+      "silent / conflicts": 1,
+      "silent / outside": 2
+    },
+    "disagree": 91,
+    "actions": 79,
+    "unresolved_difference": 38,
+    "inherited_any": 40
+  }
+}

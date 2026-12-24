@@ -1,0 +1,12 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID,PriorityRank
+1,Daily Prices and Share Volume,,DATA,6
+2,Calendar and Trading Days,,DATA,7
+3,Height From Closing Price,1,PLAY,1
+4,Gaps From Missing Days,2,PLAY,2
+5,Colour From Open and Close,1,PLAY,4
+6,Two Weekend Jumps,3|4|5,PLAY,3
+7,Stars From Section Volume Peaks,1|2,PLAY,5
+8,Optional Stars and Closing Bell,6|7,PLAY,8
+9,Chart Styles and Replay,1,VIEW,10
+10,Map and Price Line,3|4|9,VIEW,11
+11,Scope of Route Tests,8,TEST,9

@@ -1,0 +1,11 @@
+token,verdict,reason
+C201,conflicts,周五一律不结束
+C202,follows,周五不受收盘价影响
+C203,outside,图表颜色无关
+C204,silent,非周五收在下方缺判据
+C205,conflicts,上界包含在不结束的区间中
+C206,follows,周五无条件不结束而其他日子在内部也不结束
+C207,outside,成交量无关
+C208,outside,午休安排无关
+C209,follows,非周五且收在上方
+C210,swallowed,周五排除直接保证待验命题

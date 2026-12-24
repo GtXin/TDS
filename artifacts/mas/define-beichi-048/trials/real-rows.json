@@ -1,0 +1,812 @@
+[
+  {
+    "source": "strong/strong",
+    "p": 1,
+    "z": 4,
+    "q": 9,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/strong",
+    "p": 1,
+    "z": 4,
+    "q": 9,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/strong",
+    "p": 4,
+    "z": 9,
+    "q": 13,
+    "mode": "A",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1187,
+      1539,
+      755703618
+    ],
+    "X": [
+      1813,
+      2557,
+      1801651761
+    ],
+    "m": -1045948143,
+    "delta": 1
+  },
+  {
+    "source": "strong/strong",
+    "p": 4,
+    "z": 9,
+    "q": 13,
+    "mode": "B",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1230.4823529411765,
+      1539.0,
+      574229396
+    ],
+    "X": [
+      1999.0,
+      2557,
+      1345390910
+    ],
+    "m": -771161514,
+    "delta": 1
+  },
+  {
+    "source": "strong/strong",
+    "p": 9,
+    "z": 13,
+    "q": 20,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/strong",
+    "p": 9,
+    "z": 13,
+    "q": 20,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/strong",
+    "p": 13,
+    "z": 20,
+    "q": 25,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/strong",
+    "p": 13,
+    "z": 20,
+    "q": 25,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/strong",
+    "p": 20,
+    "z": 25,
+    "q": 36,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/strong",
+    "p": 20,
+    "z": 25,
+    "q": 36,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/strong",
+    "p": 25,
+    "z": 36,
+    "q": 41,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/strong",
+    "p": 25,
+    "z": 36,
+    "q": 41,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/strong",
+    "p": 36,
+    "z": 41,
+    "q": 51,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/strong",
+    "p": 36,
+    "z": 41,
+    "q": 51,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 1,
+    "z": 4,
+    "q": 9,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/weak",
+    "p": 1,
+    "z": 4,
+    "q": 9,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/weak",
+    "p": 4,
+    "z": 9,
+    "q": 15,
+    "mode": "A",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1187,
+      1539,
+      755703618
+    ],
+    "X": [
+      2054,
+      2557,
+      1217412696
+    ],
+    "m": -461709078,
+    "delta": 1
+  },
+  {
+    "source": "strong/weak",
+    "p": 4,
+    "z": 9,
+    "q": 15,
+    "mode": "B",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1230.4823529411765,
+      1539.0,
+      574229396
+    ],
+    "X": [
+      2209.2312138728325,
+      2557,
+      988615986
+    ],
+    "m": -414386590,
+    "delta": 1
+  },
+  {
+    "source": "strong/weak",
+    "p": 9,
+    "z": 15,
+    "q": 22,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 9,
+    "z": 15,
+    "q": 22,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 15,
+    "z": 22,
+    "q": 27,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 15,
+    "z": 22,
+    "q": 27,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 22,
+    "z": 27,
+    "q": 38,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 22,
+    "z": 27,
+    "q": 38,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 27,
+    "z": 38,
+    "q": 45,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/weak",
+    "p": 27,
+    "z": 38,
+    "q": 45,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "strong/weak",
+    "p": 38,
+    "z": 45,
+    "q": 55,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "strong/weak",
+    "p": 38,
+    "z": 45,
+    "q": 55,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 1,
+    "z": 6,
+    "q": 11,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 1,
+    "z": 6,
+    "q": 11,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 6,
+    "z": 11,
+    "q": 21,
+    "mode": "A",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1187,
+      1407,
+      398319739
+    ],
+    "X": [
+      2336,
+      2733,
+      1057781176
+    ],
+    "m": -659461437,
+    "delta": 1
+  },
+  {
+    "source": "weak/strong",
+    "p": 6,
+    "z": 11,
+    "q": 21,
+    "mode": "B",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1222.8139534883721,
+      1407.0,
+      300312175
+    ],
+    "X": [
+      2381.7241379310344,
+      2733,
+      982893772
+    ],
+    "m": -682581597,
+    "delta": 1
+  },
+  {
+    "source": "weak/strong",
+    "p": 11,
+    "z": 21,
+    "q": 24,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 11,
+    "z": 21,
+    "q": 24,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 21,
+    "z": 24,
+    "q": 35,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 21,
+    "z": 24,
+    "q": 35,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 24,
+    "z": 35,
+    "q": 40,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 24,
+    "z": 35,
+    "q": 40,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 35,
+    "z": 40,
+    "q": 43,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 35,
+    "z": 40,
+    "q": 43,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 40,
+    "z": 43,
+    "q": 48,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 40,
+    "z": 43,
+    "q": 48,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 43,
+    "z": 48,
+    "q": 57,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 43,
+    "z": 48,
+    "q": 57,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/strong",
+    "p": 48,
+    "z": 57,
+    "q": 61,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 48,
+    "z": 57,
+    "q": 61,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 57,
+    "z": 61,
+    "q": 75,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/strong",
+    "p": 57,
+    "z": 61,
+    "q": 75,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 0,
+    "z": 3,
+    "q": 7,
+    "mode": "A",
+    "y": "no",
+    "reason": "power",
+    "E": [
+      270,
+      324,
+      404871338
+    ],
+    "X": [
+      488,
+      872,
+      529087535
+    ],
+    "m": -124216197,
+    "delta": -1
+  },
+  {
+    "source": "weak/weak",
+    "p": 0,
+    "z": 3,
+    "q": 7,
+    "mode": "B",
+    "y": "no",
+    "reason": "power",
+    "E": [
+      285.31636363636363,
+      324.0,
+      375142048
+    ],
+    "X": [
+      509.84615384615387,
+      872,
+      479752083
+    ],
+    "m": -104610035,
+    "delta": -1
+  },
+  {
+    "source": "weak/weak",
+    "p": 3,
+    "z": 7,
+    "q": 12,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 3,
+    "z": 7,
+    "q": 12,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 7,
+    "z": 12,
+    "q": 22,
+    "mode": "A",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1187,
+      1407,
+      398319739
+    ],
+    "X": [
+      2336,
+      2557,
+      791131986
+    ],
+    "m": -392812247,
+    "delta": 1
+  },
+  {
+    "source": "weak/weak",
+    "p": 7,
+    "z": 12,
+    "q": 22,
+    "mode": "B",
+    "y": "no",
+    "reason": "short",
+    "E": [
+      1222.8139534883721,
+      1407.0,
+      300312175
+    ],
+    "X": [
+      2359.2727272727275,
+      2557,
+      724001539
+    ],
+    "m": -423689364,
+    "delta": 1
+  },
+  {
+    "source": "weak/weak",
+    "p": 12,
+    "z": 22,
+    "q": 27,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 12,
+    "z": 22,
+    "q": 27,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 22,
+    "z": 27,
+    "q": 38,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 22,
+    "z": 27,
+    "q": 38,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 27,
+    "z": 38,
+    "q": 41,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 27,
+    "z": 38,
+    "q": 41,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 38,
+    "z": 41,
+    "q": 45,
+    "mode": "A",
+    "y": "no",
+    "reason": "power",
+    "E": [
+      4534,
+      4696,
+      288956950
+    ],
+    "X": [
+      4941,
+      5437,
+      833617041
+    ],
+    "m": -544660091,
+    "delta": -1
+  },
+  {
+    "source": "weak/weak",
+    "p": 38,
+    "z": 41,
+    "q": 45,
+    "mode": "B",
+    "y": "no",
+    "reason": "power",
+    "E": [
+      4595.152317880795,
+      4760.235294117647,
+      173595133
+    ],
+    "X": [
+      4979.021052631579,
+      5437,
+      716065072
+    ],
+    "m": -542469939,
+    "delta": -1
+  },
+  {
+    "source": "weak/weak",
+    "p": 41,
+    "z": 45,
+    "q": 48,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 41,
+    "z": 45,
+    "q": 48,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 45,
+    "z": 48,
+    "q": 53,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 45,
+    "z": 48,
+    "q": 53,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 48,
+    "z": 53,
+    "q": 62,
+    "mode": "A",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 48,
+    "z": 53,
+    "q": 62,
+    "mode": "B",
+    "y": "no",
+    "reason": "opposite"
+  },
+  {
+    "source": "weak/weak",
+    "p": 53,
+    "z": 62,
+    "q": 66,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 53,
+    "z": 62,
+    "q": 66,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 62,
+    "z": 66,
+    "q": 75,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 62,
+    "z": 66,
+    "q": 75,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 66,
+    "z": 75,
+    "q": 82,
+    "mode": "A",
+    "y": "no",
+    "reason": "overlap"
+  },
+  {
+    "source": "weak/weak",
+    "p": 66,
+    "z": 75,
+    "q": 82,
+    "mode": "B",
+    "y": "no",
+    "reason": "overlap"
+  }
+]

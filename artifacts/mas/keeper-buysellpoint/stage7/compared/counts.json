@@ -1,0 +1,31 @@
+{
+  "left_A": {
+    "outside": 925,
+    "fits": 270,
+    "conflicts": 26,
+    "follows": 49
+  },
+  "left_B": {
+    "outside": 925,
+    "fits": 270,
+    "conflicts": 25,
+    "follows": 50
+  },
+  "right_A": {
+    "outside": 962,
+    "fits": 243,
+    "swallowed": 7,
+    "conflicts": 24,
+    "follows": 34
+  },
+  "right_B": {
+    "outside": 962,
+    "fits": 243,
+    "swallowed": 7,
+    "conflicts": 21,
+    "follows": 37
+  },
+  "verdict_differences": 139,
+  "inherited_flag_differences": 54,
+  "requested_rereads": 44
+}

@@ -1,0 +1,10 @@
+Input 0..3, up to 7 segments
+paths by length {0: 1, 1: 30, 2: 162, 3: 864, 4: 4698, 5: 25434, 6: 138348, 7: 751518}
+paths 921055 including empty input
+valid questions per proposal 25647624
+{'AP': 229634, 'AY': 9060, 'BP': 109872, 'BY': 5566, 'closed_at_four': 1060, 'excluded_by_first_P': 119762, 'excluded_by_first_Y': 3494, 'point_core': 21258, 'touch': 153874}
+Input 0..4, up to 5 segments
+paths by length {0: 1, 1: 70, 2: 682, 3: 6624, 4: 65634, 5: 648266}
+paths 721277 including empty input
+valid questions per proposal 8186244
+{'AP': 186462, 'AY': 5334, 'BP': 186462, 'BY': 5334, 'closed_at_four': 1640, 'interior_price': 346, 'point_core': 14050, 'touch': 46056}

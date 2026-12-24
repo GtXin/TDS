@@ -1,0 +1,481 @@
+{
+  "cases": {
+    "prefix": 387,
+    "answers.A": 68,
+    "answers.B": 68,
+    "paths": 36,
+    "witness.A": 26,
+    "witness.B": 24
+  },
+  "real": {
+    "prefix": 282,
+    "answers.A": 1318,
+    "answers.B": 1318,
+    "paths": 4,
+    "witness.B": 1
+  },
+  "random": {
+    "prefix": 246443,
+    "answers.A": 143716,
+    "answers.B": 143716,
+    "paths": 10000,
+    "witness.A": 413,
+    "witness.B": 484
+  },
+  "raw": {
+    "strong/strong": {
+      "revisions_including_w": 19,
+      "shrinking_output": 0,
+      "changes": [
+        {
+          "x": 0,
+          "verdicts": [
+            [],
+            []
+          ],
+          "segments": 0
+        },
+        {
+          "x": 5497,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 29
+        },
+        {
+          "x": 5498,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 29
+        },
+        {
+          "x": 5499,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 29
+        },
+        {
+          "x": 10059,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 53
+        }
+      ]
+    },
+    "strong/weak": {
+      "revisions_including_w": 19,
+      "shrinking_output": 0,
+      "changes": [
+        {
+          "x": 0,
+          "verdicts": [
+            [],
+            []
+          ],
+          "segments": 0
+        },
+        {
+          "x": 5497,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 31
+        },
+        {
+          "x": 5498,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 31
+        },
+        {
+          "x": 5499,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 31
+        },
+        {
+          "x": 10059,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 57
+        }
+      ]
+    },
+    "weak/strong": {
+      "revisions_including_w": 19,
+      "shrinking_output": 0,
+      "changes": [
+        {
+          "x": 0,
+          "verdicts": [
+            [],
+            []
+          ],
+          "segments": 0
+        },
+        {
+          "x": 5497,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 42
+        },
+        {
+          "x": 5498,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 42
+        },
+        {
+          "x": 5499,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 42
+        },
+        {
+          "x": 10059,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 79
+        }
+      ]
+    },
+    "weak/weak": {
+      "revisions_including_w": 18,
+      "shrinking_output": 1,
+      "changes": [
+        {
+          "x": 0,
+          "verdicts": [
+            [],
+            []
+          ],
+          "segments": 0
+        },
+        {
+          "x": 729,
+          "verdicts": [
+            [
+              "wait"
+            ],
+            [
+              "wait"
+            ]
+          ],
+          "segments": 8
+        },
+        {
+          "x": 744,
+          "verdicts": [
+            [],
+            []
+          ],
+          "segments": 6
+        },
+        {
+          "x": 837,
+          "verdicts": [
+            [
+              "no"
+            ],
+            [
+              "wait"
+            ]
+          ],
+          "segments": 8
+        },
+        {
+          "x": 903,
+          "verdicts": [
+            [
+              "no"
+            ],
+            [
+              "no"
+            ]
+          ],
+          "segments": 9
+        },
+        {
+          "x": 5497,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 47
+        },
+        {
+          "x": 5498,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 47
+        },
+        {
+          "x": 5499,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 47
+        },
+        {
+          "x": 10059,
+          "verdicts": [
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ]
+          ],
+          "segments": 89
+        }
+      ]
+    }
+  }
+}

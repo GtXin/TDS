@@ -1,0 +1,15 @@
+# WX051 · Brief
+
+The reader wants to see what playing stock data means. Summarize the path from the two visual proposals in WX047 through Fieldwork to the playable Bellbound course. The requested form is a short English engineering memo with the Nakamoto writer profile throughout, including limits. The request for Nakamoto supersedes the default second voice. A reader can read a calendar and a price in dollars, subtract two numbers, count days and compare heights. Explain open, close and volume as needed. No calculus, algebra beyond arithmetic, physics, game engine, trading or Chan background is assumed.
+
+Follow a single AAPL course. Show what price sets, what the calendar sets, why the colour can disagree with a change in height, what earns a star and what ends a run. Distinguish the historical exercise, the proposal and the traversability test from human evidence, trading signals and the Chan specification. Prefer an actual playable frame to a mockup. Include the art direction and how to start or inspect the course. This is a summary, not a trading tutorial or a request to revise the game. The game is original.
+
+TDS local evidence, read only
+- docs/memo/memoWX_047_ChanVisualStyle.md
+- artifacts/mas/market-workshop/README.md and finance-charts-apple.csv, the preserved Plotly Apple example. Use the supplied Close, unadjusted, quoted to the nearest cent, in USD. Use AAPL for Apple.
+- artifacts/mas/bellbound/README.md, core.js, play.js, interface.js, boot.js, terrain.js, build.py, check_routes.cjs, routes.json, test_browser.py, stills, gameplay.mp4 and index.html
+- mas/tasks/20261224-bellbound.md. Source and test provenance in these records may be followed directly. The supplied studies cover the game references. No new literature survey, trading advice or external outreach.
+
+The user selected 0051, WX051 in the three-digit TDS series. New memo with no previous outline or text. Use 000 — Background with a 000-a reading tree, 001 for the course and 002 for the test. Final labels follow research. Keep the body about 250–380 words. Cite in order of first use with [1] style markers next to claims and relative links under ## References. Use TDS memo 006 and the WX049 Markdown image convention. No conversations, author attribution, process narration or paragraphs about writing skills. No semicolons or explanatory colons. Use a single concrete chain of events. Assume the 2026-12-24 version of the prototype.
+
+Target docs/memo/memoWX_051_Bellbound.md and .pdf, pictures under docs/memo/memoWX_051_Bellbound/. Work under artifacts/mas/memo051-bellbound/ in place of the source workspace temp directory, editable assets in src/, calculation evidence in build/, reviews in reviews/. Draft links resolve from the final memo directory. New outputs only in the individually assigned locations. Codex hosts the sequential roles from ../obisidianCodex2MD/.claude/agents/ and their referenced skills. Do not change the adjacent repository. The coordinator alone integrates the canonical files, index, task, memory and repository log for all roles.

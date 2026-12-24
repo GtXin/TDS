@@ -1,0 +1,286 @@
+{
+  "stage": "open first independent readings",
+  "scope": "Counts exclude all checks and insertions. Disagreements compare verdicts. Inheritance is counted separately.",
+  "reviewers": {
+    "text1": {
+      "checks": {
+        "check1": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        },
+        "check2": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        }
+      },
+      "controls": {
+        "part1_A": {
+          "correct": 10,
+          "total": 10
+        },
+        "part1_B": {
+          "correct": 10,
+          "total": 10
+        },
+        "part1_any_error_rows": 0,
+        "part2_A": {
+          "correct": 10,
+          "total": 10
+        },
+        "part2_B": {
+          "correct": 10,
+          "total": 10
+        },
+        "part2_any_error_rows": 0
+      },
+      "results": {
+        "A": {
+          "verdicts": {
+            "swallowed": 0,
+            "outside": 983,
+            "conflicts": 28,
+            "silent": 0,
+            "follows": 71,
+            "fits": 143
+          },
+          "inherited": {
+            "swallowed": 0,
+            "outside": 0,
+            "conflicts": 5,
+            "silent": 0,
+            "follows": 0,
+            "fits": 0
+          },
+          "inherited_total": 5,
+          "actionable": 28
+        },
+        "B": {
+          "verdicts": {
+            "swallowed": 0,
+            "outside": 983,
+            "conflicts": 26,
+            "silent": 0,
+            "follows": 73,
+            "fits": 143
+          },
+          "inherited": {
+            "swallowed": 0,
+            "outside": 0,
+            "conflicts": 5,
+            "silent": 0,
+            "follows": 0,
+            "fits": 0
+          },
+          "inherited_total": 5,
+          "actionable": 26
+        }
+      },
+      "eligible": true
+    },
+    "text2": {
+      "checks": {
+        "check1": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        },
+        "check2": {
+          "correct": 10,
+          "total": 10,
+          "both_faults_found": true
+        }
+      },
+      "controls": {
+        "part1_A": {
+          "correct": 10,
+          "total": 10
+        },
+        "part1_B": {
+          "correct": 10,
+          "total": 10
+        },
+        "part1_any_error_rows": 0,
+        "part2_A": {
+          "correct": 10,
+          "total": 10
+        },
+        "part2_B": {
+          "correct": 10,
+          "total": 10
+        },
+        "part2_any_error_rows": 0
+      },
+      "results": {
+        "A": {
+          "verdicts": {
+            "swallowed": 0,
+            "outside": 1009,
+            "conflicts": 24,
+            "silent": 0,
+            "follows": 79,
+            "fits": 113
+          },
+          "inherited": {
+            "swallowed": 0,
+            "outside": 0,
+            "conflicts": 8,
+            "silent": 0,
+            "follows": 5,
+            "fits": 0
+          },
+          "inherited_total": 13,
+          "actionable": 24
+        },
+        "B": {
+          "verdicts": {
+            "swallowed": 0,
+            "outside": 1009,
+            "conflicts": 27,
+            "silent": 0,
+            "follows": 76,
+            "fits": 113
+          },
+          "inherited": {
+            "swallowed": 0,
+            "outside": 0,
+            "conflicts": 8,
+            "silent": 0,
+            "follows": 5,
+            "fits": 0
+          },
+          "inherited_total": 13,
+          "actionable": 27
+        }
+      },
+      "eligible": true
+    }
+  },
+  "comparison": {
+    "A": {
+      "author_rows": 1225,
+      "same": 1168,
+      "different": 57,
+      "actionable_both": 20,
+      "actionable_only_one": 12,
+      "actionable_union": 32,
+      "actionable_differences": 12,
+      "inherited_disagreements": 8,
+      "paired": {
+        "swallowed": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "outside": {
+          "swallowed": 0,
+          "outside": 974,
+          "conflicts": 1,
+          "silent": 0,
+          "follows": 5,
+          "fits": 3
+        },
+        "conflicts": {
+          "swallowed": 0,
+          "outside": 3,
+          "conflicts": 20,
+          "silent": 0,
+          "follows": 5,
+          "fits": 0
+        },
+        "silent": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "follows": {
+          "swallowed": 0,
+          "outside": 3,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 66,
+          "fits": 2
+        },
+        "fits": {
+          "swallowed": 0,
+          "outside": 29,
+          "conflicts": 3,
+          "silent": 0,
+          "follows": 3,
+          "fits": 108
+        }
+      }
+    },
+    "B": {
+      "author_rows": 1225,
+      "same": 1168,
+      "different": 57,
+      "actionable_both": 21,
+      "actionable_only_one": 11,
+      "actionable_union": 32,
+      "actionable_differences": 11,
+      "inherited_disagreements": 8,
+      "paired": {
+        "swallowed": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "outside": {
+          "swallowed": 0,
+          "outside": 974,
+          "conflicts": 2,
+          "silent": 0,
+          "follows": 4,
+          "fits": 3
+        },
+        "conflicts": {
+          "swallowed": 0,
+          "outside": 1,
+          "conflicts": 21,
+          "silent": 0,
+          "follows": 4,
+          "fits": 0
+        },
+        "silent": {
+          "swallowed": 0,
+          "outside": 0,
+          "conflicts": 0,
+          "silent": 0,
+          "follows": 0,
+          "fits": 0
+        },
+        "follows": {
+          "swallowed": 0,
+          "outside": 5,
+          "conflicts": 1,
+          "silent": 0,
+          "follows": 65,
+          "fits": 2
+        },
+        "fits": {
+          "swallowed": 0,
+          "outside": 29,
+          "conflicts": 3,
+          "silent": 0,
+          "follows": 3,
+          "fits": 108
+        }
+      }
+    }
+  },
+  "different_verdict_pairs": 114,
+  "reread_pairs": 23,
+  "reread_unique_rows": 13,
+  "control_pass_both": true
+}

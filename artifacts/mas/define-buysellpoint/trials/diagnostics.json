@@ -1,0 +1,2871 @@
+{
+ "constructed": {
+  "L61_prices": [
+   16,
+   11,
+   17,
+   10,
+   22,
+   18,
+   24,
+   10,
+   15
+  ],
+  "L61_bases": {
+   "66": {
+    "rows": [
+     {
+      "start": 66,
+      "core": [
+       11,
+       16
+      ],
+      "attempts": [
+       [
+        68,
+        "S",
+        -11
+       ],
+       [
+        69,
+        "B",
+        2
+       ]
+      ],
+      "closed": true,
+      "terminal": 69,
+      "confirmation": 70,
+      "point": 71,
+      "side": "B",
+      "price": 18,
+      "end": 18,
+      "raw_end": 5,
+      "reused_third": false,
+      "first_departure": false,
+      "first_same_side": true
+     },
+     {
+      "start": 70,
+      "core": [
+       18,
+       22
+      ],
+      "attempts": [
+       [
+        72,
+        "S",
+        3
+       ]
+      ],
+      "closed": true,
+      "terminal": 72,
+      "confirmation": 73,
+      "point": 74,
+      "side": "S",
+      "price": 15,
+      "end": 15,
+      "raw_end": 8,
+      "reused_third": true,
+      "first_departure": true,
+      "first_same_side": true
+     }
+    ],
+    "groups": [
+     [
+      "up",
+      [
+       0,
+       1
+      ],
+      false
+     ]
+    ],
+    "outers": [
+     [
+      10,
+      17
+     ],
+     [
+      18,
+      24
+     ]
+    ]
+   },
+   "69": {
+    "rows": [
+     {
+      "start": 69,
+      "core": [
+       18,
+       22
+      ],
+      "attempts": [
+       [
+        71,
+        "B",
+        -12
+       ],
+       [
+        72,
+        "S",
+        3
+       ]
+      ],
+      "closed": true,
+      "terminal": 72,
+      "confirmation": 73,
+      "point": 74,
+      "side": "S",
+      "price": 15,
+      "end": 15,
+      "raw_end": 8,
+      "reused_third": false,
+      "first_departure": false,
+      "first_same_side": true
+     }
+    ],
+    "groups": [
+     [
+      "panzheng",
+      [
+       0
+      ],
+      false
+     ]
+    ],
+    "outers": [
+     [
+      10,
+      24
+     ]
+    ]
+   },
+   "70": {
+    "rows": [
+     {
+      "start": 70,
+      "core": [
+       18,
+       22
+      ],
+      "attempts": [
+       [
+        72,
+        "S",
+        3
+       ]
+      ],
+      "closed": true,
+      "terminal": 72,
+      "confirmation": 73,
+      "point": 74,
+      "side": "S",
+      "price": 15,
+      "end": 15,
+      "raw_end": 8,
+      "reused_third": true,
+      "first_departure": true,
+      "first_same_side": true
+     }
+    ],
+    "groups": [
+     [
+      "panzheng",
+      [
+       0
+      ],
+      false
+     ]
+    ],
+    "outers": [
+     [
+      18,
+      24
+     ]
+    ]
+   }
+  },
+  "WX046_E7_failure": "segments must share one continuous alternating snapshot",
+  "amended": {
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      24,
+      27
+     ],
+     "attempts": [
+      [
+       4,
+       "S",
+       3
+      ]
+     ],
+     "closed": true,
+     "terminal": 4,
+     "confirmation": 5,
+     "point": 6,
+     "side": "S",
+     "price": 21,
+     "end": 21,
+     "raw_end": 6,
+     "reused_third": false,
+     "first_departure": true,
+     "first_same_side": true
+    },
+    {
+     "start": 6,
+     "core": [
+      13,
+      16
+     ],
+     "attempts": [
+      [
+       10,
+       "S",
+       -7
+      ],
+      [
+       11,
+       "B",
+       1
+      ]
+     ],
+     "closed": true,
+     "terminal": 11,
+     "confirmation": 12,
+     "point": 13,
+     "side": "B",
+     "price": 17,
+     "end": 17,
+     "raw_end": 13,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": true
+    }
+   ],
+   "groups": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     22,
+     30
+    ],
+    [
+     8,
+     21
+    ]
+   ]
+  },
+  "amended_prices": [
+   30,
+   22,
+   27,
+   24,
+   26,
+   18,
+   21,
+   12,
+   16,
+   13,
+   15,
+   8,
+   20,
+   17
+  ],
+  "WX046_E7_prices": [
+   30,
+   22,
+   27,
+   24,
+   26,
+   18,
+   21,
+   12,
+   16,
+   13,
+   8,
+   20,
+   17
+  ],
+  "ordinary": {
+   "prices": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    17
+   ],
+   "actual": {},
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      13,
+      16
+     ],
+     "attempts": [
+      [
+       3,
+       "B",
+       1
+      ]
+     ],
+     "closed": true,
+     "terminal": 3,
+     "confirmation": 4,
+     "point": 5,
+     "side": "B",
+     "price": 17,
+     "end": 17,
+     "raw_end": 5,
+     "reused_third": false,
+     "first_departure": true,
+     "first_same_side": true
+    }
+   ],
+   "groups": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     12,
+     18
+    ]
+   ]
+  },
+  "inward": {
+   "prices": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    17
+   ],
+   "actual": {
+    "4": [
+     16,
+     20
+    ]
+   },
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      13,
+      16
+     ],
+     "attempts": [
+      [
+       3,
+       "B",
+       0
+      ]
+     ],
+     "closed": false,
+     "terminal": null,
+     "confirmation": null
+    }
+   ],
+   "groups": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     12,
+     20
+    ]
+   ]
+  },
+  "interior": {
+   "prices": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    18
+   ],
+   "actual": {
+    "4": [
+     17,
+     20
+    ]
+   },
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      13,
+      16
+     ],
+     "attempts": [
+      [
+       3,
+       "B",
+       1
+      ]
+     ],
+     "closed": true,
+     "terminal": 3,
+     "confirmation": 4,
+     "point": 5,
+     "side": "B",
+     "price": 17,
+     "end": 18,
+     "raw_end": 5,
+     "reused_third": false,
+     "first_departure": true,
+     "first_same_side": true
+    }
+   ],
+   "groups": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     12,
+     18
+    ]
+   ]
+  },
+  "touch": {
+   "prices": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    16
+   ],
+   "actual": {},
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      13,
+      16
+     ],
+     "attempts": [
+      [
+       3,
+       "B",
+       0
+      ]
+     ],
+     "closed": false,
+     "terminal": null,
+     "confirmation": null
+    }
+   ],
+   "groups": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     12,
+     20
+    ]
+   ]
+  },
+  "retry": {
+   "prices": [
+    18,
+    12,
+    16,
+    13,
+    20,
+    15,
+    22,
+    18
+   ],
+   "actual": {},
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      13,
+      16
+     ],
+     "attempts": [
+      [
+       3,
+       "B",
+       -1
+      ],
+      [
+       5,
+       "B",
+       2
+      ]
+     ],
+     "closed": true,
+     "terminal": 5,
+     "confirmation": 6,
+     "point": 7,
+     "side": "B",
+     "price": 18,
+     "end": 18,
+     "raw_end": 7,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false
+    }
+   ],
+   "groups": [
+    [
+     "panzheng",
+     [
+      0
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     12,
+     20
+    ]
+   ]
+  },
+  "third_only": {
+   "prices": [
+    10,
+    16,
+    12,
+    20,
+    17,
+    25,
+    22,
+    30,
+    27,
+    35
+   ],
+   "actual": {},
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      12,
+      16
+     ],
+     "attempts": [
+      [
+       2,
+       "B",
+       1
+      ]
+     ],
+     "closed": true,
+     "terminal": 2,
+     "confirmation": 3,
+     "point": 4,
+     "side": "B",
+     "price": 17,
+     "end": 17,
+     "raw_end": 4,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true
+    },
+    {
+     "start": 4,
+     "core": [
+      22,
+      25
+     ],
+     "attempts": [
+      [
+       6,
+       "B",
+       2
+      ]
+     ],
+     "closed": true,
+     "terminal": 6,
+     "confirmation": 7,
+     "point": 8,
+     "side": "B",
+     "price": 27,
+     "end": 27,
+     "raw_end": 8,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true
+    }
+   ],
+   "groups": [
+    [
+     "up",
+     [
+      0,
+      1
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     10,
+     16
+    ],
+    [
+     17,
+     25
+    ]
+   ]
+  }
+ },
+ "snapshots": {
+  "strong/strong": {
+   "rows": [
+    {
+     "start": 1,
+     "core": [
+      2766.0,
+      2824.0
+     ],
+     "attempts": [
+      [
+       3,
+       "S",
+       111.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 3,
+     "confirmation": 4,
+     "point": 5,
+     "side": "S",
+     "price": 2655.0,
+     "end": 2655.0,
+     "raw_end": 810.0,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      810
+     ],
+     "evidence": 857,
+     "same_anchor": true
+    },
+    {
+     "start": 4,
+     "core": [
+      2616.0,
+      2655.0
+     ],
+     "attempts": [
+      [
+       6,
+       "B",
+       -42.0
+      ],
+      [
+       7,
+       "S",
+       -337.0
+      ],
+      [
+       8,
+       "B",
+       165.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 8,
+     "confirmation": 9,
+     "point": 10,
+     "side": "B",
+     "price": 2820.0,
+     "end": 2820.0,
+     "raw_end": 1607.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      1607
+     ],
+     "evidence": 1814,
+     "same_anchor": true
+    },
+    {
+     "start": 9,
+     "core": [
+      2867.0,
+      2953.0
+     ],
+     "attempts": [
+      [
+       12,
+       "B",
+       98.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 12,
+     "confirmation": 13,
+     "point": 14,
+     "side": "B",
+     "price": 3051.0,
+     "end": 3051.0,
+     "raw_end": 2522.0,
+     "reused_third": false,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      2522
+     ],
+     "evidence": 2561,
+     "same_anchor": true
+    },
+    {
+     "start": 13,
+     "core": [
+      3051.0,
+      3124.0
+     ],
+     "attempts": [
+      [
+       15,
+       "S",
+       -24.0
+      ],
+      [
+       17,
+       "S",
+       -36.0
+      ],
+      [
+       19,
+       "S",
+       52.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 19,
+     "confirmation": 20,
+     "point": 21,
+     "side": "S",
+     "price": 2999.0,
+     "end": 2999.0,
+     "raw_end": 3944.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      3944
+     ],
+     "evidence": 3984,
+     "same_anchor": true
+    },
+    {
+     "start": 20,
+     "core": [
+      2969.0,
+      2999.0
+     ],
+     "attempts": [
+      [
+       22,
+       "B",
+       -36.0
+      ],
+      [
+       23,
+       "S",
+       -221.0
+      ],
+      [
+       24,
+       "B",
+       28.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 24,
+     "confirmation": 25,
+     "point": 26,
+     "side": "B",
+     "price": 3027.0,
+     "end": 3027.0,
+     "raw_end": 4696.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      4696
+     ],
+     "evidence": 4798,
+     "same_anchor": true
+    },
+    {
+     "start": 25,
+     "core": [
+      3055.0,
+      3095.0
+     ],
+     "attempts": [
+      [
+       28,
+       "B",
+       -243.0
+      ],
+      [
+       29,
+       "S",
+       -30.0
+      ],
+      [
+       31,
+       "S",
+       -52.0
+      ],
+      [
+       32,
+       "B",
+       -107.0
+      ],
+      [
+       33,
+       "S",
+       -7.0
+      ],
+      [
+       35,
+       "S",
+       266.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 35,
+     "confirmation": 36,
+     "point": 37,
+     "side": "S",
+     "price": 2789.0,
+     "end": 2789.0,
+     "raw_end": 6294.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      6294
+     ],
+     "evidence": 6339,
+     "same_anchor": true
+    },
+    {
+     "start": 36,
+     "core": [
+      2736.0,
+      2789.0
+     ],
+     "attempts": [
+      [
+       38,
+       "B",
+       -74.0
+      ],
+      [
+       39,
+       "S",
+       -468.0
+      ],
+      [
+       40,
+       "B",
+       34.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 40,
+     "confirmation": 41,
+     "point": 42,
+     "side": "B",
+     "price": 2823.0,
+     "end": 2823.0,
+     "raw_end": 7980.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      7980
+     ],
+     "evidence": 8207,
+     "same_anchor": true
+    },
+    {
+     "start": 41,
+     "core": [
+      2965.0,
+      3034.0
+     ],
+     "attempts": [
+      [
+       44,
+       "B",
+       -72.0
+      ],
+      [
+       45,
+       "S",
+       -85.0
+      ],
+      [
+       46,
+       "B",
+       -74.0
+      ],
+      [
+       47,
+       "S",
+       -45.0
+      ],
+      [
+       49,
+       "S",
+       -135.0
+      ],
+      [
+       50,
+       "B",
+       5.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 50,
+     "confirmation": 51,
+     "point": 52,
+     "side": "B",
+     "price": 3039.0,
+     "end": 3039.0,
+     "raw_end": 9462.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      9462
+     ],
+     "evidence": 9494,
+     "same_anchor": true
+    }
+   ],
+   "groups": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      4
+     ],
+     true
+    ],
+    [
+     "down",
+     [
+      5,
+      6
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      7
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     2766.0,
+     3116.0
+    ],
+    [
+     2549.0,
+     2731.0
+    ],
+    [
+     2820.0,
+     2985.0
+    ],
+    [
+     2861.0,
+     3168.0
+    ],
+    [
+     2921.0,
+     3121.0
+    ],
+    [
+     2852.0,
+     3190.0
+    ],
+    [
+     2712.0,
+     2827.0
+    ],
+    [
+     2823.0,
+     3204.0
+    ]
+   ],
+   "stats": {
+    "formed": 8,
+    "touches": 0,
+    "closed": 8,
+    "S": 3,
+    "third_as_exit": 1,
+    "first_attempt": 2,
+    "first_per_side": 2,
+    "anchor_differs_from_terminal_of_retest": 0,
+    "point_matches_end_price": 8,
+    "multihit": 0,
+    "B": 5
+   }
+  },
+  "strong/weak": {
+   "rows": [
+    {
+     "start": 1,
+     "core": [
+      2766.0,
+      2824.0
+     ],
+     "attempts": [
+      [
+       3,
+       "S",
+       111.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 3,
+     "confirmation": 4,
+     "point": 5,
+     "side": "S",
+     "price": 2655.0,
+     "end": 2655.0,
+     "raw_end": 810.0,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      810
+     ],
+     "evidence": 857,
+     "same_anchor": true
+    },
+    {
+     "start": 4,
+     "core": [
+      2616.0,
+      2655.0
+     ],
+     "attempts": [
+      [
+       6,
+       "B",
+       -42.0
+      ],
+      [
+       7,
+       "S",
+       -337.0
+      ],
+      [
+       8,
+       "B",
+       165.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 8,
+     "confirmation": 9,
+     "point": 10,
+     "side": "B",
+     "price": 2820.0,
+     "end": 2820.0,
+     "raw_end": 1607.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      1607
+     ],
+     "evidence": 1814,
+     "same_anchor": true
+    },
+    {
+     "start": 9,
+     "core": [
+      2867.0,
+      2953.0
+     ],
+     "attempts": [
+      [
+       12,
+       "B",
+       -131.0
+      ],
+      [
+       13,
+       "S",
+       -301.0
+      ],
+      [
+       14,
+       "B",
+       98.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 14,
+     "confirmation": 15,
+     "point": 16,
+     "side": "B",
+     "price": 3051.0,
+     "end": 3051.0,
+     "raw_end": 2522.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      2522
+     ],
+     "evidence": 2561,
+     "same_anchor": true
+    },
+    {
+     "start": 15,
+     "core": [
+      3051.0,
+      3124.0
+     ],
+     "attempts": [
+      [
+       17,
+       "S",
+       -24.0
+      ],
+      [
+       19,
+       "S",
+       -36.0
+      ],
+      [
+       21,
+       "S",
+       52.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 21,
+     "confirmation": 22,
+     "point": 23,
+     "side": "S",
+     "price": 2999.0,
+     "end": 2999.0,
+     "raw_end": 3944.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      3944
+     ],
+     "evidence": 3984,
+     "same_anchor": true
+    },
+    {
+     "start": 22,
+     "core": [
+      2969.0,
+      2999.0
+     ],
+     "attempts": [
+      [
+       24,
+       "B",
+       -36.0
+      ],
+      [
+       25,
+       "S",
+       -221.0
+      ],
+      [
+       26,
+       "B",
+       28.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 26,
+     "confirmation": 27,
+     "point": 28,
+     "side": "B",
+     "price": 3027.0,
+     "end": 3027.0,
+     "raw_end": 4696.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      4696
+     ],
+     "evidence": 4798,
+     "same_anchor": true
+    },
+    {
+     "start": 27,
+     "core": [
+      3055.0,
+      3095.0
+     ],
+     "attempts": [
+      [
+       30,
+       "B",
+       -243.0
+      ],
+      [
+       31,
+       "S",
+       -30.0
+      ],
+      [
+       33,
+       "S",
+       -52.0
+      ],
+      [
+       34,
+       "B",
+       -107.0
+      ],
+      [
+       35,
+       "S",
+       -7.0
+      ],
+      [
+       37,
+       "S",
+       266.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 37,
+     "confirmation": 38,
+     "point": 39,
+     "side": "S",
+     "price": 2789.0,
+     "end": 2789.0,
+     "raw_end": 6294.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      6294
+     ],
+     "evidence": 6339,
+     "same_anchor": true
+    },
+    {
+     "start": 38,
+     "core": [
+      2736.0,
+      2789.0
+     ],
+     "attempts": [
+      [
+       40,
+       "B",
+       -77.0
+      ],
+      [
+       41,
+       "S",
+       -73.0
+      ],
+      [
+       42,
+       "B",
+       -74.0
+      ],
+      [
+       43,
+       "S",
+       -468.0
+      ],
+      [
+       44,
+       "B",
+       34.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 44,
+     "confirmation": 45,
+     "point": 46,
+     "side": "B",
+     "price": 2823.0,
+     "end": 2823.0,
+     "raw_end": 7980.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      7980
+     ],
+     "evidence": 8207,
+     "same_anchor": true
+    },
+    {
+     "start": 45,
+     "core": [
+      2965.0,
+      3034.0
+     ],
+     "attempts": [
+      [
+       48,
+       "B",
+       -72.0
+      ],
+      [
+       49,
+       "S",
+       -85.0
+      ],
+      [
+       50,
+       "B",
+       -74.0
+      ],
+      [
+       51,
+       "S",
+       -45.0
+      ],
+      [
+       53,
+       "S",
+       -135.0
+      ],
+      [
+       54,
+       "B",
+       5.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 54,
+     "confirmation": 55,
+     "point": 56,
+     "side": "B",
+     "price": 3039.0,
+     "end": 3039.0,
+     "raw_end": 9462.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      9462
+     ],
+     "evidence": 9494,
+     "same_anchor": true
+    }
+   ],
+   "groups": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      4
+     ],
+     true
+    ],
+    [
+     "down",
+     [
+      5,
+      6
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      7
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     2766.0,
+     3116.0
+    ],
+    [
+     2549.0,
+     2731.0
+    ],
+    [
+     2820.0,
+     3025.0
+    ],
+    [
+     2861.0,
+     3168.0
+    ],
+    [
+     2921.0,
+     3121.0
+    ],
+    [
+     2852.0,
+     3190.0
+    ],
+    [
+     2712.0,
+     2827.0
+    ],
+    [
+     2823.0,
+     3204.0
+    ]
+   ],
+   "stats": {
+    "formed": 8,
+    "touches": 0,
+    "closed": 8,
+    "S": 3,
+    "third_as_exit": 1,
+    "first_attempt": 1,
+    "first_per_side": 1,
+    "anchor_differs_from_terminal_of_retest": 0,
+    "point_matches_end_price": 8,
+    "multihit": 0,
+    "B": 5
+   }
+  },
+  "weak/strong": {
+   "rows": [
+    {
+     "start": 1,
+     "core": [
+      2808.0,
+      2844.0
+     ],
+     "attempts": [
+      [
+       3,
+       "S",
+       -16.0
+      ],
+      [
+       5,
+       "S",
+       153.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 5,
+     "confirmation": 6,
+     "point": 7,
+     "side": "S",
+     "price": 2655.0,
+     "end": 2655.0,
+     "raw_end": 800.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      800
+     ],
+     "evidence": 849,
+     "same_anchor": true
+    },
+    {
+     "start": 6,
+     "core": [
+      2616.0,
+      2655.0
+     ],
+     "attempts": [
+      [
+       8,
+       "B",
+       -42.0
+      ],
+      [
+       9,
+       "S",
+       -255.0
+      ],
+      [
+       10,
+       "B",
+       128.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 10,
+     "confirmation": 11,
+     "point": 12,
+     "side": "B",
+     "price": 2783.0,
+     "end": 2783.0,
+     "raw_end": 1459.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      1459
+     ],
+     "evidence": 1542,
+     "same_anchor": true
+    },
+    {
+     "start": 11,
+     "core": [
+      2820.0,
+      2871.0
+     ],
+     "attempts": [
+      [
+       14,
+       "B",
+       -4.0
+      ],
+      [
+       16,
+       "B",
+       -49.0
+      ],
+      [
+       18,
+       "B",
+       -66.0
+      ],
+      [
+       19,
+       "S",
+       -348.0
+      ],
+      [
+       20,
+       "B",
+       133.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 20,
+     "confirmation": 21,
+     "point": 22,
+     "side": "B",
+     "price": 3004.0,
+     "end": 3004.0,
+     "raw_end": 2630.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      2630
+     ],
+     "evidence": 2738,
+     "same_anchor": true
+    },
+    {
+     "start": 21,
+     "core": [
+      3004.0,
+      3075.0
+     ],
+     "attempts": [
+      [
+       23,
+       "S",
+       26.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 23,
+     "confirmation": 24,
+     "point": 25,
+     "side": "S",
+     "price": 2978.0,
+     "end": 2978.0,
+     "raw_end": 3208.0,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      3208
+     ],
+     "evidence": 3228,
+     "same_anchor": true
+    },
+    {
+     "start": 24,
+     "core": [
+      2932.0,
+      2978.0
+     ],
+     "attempts": [
+      [
+       26,
+       "B",
+       -57.0
+      ],
+      [
+       27,
+       "S",
+       -44.0
+      ],
+      [
+       29,
+       "S",
+       -67.0
+      ],
+      [
+       30,
+       "B",
+       -9.0
+      ],
+      [
+       32,
+       "B",
+       -15.0
+      ],
+      [
+       34,
+       "B",
+       49.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 34,
+     "confirmation": 35,
+     "point": 36,
+     "side": "B",
+     "price": 3027.0,
+     "end": 3027.0,
+     "raw_end": 4696.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      4696
+     ],
+     "evidence": 4798,
+     "same_anchor": true
+    },
+    {
+     "start": 35,
+     "core": [
+      3055.0,
+      3095.0
+     ],
+     "attempts": [
+      [
+       38,
+       "B",
+       -188.0
+      ],
+      [
+       39,
+       "S",
+       79.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 39,
+     "confirmation": 40,
+     "point": 41,
+     "side": "S",
+     "price": 2976.0,
+     "end": 2976.0,
+     "raw_end": 5140.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": true,
+     "anchors": [
+      5140
+     ],
+     "evidence": 5498,
+     "same_anchor": true
+    },
+    {
+     "start": 40,
+     "core": [
+      2907.0,
+      2976.0
+     ],
+     "attempts": [
+      [
+       42,
+       "B",
+       55.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 42,
+     "confirmation": 43,
+     "point": 44,
+     "side": "B",
+     "price": 3031.0,
+     "end": 3031.0,
+     "raw_end": 5735.0,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      5735
+     ],
+     "evidence": 5768,
+     "same_anchor": true
+    },
+    {
+     "start": 43,
+     "core": [
+      3031.0,
+      3085.0
+     ],
+     "attempts": [
+      [
+       45,
+       "S",
+       -2.0
+      ],
+      [
+       47,
+       "S",
+       242.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 47,
+     "confirmation": 48,
+     "point": 49,
+     "side": "S",
+     "price": 2789.0,
+     "end": 2789.0,
+     "raw_end": 6294.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      6294
+     ],
+     "evidence": 6315,
+     "same_anchor": true
+    },
+    {
+     "start": 48,
+     "core": [
+      2736.0,
+      2789.0
+     ],
+     "attempts": [
+      [
+       50,
+       "B",
+       -49.0
+      ],
+      [
+       53,
+       "S",
+       -73.0
+      ],
+      [
+       54,
+       "B",
+       -74.0
+      ],
+      [
+       55,
+       "S",
+       -111.0
+      ],
+      [
+       56,
+       "B",
+       20.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 56,
+     "confirmation": 57,
+     "point": 58,
+     "side": "B",
+     "price": 2809.0,
+     "end": 2809.0,
+     "raw_end": 7385.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      7385
+     ],
+     "evidence": 7503,
+     "same_anchor": true
+    },
+    {
+     "start": 57,
+     "core": [
+      2823.0,
+      2847.0
+     ],
+     "attempts": [
+      [
+       60,
+       "B",
+       118.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 60,
+     "confirmation": 61,
+     "point": 62,
+     "side": "B",
+     "price": 2965.0,
+     "end": 2965.0,
+     "raw_end": 8250.0,
+     "reused_third": false,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      8250
+     ],
+     "evidence": 8291,
+     "same_anchor": true
+    },
+    {
+     "start": 61,
+     "core": [
+      2965.0,
+      3034.0
+     ],
+     "attempts": [
+      [
+       63,
+       "S",
+       -85.0
+      ],
+      [
+       64,
+       "B",
+       -74.0
+      ],
+      [
+       65,
+       "S",
+       -45.0
+      ],
+      [
+       67,
+       "S",
+       -2.0
+      ],
+      [
+       69,
+       "S",
+       -21.0
+      ],
+      [
+       71,
+       "S",
+       -24.0
+      ],
+      [
+       73,
+       "S",
+       -135.0
+      ],
+      [
+       74,
+       "B",
+       5.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 74,
+     "confirmation": 75,
+     "point": 76,
+     "side": "B",
+     "price": 3039.0,
+     "end": 3039.0,
+     "raw_end": 9462.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      9462
+     ],
+     "evidence": 9494,
+     "same_anchor": true
+    },
+    {
+     "start": 75,
+     "core": [
+      3055.0,
+      3097.0
+     ],
+     "attempts": [],
+     "closed": false,
+     "terminal": null,
+     "confirmation": null
+    }
+   ],
+   "groups": [
+    [
+     "down",
+     [
+      0,
+      1
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      2
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      4
+     ],
+     true
+    ],
+    [
+     "down",
+     [
+      5,
+      6
+     ],
+     true
+    ],
+    [
+     "down",
+     [
+      7,
+      8
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      9
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      10
+     ],
+     false
+    ],
+    [
+     "panzheng",
+     [
+      11
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     2766.0,
+     3116.0
+    ],
+    [
+     2549.0,
+     2731.0
+    ],
+    [
+     2783.0,
+     3025.0
+    ],
+    [
+     3004.0,
+     3124.0
+    ],
+    [
+     2861.0,
+     3121.0
+    ],
+    [
+     3027.0,
+     3190.0
+    ],
+    [
+     2852.0,
+     2976.0
+    ],
+    [
+     2988.0,
+     3107.0
+    ],
+    [
+     2712.0,
+     2827.0
+    ],
+    [
+     2809.0,
+     3204.0
+    ],
+    [
+     2887.0,
+     3073.0
+    ],
+    [
+     3039.0,
+     3230.0
+    ]
+   ],
+   "stats": {
+    "formed": 12,
+    "touches": 0,
+    "closed": 11,
+    "S": 4,
+    "third_as_exit": 2,
+    "first_attempt": 3,
+    "first_per_side": 4,
+    "anchor_differs_from_terminal_of_retest": 0,
+    "point_matches_end_price": 11,
+    "multihit": 0,
+    "B": 7
+   }
+  },
+  "weak/weak": {
+   "rows": [
+    {
+     "start": 0,
+     "core": [
+      3005.0,
+      3083.0
+     ],
+     "attempts": [
+      [
+       2,
+       "S",
+       161.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 2,
+     "confirmation": 3,
+     "point": 4,
+     "side": "S",
+     "price": 2844.0,
+     "end": 2844.0,
+     "raw_end": 358.0,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      358
+     ],
+     "evidence": 386,
+     "same_anchor": true
+    },
+    {
+     "start": 3,
+     "core": [
+      2808.0,
+      2824.0
+     ],
+     "attempts": [
+      [
+       6,
+       "S",
+       153.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 6,
+     "confirmation": 7,
+     "point": 8,
+     "side": "S",
+     "price": 2655.0,
+     "end": 2655.0,
+     "raw_end": 800.0,
+     "reused_third": false,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      800
+     ],
+     "evidence": 849,
+     "same_anchor": true
+    },
+    {
+     "start": 7,
+     "core": [
+      2616.0,
+      2655.0
+     ],
+     "attempts": [
+      [
+       9,
+       "B",
+       -42.0
+      ],
+      [
+       10,
+       "S",
+       -255.0
+      ],
+      [
+       11,
+       "B",
+       128.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 11,
+     "confirmation": 12,
+     "point": 13,
+     "side": "B",
+     "price": 2783.0,
+     "end": 2783.0,
+     "raw_end": 1459.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      1459
+     ],
+     "evidence": 1542,
+     "same_anchor": true
+    },
+    {
+     "start": 12,
+     "core": [
+      2820.0,
+      2871.0
+     ],
+     "attempts": [
+      [
+       15,
+       "B",
+       -4.0
+      ],
+      [
+       17,
+       "B",
+       -49.0
+      ],
+      [
+       19,
+       "B",
+       -66.0
+      ],
+      [
+       20,
+       "S",
+       -348.0
+      ],
+      [
+       21,
+       "B",
+       180.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 21,
+     "confirmation": 22,
+     "point": 23,
+     "side": "B",
+     "price": 3051.0,
+     "end": 3051.0,
+     "raw_end": 2522.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      2522
+     ],
+     "evidence": 2561,
+     "same_anchor": true
+    },
+    {
+     "start": 22,
+     "core": [
+      3051.0,
+      3124.0
+     ],
+     "attempts": [
+      [
+       24,
+       "S",
+       -24.0
+      ],
+      [
+       26,
+       "S",
+       73.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 26,
+     "confirmation": 27,
+     "point": 28,
+     "side": "S",
+     "price": 2978.0,
+     "end": 2978.0,
+     "raw_end": 3208.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      3208
+     ],
+     "evidence": 3228,
+     "same_anchor": true
+    },
+    {
+     "start": 27,
+     "core": [
+      2932.0,
+      2978.0
+     ],
+     "attempts": [
+      [
+       29,
+       "B",
+       -57.0
+      ],
+      [
+       30,
+       "S",
+       -44.0
+      ],
+      [
+       32,
+       "S",
+       -67.0
+      ],
+      [
+       33,
+       "B",
+       -9.0
+      ],
+      [
+       35,
+       "B",
+       -15.0
+      ],
+      [
+       37,
+       "B",
+       143.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 37,
+     "confirmation": 38,
+     "point": 39,
+     "side": "B",
+     "price": 3121.0,
+     "end": 3121.0,
+     "raw_end": 4492.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      4492
+     ],
+     "evidence": 4535,
+     "same_anchor": true
+    },
+    {
+     "start": 38,
+     "core": [
+      3121.0,
+      3178.0
+     ],
+     "attempts": [
+      [
+       40,
+       "S",
+       26.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 40,
+     "confirmation": 41,
+     "point": 42,
+     "side": "S",
+     "price": 3095.0,
+     "end": 3095.0,
+     "raw_end": 4852.0,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      4852
+     ],
+     "evidence": 4901,
+     "same_anchor": true
+    },
+    {
+     "start": 41,
+     "core": [
+      3055.0,
+      3095.0
+     ],
+     "attempts": [
+      [
+       43,
+       "B",
+       -188.0
+      ],
+      [
+       44,
+       "S",
+       79.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 44,
+     "confirmation": 45,
+     "point": 46,
+     "side": "S",
+     "price": 2976.0,
+     "end": 2976.0,
+     "raw_end": 5140.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": true,
+     "anchors": [
+      5140
+     ],
+     "evidence": 5498,
+     "same_anchor": true
+    },
+    {
+     "start": 45,
+     "core": [
+      2907.0,
+      2976.0
+     ],
+     "attempts": [
+      [
+       47,
+       "B",
+       55.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 47,
+     "confirmation": 48,
+     "point": 49,
+     "side": "B",
+     "price": 3031.0,
+     "end": 3031.0,
+     "raw_end": 5735.0,
+     "reused_third": true,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      5735
+     ],
+     "evidence": 5768,
+     "same_anchor": true
+    },
+    {
+     "start": 48,
+     "core": [
+      3031.0,
+      3085.0
+     ],
+     "attempts": [
+      [
+       50,
+       "S",
+       -2.0
+      ],
+      [
+       52,
+       "S",
+       242.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 52,
+     "confirmation": 53,
+     "point": 54,
+     "side": "S",
+     "price": 2789.0,
+     "end": 2789.0,
+     "raw_end": 6294.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      6294
+     ],
+     "evidence": 6315,
+     "same_anchor": true
+    },
+    {
+     "start": 53,
+     "core": [
+      2736.0,
+      2789.0
+     ],
+     "attempts": [
+      [
+       55,
+       "B",
+       -49.0
+      ],
+      [
+       58,
+       "S",
+       -73.0
+      ],
+      [
+       59,
+       "B",
+       -74.0
+      ],
+      [
+       60,
+       "S",
+       -111.0
+      ],
+      [
+       61,
+       "B",
+       20.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 61,
+     "confirmation": 62,
+     "point": 63,
+     "side": "B",
+     "price": 2809.0,
+     "end": 2809.0,
+     "raw_end": 7385.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      7385
+     ],
+     "evidence": 7503,
+     "same_anchor": true
+    },
+    {
+     "start": 62,
+     "core": [
+      2823.0,
+      2847.0
+     ],
+     "attempts": [
+      [
+       65,
+       "B",
+       111.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 65,
+     "confirmation": 66,
+     "point": 67,
+     "side": "B",
+     "price": 2958.0,
+     "end": 2958.0,
+     "raw_end": 8060.0,
+     "reused_third": false,
+     "first_departure": true,
+     "first_same_side": true,
+     "anchors": [
+      8060
+     ],
+     "evidence": 8122,
+     "same_anchor": true
+    },
+    {
+     "start": 66,
+     "core": [
+      2965.0,
+      3000.0
+     ],
+     "attempts": [
+      [
+       69,
+       "B",
+       -38.0
+      ],
+      [
+       70,
+       "S",
+       -85.0
+      ],
+      [
+       71,
+       "B",
+       -40.0
+      ],
+      [
+       72,
+       "S",
+       -45.0
+      ],
+      [
+       73,
+       "B",
+       -113.0
+      ],
+      [
+       74,
+       "S",
+       21.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 74,
+     "confirmation": 75,
+     "point": 76,
+     "side": "S",
+     "price": 2944.0,
+     "end": 2944.0,
+     "raw_end": 8964.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      8964
+     ],
+     "evidence": 8996,
+     "same_anchor": true
+    },
+    {
+     "start": 75,
+     "core": [
+      2924.0,
+      2944.0
+     ],
+     "attempts": [
+      [
+       77,
+       "B",
+       -25.0
+      ],
+      [
+       78,
+       "S",
+       -62.0
+      ],
+      [
+       79,
+       "B",
+       -23.0
+      ],
+      [
+       80,
+       "S",
+       -65.0
+      ],
+      [
+       81,
+       "B",
+       13.0
+      ]
+     ],
+     "closed": true,
+     "terminal": 81,
+     "confirmation": 82,
+     "point": 83,
+     "side": "B",
+     "price": 2957.0,
+     "end": 2957.0,
+     "raw_end": 9298.0,
+     "reused_third": false,
+     "first_departure": false,
+     "first_same_side": false,
+     "anchors": [
+      9298
+     ],
+     "evidence": 9377,
+     "same_anchor": true
+    },
+    {
+     "start": 83,
+     "core": [
+      3039.0,
+      3097.0
+     ],
+     "attempts": [
+      [
+       87,
+       "B",
+       -52.0
+      ]
+     ],
+     "closed": false,
+     "terminal": null,
+     "confirmation": null
+    }
+   ],
+   "groups": [
+    [
+     "down",
+     [
+      0,
+      1,
+      2
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      3
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      4
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      5
+     ],
+     true
+    ],
+    [
+     "down",
+     [
+      6,
+      7,
+      8
+     ],
+     true
+    ],
+    [
+     "down",
+     [
+      9,
+      10
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      11
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      12
+     ],
+     true
+    ],
+    [
+     "panzheng",
+     [
+      13
+     ],
+     false
+    ],
+    [
+     "panzheng",
+     [
+      14
+     ],
+     false
+    ]
+   ],
+   "outers": [
+    [
+     2952.0,
+     3116.0
+    ],
+    [
+     2766.0,
+     2844.0
+    ],
+    [
+     2549.0,
+     2731.0
+    ],
+    [
+     2783.0,
+     3025.0
+    ],
+    [
+     3004.0,
+     3168.0
+    ],
+    [
+     2861.0,
+     3121.0
+    ],
+    [
+     3121.0,
+     3190.0
+    ],
+    [
+     3027.0,
+     3097.0
+    ],
+    [
+     2852.0,
+     2976.0
+    ],
+    [
+     2988.0,
+     3107.0
+    ],
+    [
+     2712.0,
+     2827.0
+    ],
+    [
+     2809.0,
+     3204.0
+    ],
+    [
+     2933.0,
+     3073.0
+    ],
+    [
+     2887.0,
+     2986.0
+    ],
+    [
+     2957.0,
+     3230.0
+    ]
+   ],
+   "stats": {
+    "formed": 15,
+    "touches": 0,
+    "closed": 14,
+    "S": 7,
+    "third_as_exit": 3,
+    "first_attempt": 5,
+    "first_per_side": 6,
+    "anchor_differs_from_terminal_of_retest": 0,
+    "point_matches_end_price": 14,
+    "multihit": 0,
+    "B": 7
+   }
+  }
+ },
+ "combined": {
+  "formed": 43,
+  "touches": 0,
+  "closed": 41,
+  "S": 17,
+  "third_as_exit": 7,
+  "first_attempt": 11,
+  "first_per_side": 13,
+  "anchor_differs_from_terminal_of_retest": 0,
+  "point_matches_end_price": 41,
+  "multihit": 0,
+  "B": 24
+ }
+}

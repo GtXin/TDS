@@ -1,0 +1,525 @@
+id,source,verdict,reason
+1,L17:45,follows,clause 1: three consecutive pieces that share a price
+2,L17:47,follows,"clause 1, with our pieces in place of the bars or units named"
+3,L17:57,conflicts,"Clause 1: three pieces need not share a price. Prices 10,20,5,8 (up, down, up) form no center."
+4,L17:59,fits,claim on the list (every movement ends / contains a center)
+5,L17:109,outside,"trend, consolidation or how two centers of a trend lie"
+6,L17:201,follows,clause 1: three consecutive pieces that share a price
+7,L17:239,fits,"chart remark, prices missing"
+8,L17:285,fits,"chart remark, prices missing"
+9,L17:299,follows,clause 1: three consecutive pieces that share a price
+10,L17:373,follows,range = highest low to lowest high of the first three
+11,L17:385,follows,clause 1: three consecutive pieces that share a price
+12,L17:535,follows,clauses 2-3: center can last on without limit
+13,L17:597,fits,"chart remark, prices missing"
+14,L17:641,outside,"trend, consolidation or how two centers of a trend lie"
+15,L17:671,fits,"chart remark, prices missing"
+16,L17:965,outside,"trend, consolidation or how two centers of a trend lie"
+17,L17:1055,follows,range = highest low to lowest high of the first three
+18,L17:1103,follows,pieces must be completed
+19,L17:1155,outside,how a larger center comes about
+20,L17:1165,fits,context missing; nothing in it is against the rule
+21,L18:24,follows,range = highest low to lowest high of the first three
+22,L18:24,follows,range = highest low to lowest high of the first three
+23,L18:24,follows,pieces must be completed
+24,L18:28,outside,"trend, consolidation or how two centers of a trend lie"
+25,L18:40,follows,clauses 2-3: center can last on without limit
+26,L18:40,follows,clauses 2-3: center can last on without limit
+27,L18:44,outside,"trend, consolidation or how two centers of a trend lie"
+28,L18:50,follows,at least one piece lies between two centers and no piece is shared
+29,L18:52,conflicts,"Clause 4 wants at least one completed piece between two centers; a bare gap is not a piece (no price list, since pieces join end to start)."
+30,L18:54,follows,a return that reaches leaves the center lasting
+31,L18:54,fits,"kind or level of a piece, on which the rule says nothing"
+32,L18:56,follows,a return that reaches leaves the center lasting
+33,L18:58,outside,"trend, consolidation or how two centers of a trend lie"
+34,L18:64,follows,clause 2: ended exactly when the return does not reach the range
+35,L19:121,outside,"trend, consolidation or how two centers of a trend lie"
+36,L19:135,fits,"kind or level of a piece, on which the rule says nothing"
+37,L19:169,follows,a return that reaches leaves the center lasting
+38,L19:189,conflicts,"Clause 1 needs three pieces with unequal end prices; a flat line at one price (10,10,10) has no piece and so no center."
+39,L19:279,outside,"trend, consolidation or how two centers of a trend lie"
+40,L19:349,follows,clauses 2-3: center can last on without limit
+41,L19:399,outside,"trend, consolidation or how two centers of a trend lie"
+42,L19:467,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+43,L19:467,follows,pieces must be completed
+44,L19:469,fits,at most a center of the lowest level; none is allowed too
+45,L19:471,follows,pieces must be completed
+46,L19:515,outside,"trend, consolidation or how two centers of a trend lie"
+47,L19:515,conflicts,"Clause 4 wants at least one completed piece between two centers; a bare gap is not a piece (no price list, since pieces join end to start)."
+48,L19:529,follows,pieces must be completed
+49,L19:555,follows,clause 1: three consecutive pieces that share a price
+50,L19:637,follows,"may happen: later pieces inside the range (20,10,15,12,14,13)"
+51,L19:689,conflicts,"Clause 1 asks only for shared prices, not for a break of the 5-day average. Prices 10,20,15,18 form a center wherever the average stands."
+52,L19:693,fits,"kind or level of a piece, on which the rule says nothing"
+53,L19:779,follows,clause 1: three consecutive pieces that share a price
+54,L19:781,fits,"chart remark, prices missing"
+55,L19:819,fits,"chart remark, prices missing"
+56,L19:935,follows,"no other condition on the pieces (average, height of B, third piece beyond the others)"
+57,L19:1063,conflicts,"Clause 1: three pieces need not share a price. Prices 10,20,5,8 (up, down, up) form no center."
+58,L19:1063,follows,clause 1: three consecutive pieces that share a price
+59,L19:1063,conflicts,"Clause 1: three pieces need not share a price. Prices 10,20,5,8 (up, down, up) form no center."
+60,L19:1209,follows,clause 1: three consecutive pieces that share a price
+61,L19:1285,outside,"trend, consolidation or how two centers of a trend lie"
+62,L19:1287,follows,pieces must be completed
+63,L19:1309,fits,"chart remark, prices missing"
+64,L19:1369,fits,"chart remark, prices missing"
+65,L20:30,follows,range = highest low to lowest high of the first three
+66,L20:36,outside,"trend, consolidation or how two centers of a trend lie"
+67,L20:38,outside,how a larger center comes about
+68,L20:44,follows,a return that reaches leaves the center lasting
+69,L20:44,follows,a later piece off the range means the center no longer lasts
+70,L20:46,outside,how a larger center comes about
+71,L20:48,conflicts,"Clause 1 needs three pieces with unequal end prices; a flat line at one price (10,10,10) has no piece and so no center."
+72,L20:48,conflicts,"Clause 1 needs three pieces with unequal end prices; a flat line at one price (10,10,10) has no piece and so no center."
+73,L20:50,outside,how a larger center comes about
+74,L20:58,outside,how a larger center comes about
+75,L20:62,follows,range = highest low to lowest high of the first three
+76,L20:62,follows,range = highest low to lowest high of the first three
+77,L20:66,follows,range = highest low to lowest high of the first three
+78,L20:66,conflicts,"Clause 2 ends the center on any return that falls short, not only on pieces of the forming direction. Prices 20,10,15,12,14,5,8: range 12-15; pieces 1, 3, 5 all overlap it, yet the center has ended with piece 6."
+79,L20:66,fits,names only; agrees with the range
+80,L20:66,follows,range = highest low to lowest high of the first three
+81,L20:68,follows,range = highest low to lowest high of the first three
+82,L20:70,conflicts,"Clause 2 ends the center on any return that falls short, not only on pieces of the forming direction. Prices 20,10,15,12,14,5,8: range 12-15; pieces 1, 3, 5 all overlap it, yet the center has ended with piece 6."
+83,L20:72,outside,"trend, consolidation or how two centers of a trend lie"
+84,L20:72,outside,"trend, consolidation or how two centers of a trend lie"
+85,L20:74,conflicts,"Clause 2: a return that only touches the edge reaches the range, so the center goes on; the sentence calls it ended. Prices 20,10,15,12,20,15: range 12-15, return low 15."
+86,L20:74,conflicts,"Clause 2: a return that only touches the edge reaches the range, so the center goes on; the sentence calls it ended. Prices 10,20,15,18,10,15: range 15-18, return high 15."
+87,L20:76,follows,clause 2: ended exactly when the return does not reach the range
+88,L20:76,outside,how a larger center comes about
+89,L20:76,fits,"chart remark, prices missing"
+90,L20:128,conflicts,"Clause 2 ends the center on any return that falls short, not only on pieces of the forming direction. Prices 20,10,15,12,14,5,8: range 12-15; pieces 1, 3, 5 all overlap it, yet the center has ended with piece 6."
+91,L20:206,outside,how a larger center comes about
+92,L20:392,silent,"Frame and ground know only pieces that alternate up and down with unequal prices; the rule does not say how a sideways movement counts as one of the three. Up 10-20, sideways at 20, down 20-12: no answer from clause 1."
+93,L20:404,fits,that an end must come at last is left open; a list may stop before it
+94,L20:412,follows,third-kind point and end of the center are one event; until then it lasts
+95,L21:26,follows,a return that reaches leaves the center lasting
+96,L21:30,outside,how a larger center comes about
+97,L21:36,follows,clauses 2-3: center can last on without limit
+98,L21:40,follows,clause 2: ended exactly when the return does not reach the range
+99,L21:42,fits,"chart remark, prices missing"
+100,L21:44,fits,"chart remark, prices missing"
+101,L21:46,follows,clause 2: ended exactly when the return does not reach the range
+102,L21:58,conflicts,"Clause 1 fixes the range by the three forming pieces; it does not narrow. Prices 20,10,15,12,14,13: range stays 12-15, not 13-14."
+103,L21:174,follows,range = highest low to lowest high of the first three
+104,L21:510,outside,how a larger center comes about
+105,L22:150,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+106,L22:442,outside,how a larger center comes about
+107,L22:474,fits,context missing; nothing in it is against the rule
+108,L22:476,fits,"chart remark, prices missing"
+109,L22:484,outside,how a larger center comes about
+110,L22:634,fits,claim on the list (every movement ends / contains a center)
+111,L23:554,follows,clause 2: ended exactly when the return does not reach the range
+112,L23:554,fits,"chart remark, prices missing"
+113,L23:658,silent,"Frame and ground know only pieces that alternate up and down with unequal prices; the rule does not say how a sideways movement counts as one of the three. Down 20-10, flat at 10, down 10-5: no answer from clause 1."
+114,L23:672,follows,"clause 2: touching the range or its edge is reaching, so no end"
+115,L23:884,conflicts,"Clause 2: a return that only touches the edge reaches the range, so the center goes on; the sentence calls it ended. Prices 20,10,15,12,20,15: range 12-15, return low 15."
+116,L24:22,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+117,L24:28,fits,"chart remark, prices missing"
+118,L24:62,conflicts,"Clause 4: the first center starts the way piece 1 runs, so in a rise it can be up-down-up. Prices 10,20,15,30,25,40: center of pieces 1-3, range 15-20."
+119,L24:118,outside,"trend, consolidation or how two centers of a trend lie"
+120,L24:150,fits,where in the return the low lies is left open
+121,L24:152,conflicts,"Clause 2 counts prices inside the return: if an early leg dips into the range and only the last leg stays out, the range is reached. Range 12-15, return from 20 to 16 with an inner low of 14: not ended."
+122,L25:118,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+123,L25:134,fits,"tests a touch of the outer high, not of the range"
+124,L25:146,fits,claim on the list (every movement ends / contains a center)
+125,L25:170,outside,how a larger center comes about
+126,L25:170,outside,how a larger center comes about
+127,L25:186,fits,"chart remark, prices missing"
+128,L25:206,outside,how a larger center comes about
+129,L25:218,follows,pieces must be completed
+130,L25:220,fits,"chart remark, prices missing"
+131,L25:222,fits,"kind or level of a piece, on which the rule says nothing"
+132,L25:244,conflicts,"Clause 4: the first center starts the way piece 1 runs, so in a rise it can be up-down-up. Prices 10,20,15,30,25,40: center of pieces 1-3, range 15-20."
+133,L25:564,outside,"trend, consolidation or how two centers of a trend lie"
+134,L26:182,follows,"no other condition on the pieces (average, height of B, third piece beyond the others)"
+135,L27:16,follows,a return that reaches leaves the center lasting
+136,L27:28,follows,range = highest low to lowest high of the first three
+137,L27:140,fits,"chart remark, prices missing"
+138,L27:246,fits,"chart remark, prices missing"
+139,L27:418,fits,claim on the list (every movement ends / contains a center)
+140,L27:496,follows,clause 1: three consecutive pieces that share a price
+141,L27:502,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+142,L28:256,fits,"chart remark, prices missing"
+143,L28:298,follows,pieces of the lowest center are segments; a stroke or gap is not one
+144,L28:528,conflicts,"Clause 1 needs three pieces with unequal end prices; a flat line at one price (10,10,10) has no piece and so no center."
+145,L28:558,fits,"chart remark, prices missing"
+146,L28:634,follows,range = highest low to lowest high of the first three
+147,L28:646,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+148,L29:41,conflicts,"Clause 4 lets a new center start with the return at the earliest, so none need form. Prices 20,10,15,12,14,5,8,1,3: range 12-15, ended by piece 6, no new center below."
+149,L29:41,outside,how a larger center comes about
+150,L29:51,conflicts,"Clause 4 wants at least one completed piece between two centers; a bare gap is not a piece (no price list, since pieces join end to start)."
+151,L29:55,outside,how a larger center comes about
+152,L29:83,follows,range = highest low to lowest high of the first three
+153,L29:101,fits,"chart remark, prices missing"
+154,L29:187,follows,"clause 1, with our pieces in place of the bars or units named"
+155,L29:235,fits,context missing; nothing in it is against the rule
+156,L29:247,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+157,L29:295,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+158,L29:295,follows,"clause 1, with our pieces in place of the bars or units named"
+159,L29:351,follows,no third-kind point before the center is formed
+160,L29:365,follows,a later piece off the range means the center no longer lasts
+161,L30:99,follows,clauses 2-3: center can last on without limit
+162,L30:119,follows,"clause 1, with our pieces in place of the bars or units named"
+163,L30:157,fits,context missing; nothing in it is against the rule
+164,L30:287,follows,pieces must be completed
+165,L31:74,fits,"chart remark, prices missing"
+166,L31:172,fits,"chart remark, prices missing"
+167,L31:172,follows,range = highest low to lowest high of the first three
+168,L31:196,follows,pieces must be completed
+169,L31:204,fits,"chart remark, prices missing"
+170,L31:204,follows,range = highest low to lowest high of the first three
+171,L31:204,follows,"no other condition on the pieces (average, height of B, third piece beyond the others)"
+172,L31:238,outside,how a larger center comes about
+173,L31:252,outside,"trend, consolidation or how two centers of a trend lie"
+174,L31:256,outside,"trend, consolidation or how two centers of a trend lie"
+175,L31:276,fits,claim on the list (every movement ends / contains a center)
+176,L31:276,outside,"trend, consolidation or how two centers of a trend lie"
+177,L31:276,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+178,L31:278,follows,clause 1: three consecutive pieces that share a price
+179,L31:340,follows,"clause 1, with our pieces in place of the bars or units named"
+180,L31:468,follows,clause 1: three consecutive pieces that share a price
+181,L31:514,follows,up and down alternate; a third piece must run its own way
+182,L31:536,follows,"clause 1, with our pieces in place of the bars or units named"
+183,L31:554,outside,how a larger center comes about
+184,L31:650,fits,"chart remark, prices missing"
+185,L31:656,follows,third-kind point and end of the center are one event; until then it lasts
+186,L31:666,fits,"kind or level of a piece, on which the rule says nothing"
+187,L31:670,follows,clause 2: ended exactly when the return does not reach the range
+188,L31:694,follows,clause 1: three consecutive pieces that share a price
+189,L32:28,follows,third-kind point and end of the center are one event; until then it lasts
+190,L32:28,follows,clause 2: ended exactly when the return does not reach the range
+191,L32:28,follows,third-kind point and end of the center are one event; until then it lasts
+192,L32:28,outside,how a larger center comes about
+193,L32:74,fits,"chart remark, prices missing"
+194,L32:78,fits,"chart remark, prices missing"
+195,L32:94,follows,third-kind point and end of the center are one event; until then it lasts
+196,L32:128,fits,claim on the list (nine-piece limit); the rule sets no limit
+197,L32:128,fits,at most a center of the lowest level; none is allowed too
+198,L32:132,fits,"chart remark, prices missing"
+199,L32:186,follows,"clause 1, with our pieces in place of the bars or units named"
+200,L32:226,follows,range = highest low to lowest high of the first three
+201,L33:16,fits,claim on the list (nine-piece limit); the rule sets no limit
+202,L33:16,fits,claim on the list (nine-piece limit); the rule sets no limit
+203,L33:16,fits,claim on the list (nine-piece limit); the rule sets no limit
+204,L33:24,fits,second reading or same-level split that the author allows
+205,L33:24,conflicts,"Clause 4 wants at least one completed piece between two centers; a bare gap is not a piece (no price list, since pieces join end to start)."
+206,L33:28,follows,a return that reaches leaves the center lasting
+207,L33:28,fits,context missing; nothing in it is against the rule
+208,L33:32,fits,"chart remark, prices missing"
+209,L33:36,follows,clause 2: ended exactly when the return does not reach the range
+210,L33:360,fits,"chart remark, prices missing"
+211,L34:30,follows,clause 2: ended exactly when the return does not reach the range
+212,L34:30,outside,how a larger center comes about
+213,L34:96,fits,"chart remark, prices missing"
+214,L35:14,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+215,L35:16,conflicts,"Clause 1 needs three pieces with unequal end prices; a flat line at one price (10,10,10) has no piece and so no center."
+216,L35:16,outside,"trend, consolidation or how two centers of a trend lie"
+217,L35:18,follows,clause 1: three consecutive pieces that share a price
+218,L35:20,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+219,L35:22,fits,"kind or level of a piece, on which the rule says nothing"
+220,L35:40,outside,how a larger center comes about
+221,L35:42,conflicts,"Clause 2: a return that only touches the edge reaches the range, so the center goes on; the sentence calls it ended. Prices 20,10,15,12,20,15: range 12-15, return low 15."
+222,L35:46,follows,"clause 2: touching the range or its edge is reaching, so no end"
+223,L36:24,fits,claim on the list (nine-piece limit); the rule sets no limit
+224,L36:24,fits,"kind or level of a piece, on which the rule says nothing"
+225,L36:34,fits,"chart remark, prices missing"
+226,L36:71,conflicts,"Clause 1 needs three pieces; two that overlap are no center. Prices 10,20,15: none formed."
+227,L36:72,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+228,L36:92,follows,clause 2: ended exactly when the return does not reach the range
+229,L37:18,outside,how a larger center comes about
+230,L37:20,follows,third-kind point and end of the center are one event; until then it lasts
+231,L37:98,follows,at least one piece lies between two centers and no piece is shared
+232,L37:98,follows,at least one piece lies between two centers and no piece is shared
+233,L37:110,conflicts,"Clause 1 needs three pieces, if the sentence speaks of what makes a center (its context is missing). Prices 10,20,15: two pieces, none formed."
+234,L37:116,fits,"chart remark, prices missing"
+235,L37:134,follows,third-kind point and end of the center are one event; until then it lasts
+236,L37:166,follows,range = highest low to lowest high of the first three
+237,L37:166,follows,range = highest low to lowest high of the first three
+238,L38:24,fits,second reading or same-level split that the author allows
+239,L38:24,fits,second reading or same-level split that the author allows
+240,L38:24,fits,second reading or same-level split that the author allows
+241,L38:28,fits,second reading or same-level split that the author allows
+242,L38:102,follows,clause 2: ended exactly when the return does not reach the range
+243,L38:114,follows,clause 2: ended exactly when the return does not reach the range
+244,L38:114,follows,third-kind point and end of the center are one event; until then it lasts
+245,L38:134,fits,"kind or level of a piece, on which the rule says nothing"
+246,L38:170,fits,context missing; nothing in it is against the rule
+247,L39:32,outside,how a larger center comes about
+248,L39:32,follows,starts with a fall by meaning of the word; third piece falling below its start always shares a price
+249,L40:17,fits,"chart remark, prices missing"
+250,L40:39,outside,"divergence, strength, advice or trading"
+251,L41:103,outside,"trend, consolidation or how two centers of a trend lie"
+252,L41:181,follows,pieces must be completed
+253,L41:257,fits,second reading or same-level split that the author allows
+254,L41:317,follows,third-kind point and end of the center are one event; until then it lasts
+255,L42:106,outside,"divergence, strength, advice or trading"
+256,L42:112,fits,second reading or same-level split that the author allows
+257,L42:160,outside,"trend, consolidation or how two centers of a trend lie"
+258,L43:42,outside,how a larger center comes about
+259,L43:46,outside,"trend, consolidation or how two centers of a trend lie"
+260,L43:100,follows,"no other condition on the pieces (average, height of B, third piece beyond the others)"
+261,L43:172,outside,how a larger center comes about
+262,L43:172,fits,second reading or same-level split that the author allows
+263,L43:172,outside,how a larger center comes about
+264,L44:22,follows,third-kind point and end of the center are one event; until then it lasts
+265,L44:24,fits,context missing; nothing in it is against the rule
+266,L44:186,follows,clause 1: three consecutive pieces that share a price
+267,L45:24,outside,"trend, consolidation or how two centers of a trend lie"
+268,L45:26,fits,names only; agrees with the range
+269,L45:46,fits,"chart remark, prices missing"
+270,L46:25,follows,"clause 1, with our pieces in place of the bars or units named"
+271,L46:25,fits,bars that belong to no center are possible
+272,L46:25,conflicts,"Clause 4 does not keep the ranges of two centers apart. Prices 10,20,12,30,25,26,5,18,9: ranges 12-20 and 9-18."
+273,L46:115,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+274,L47:29,fits,"chart remark, prices missing"
+275,L47:33,outside,how a larger center comes about
+276,L47:66,conflicts,"Clause 2: leaving the range does not end the center when the return reaches it. Prices 20,10,15,12,20,13: range 12-15, not ended."
+277,L47:91,fits,"chart remark, prices missing"
+278,L47:93,conflicts,"Clause 1 asks for one shared price only, not about ten points. Prices 10,20,15,16 share 15-16 and form a center."
+279,L47:93,fits,"small overlap may be left out, strictly it counts"
+280,L47:123,follows,"clause 1, with our pieces in place of the bars or units named"
+281,L47:123,follows,range = highest low to lowest high of the first three
+282,L48:51,follows,third-kind point and end of the center are one event; until then it lasts
+283,L48:55,follows,third-kind point and end of the center are one event; until then it lasts
+284,L48:61,follows,range = highest low to lowest high of the first three
+285,L48:61,outside,how a larger center comes about
+286,L49:22,follows,position against the range as calculated
+287,L49:24,follows,position against the range as calculated
+288,L49:26,follows,position against the range as calculated
+289,L49:28,follows,formed center can be read off at once
+290,L49:30,follows,third-kind point and end of the center are one event; until then it lasts
+291,L49:38,follows,third-kind point and end of the center are one event; until then it lasts
+292,L49:40,follows,a return that reaches leaves the center lasting
+293,L49:42,follows,third-kind point and end of the center are one event; until then it lasts
+294,L49:42,outside,how a larger center comes about
+295,L49:56,outside,how a larger center comes about
+296,L49:64,follows,third-kind point and end of the center are one event; until then it lasts
+297,L49:66,follows,third-kind point and end of the center are one event; until then it lasts
+298,L49:106,fits,"chart remark, prices missing"
+299,L49:118,fits,"chart remark, prices missing"
+300,L50:44,follows,"clause 2: touching the range or its edge is reaching, so no end"
+301,L50:48,outside,how a larger center comes about
+302,L50:176,fits,"two pieces down and up, third still to come"
+303,L51:60,follows,third-kind point and end of the center are one event; until then it lasts
+304,L51:76,follows,third-kind point and end of the center are one event; until then it lasts
+305,L51:160,outside,how a larger center comes about
+306,L51:234,follows,third-kind point and end of the center are one event; until then it lasts
+307,L51:236,follows,third-kind point and end of the center are one event; until then it lasts
+308,L51:236,follows,"third-kind point is judged on completed leave and return, nearest center"
+309,L52:82,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+310,L52:228,outside,how a larger center comes about
+311,L52:282,fits,"kind or level of a piece, on which the rule says nothing"
+312,L52:284,follows,range = highest low to lowest high of the first three
+313,L52:326,follows,"third-kind point is judged on completed leave and return, nearest center"
+314,L52:326,outside,how a larger center comes about
+315,L52:350,follows,"third-kind point is judged on completed leave and return, nearest center"
+316,L52:362,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+317,L52:364,follows,a return that reaches leaves the center lasting
+318,L52:364,follows,a return that reaches leaves the center lasting
+319,L53:20,follows,"low and high of a piece count, inner structure does not"
+320,L53:26,fits,second reading or same-level split that the author allows
+321,L53:29,follows,a return that reaches leaves the center lasting
+322,L53:32,outside,how a larger center comes about
+323,L53:34,follows,third-kind point and end of the center are one event; until then it lasts
+324,L53:34,follows,third-kind point and end of the center are one event; until then it lasts
+325,L53:56,conflicts,"Clause 2: a return that only touches the edge reaches the range, so the center goes on; the sentence calls it ended. Prices 20,10,15,12,20,15: range 12-15, return low 15."
+326,L53:68,follows,clause 2: ended exactly when the return does not reach the range
+327,L53:156,fits,"kind or level of a piece, on which the rule says nothing"
+328,L54:31,fits,names only; agrees with the range
+329,L54:31,follows,two pieces are not yet a center
+330,L54:31,follows,"clause 2: touching the range or its edge is reaching, so no end"
+331,L54:31,follows,clause 2: the fourth piece can already be the return
+332,L54:41,follows,one shared price is enough
+333,L54:45,follows,at least one piece lies between two centers and no piece is shared
+334,L54:51,outside,how a larger center comes about
+335,L54:53,fits,second reading or same-level split that the author allows
+336,L54:61,fits,names only; agrees with the range
+337,L54:61,fits,names only; agrees with the range
+338,L54:63,fits,second reading or same-level split that the author allows
+339,L54:65,fits,"chart remark, prices missing"
+340,L54:67,fits,that an end must come at last is left open; a list may stop before it
+341,L54:67,fits,that an end must come at last is left open; a list may stop before it
+342,L54:75,follows,clauses 2-3: center can last on without limit
+343,L54:93,fits,"chart remark, prices missing"
+344,L54:145,conflicts,"Clause 4: the first center starts the way piece 1 runs, so in a rise it can be up-down-up. Prices 10,20,15,30,25,40: center of pieces 1-3, range 15-20."
+345,L54:157,follows,clause 2: ended exactly when the return does not reach the range
+346,L54:169,follows,one shared price is enough
+347,L55:46,fits,"chart remark, prices missing"
+348,L56:58,fits,"chart remark, prices missing"
+349,L56:66,fits,"chart remark, prices missing"
+350,L56:102,follows,clause 2: ended exactly when the return does not reach the range
+351,L56:104,outside,how a larger center comes about
+352,L56:144,fits,second reading or same-level split that the author allows
+353,L56:146,fits,second reading or same-level split that the author allows
+354,L57:28,follows,pieces of the lowest center are segments; a stroke or gap is not one
+355,L57:30,fits,"kind or level of a piece, on which the rule says nothing"
+356,L57:34,follows,clause 2: ended exactly when the return does not reach the range
+357,L57:34,fits,"kind or level of a piece, on which the rule says nothing"
+358,L57:42,fits,second reading or same-level split that the author allows
+359,L57:42,fits,second reading or same-level split that the author allows
+360,L57:44,outside,how a larger center comes about
+361,L58:36,follows,"third-kind point is judged on completed leave and return, nearest center"
+362,L58:40,conflicts,"Clause 2: a return that only touches the edge reaches the range, so the center goes on; the sentence calls it ended. Prices 10,20,15,18,10,15: range 15-18, return high 15."
+363,L58:42,outside,"trend, consolidation or how two centers of a trend lie"
+364,L58:47,outside,"divergence, strength, advice or trading"
+365,L58:176,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+366,L59:39,fits,"chart remark, prices missing"
+367,L59:47,outside,"about the segment or movement itself, not the center"
+368,L59:51,outside,how a larger center comes about
+369,L59:53,outside,how a larger center comes about
+370,L59:59,outside,how a larger center comes about
+371,L59:65,fits,claim on the list (nine-piece limit); the rule sets no limit
+372,L60:26,outside,how a larger center comes about
+373,L60:48,fits,"chart remark, prices missing"
+374,L60:54,fits,"chart remark, prices missing"
+375,L60:68,fits,"chart remark, prices missing"
+376,L60:68,fits,"chart remark, prices missing"
+377,L60:118,follows,clause 2: ended exactly when the return does not reach the range
+378,L61:38,fits,"chart remark, prices missing"
+379,L61:40,fits,"chart remark, prices missing"
+380,L61:56,conflicts,"Clause 2 allows the third forming piece to be the leaving piece, so four pieces can do. Prices 20,10,15,5,8: range 10-15, piece 3 leaves, piece 4 is the return."
+381,L61:56,fits,"chart remark, prices missing"
+382,L61:56,conflicts,"Clause 4 starts the next center with the return. After the third-kind buy at 71 the return is 70-71, so the rule takes 70-73 if it shares a price; the sentence calls that wrong and takes 69-72, which starts with the leaving piece."
+383,L61:96,fits,"chart remark, prices missing"
+384,L61:96,fits,"chart remark, prices missing"
+385,L63:17,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+386,L63:23,follows,pieces of the lowest center are segments; a stroke or gap is not one
+387,L64:41,fits,"chart remark, prices missing"
+388,L64:41,fits,"chart remark, prices missing"
+389,L64:367,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+390,L64:385,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+391,L64:417,fits,"kind or level of a piece, on which the rule says nothing"
+392,L64:435,follows,pieces of the lowest center are segments; a stroke or gap is not one
+393,L64:447,follows,pieces of the lowest center are segments; a stroke or gap is not one
+394,L64:531,fits,second reading or same-level split that the author allows
+395,L65:43,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+396,L65:187,follows,pieces of the lowest center are segments; a stroke or gap is not one
+397,L65:187,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+398,L65:187,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+399,L65:189,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+400,L65:189,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+401,L68:107,follows,pieces of the lowest center are segments; a stroke or gap is not one
+402,L68:129,fits,"chart remark, prices missing"
+403,L68:133,outside,how a larger center comes about
+404,L68:155,follows,third-kind point and end of the center are one event; until then it lasts
+405,L69:127,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+406,L69:161,fits,"chart remark, prices missing"
+407,L69:203,fits,"chart remark, prices missing"
+408,L69:221,fits,"chart remark, prices missing"
+409,L69:221,outside,how a larger center comes about
+410,L69:291,fits,"chart remark, prices missing"
+411,L69:335,follows,clause 1: three consecutive pieces that share a price
+412,L69:347,follows,clause 1: three consecutive pieces that share a price
+413,L69:347,fits,"kind or level of a piece, on which the rule says nothing"
+414,L69:375,fits,"chart remark, prices missing"
+415,L70:24,fits,second reading or same-level split that the author allows
+416,L70:24,fits,second reading or same-level split that the author allows
+417,L70:28,outside,how a larger center comes about
+418,L70:34,outside,how a larger center comes about
+419,L70:42,fits,second reading or same-level split that the author allows
+420,L70:48,follows,"low and high of a piece count, inner structure does not"
+421,L70:58,follows,two pieces are not yet a center
+422,L70:82,follows,pieces of the lowest center are segments; a stroke or gap is not one
+423,L70:142,fits,"chart remark, prices missing"
+424,L71:132,fits,second reading or same-level split that the author allows
+425,L71:136,follows,third-kind point and end of the center are one event; until then it lasts
+426,L72:49,outside,"divergence, strength, advice or trading"
+427,L73:21,outside,"trend, consolidation or how two centers of a trend lie"
+428,L73:103,fits,"chart remark, prices missing"
+429,L74:101,fits,"chart remark, prices missing"
+430,L75:92,follows,pieces must be completed
+431,L75:110,outside,"about the segment or movement itself, not the center"
+432,L75:116,outside,"about the segment or movement itself, not the center"
+433,L75:124,conflicts,"Clause 1 needs three pieces with unequal end prices; a flat line at one price (10,10,10) has no piece and so no center."
+434,L76:68,fits,"chart remark, prices missing"
+435,L78:70,follows,"low and high of a piece count, inner structure does not"
+436,L78:70,follows,"low and high of a piece count, inner structure does not"
+437,L78:158,follows,third-kind point and end of the center are one event; until then it lasts
+438,L79:151,follows,clause 2: ended exactly when the return does not reach the range
+439,L79:151,follows,clause 2: ended exactly when the return does not reach the range
+440,L80:56,follows,may happen: a return short of the range ends the center
+441,L80:120,fits,"chart remark, prices missing"
+442,L80:122,outside,how a larger center comes about
+443,L80:126,fits,"chart remark, prices missing"
+444,L80:178,fits,"chart remark, prices missing"
+445,L80:178,follows,"clause 2: touching the range or its edge is reaching, so no end"
+446,L80:242,fits,"chart remark, prices missing"
+447,L80:286,fits,"chart remark, prices missing"
+448,L80:376,fits,"chart remark, prices missing"
+449,L80:446,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+450,L80:466,fits,"chart remark, prices missing"
+451,L81:93,follows,third-kind point and end of the center are one event; until then it lasts
+452,L81:95,follows,pieces must be completed
+453,L82:34,follows,clause 1: three consecutive pieces that share a price
+454,L82:63,outside,"divergence, strength, advice or trading"
+455,L82:80,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+456,L83:19,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+457,L83:21,follows,pieces of the lowest center are segments; a stroke or gap is not one
+458,L83:29,outside,"divergence, strength, advice or trading"
+459,L84:63,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+460,L84:65,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+461,L84:67,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+462,L84:217,follows,clause 2: ended exactly when the return does not reach the range
+463,L86:247,fits,"chart remark, prices missing"
+464,L87:29,fits,"chart remark, prices missing"
+465,L87:29,fits,"chart remark, prices missing"
+466,L87:47,fits,"chart remark, prices missing"
+467,L87:71,fits,"chart remark, prices missing"
+468,L87:77,fits,"chart remark, prices missing"
+469,L88:26,fits,"chart remark, prices missing"
+470,L88:28,fits,"chart remark, prices missing"
+471,L88:50,fits,"chart remark, prices missing"
+472,L88:150,outside,how a larger center comes about
+473,L88:170,outside,how a larger center comes about
+474,L89:43,fits,claim on the list (every movement ends / contains a center)
+475,L89:55,follows,third-kind point and end of the center are one event; until then it lasts
+476,L89:57,fits,that an end must come at last is left open; a list may stop before it
+477,L89:65,outside,"trend, consolidation or how two centers of a trend lie"
+478,L89:65,outside,"trend, consolidation or how two centers of a trend lie"
+479,L89:301,outside,how a larger center comes about
+480,L91:202,fits,"chart remark, prices missing"
+481,L91:212,outside,"divergence, strength, advice or trading"
+482,L91:252,outside,"divergence, strength, advice or trading"
+483,L91:256,conflicts,"Clause 2: a return that only touches the edge reaches the range, so the center goes on; the sentence calls it ended. Prices 20,10,15,12,20,15: range 12-15, return low 15."
+484,L91:260,fits,claim on the list (nine-piece limit); the rule sets no limit
+485,L92:32,fits,that an end must come at last is left open; a list may stop before it
+486,L92:34,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+487,L92:36,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+488,L92:38,fits,claim on the list (nine-piece limit); the rule sets no limit
+489,L92:40,fits,that an end must come at last is left open; a list may stop before it
+490,L92:42,follows,a return that reaches leaves the center lasting
+491,L92:44,outside,how a larger center comes about
+492,L92:212,fits,"chart remark, prices missing"
+493,L95:84,outside,how a larger center comes about
+494,L96:65,fits,claim on the list (nine-piece limit); the rule sets no limit
+495,L97:134,fits,"chart remark, prices missing"
+496,L97:138,fits,"chart remark, prices missing"
+497,L97:140,follows,third-kind point and end of the center are one event; until then it lasts
+498,L97:250,outside,"divergence, strength, advice or trading"
+499,L97:252,follows,third-kind point and end of the center are one event; until then it lasts
+500,L98:76,follows,third-kind point and end of the center are one event; until then it lasts
+501,L99:31,outside,"divergence, strength, advice or trading"
+502,L99:31,conflicts,"Clause 4 wants at least one completed piece between two centers; a bare gap is not a piece (no price list, since pieces join end to start)."
+503,L99:33,fits,second reading or same-level split that the author allows
+504,L99:35,fits,second reading or same-level split that the author allows
+505,L99:37,fits,second reading or same-level split that the author allows
+506,L99:41,follows,at least one piece lies between two centers and no piece is shared
+507,L99:43,outside,how a larger center comes about
+508,L99:143,outside,"divergence, strength, advice or trading"
+509,L99:169,fits,context missing; nothing in it is against the rule
+510,L99:203,fits,"chart remark, prices missing"
+511,L100:35,follows,third-kind point and end of the center are one event; until then it lasts
+512,L100:35,fits,"chart remark, prices missing"
+513,L100:45,follows,third-kind point and end of the center are one event; until then it lasts
+514,L100:45,fits,"chart remark, prices missing"
+515,L100:197,fits,claim on the list (nine-piece limit); the rule sets no limit
+516,L100:197,follows,third-kind point and end of the center are one event; until then it lasts
+517,L101:22,follows,third-kind point and end of the center are one event; until then it lasts
+518,L101:30,fits,"chart remark, prices missing"
+519,L101:42,outside,"divergence, strength, advice or trading"
+520,L101:42,fits,context missing; nothing in it is against the rule
+521,L102:24,outside,"levels, recursion or theory in general; nothing on begin, range or end"
+522,L105:507,fits,"chart remark, prices missing"
+523,L106:130,follows,clause 2: ended exactly when the return does not reach the range
+524,L106:178,outside,"trend, consolidation or how two centers of a trend lie"

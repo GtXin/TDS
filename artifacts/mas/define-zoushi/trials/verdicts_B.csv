@@ -1,0 +1,41 @@
+row,id,label_c1,label_c2,reason
+1,L10:77-2,fits,fits,Chart remark with prices missing; says an adjustment may end today by a 5-day-line test the rule does not use
+2,L16:439-1,follows,follows,A trend has two or more centers of at least three pieces each so it always has clear highs and lows
+3,L16:511-1,outside,outside,Announcement of a coming article; says nothing about movements
+4,L16:699-1,outside,outside,Relation between levels; frame judges one level only
+5,L17:21-1,fits,fits,Close to C3; every typed movement is 盘整/上涨/下跌 but pieces before the first center (c1: none; c2: untyped earlier movement) leave the claim open
+6,L17:239-1,outside,outside,How a center is formed from three sub-level trends on one chart; memo 022 matter
+7,L17:553-2,follows,follows,Both let a one-center last movement turn into a trend when the next center lies apart (c1 rule 5 not yet; c2 rule 4 provisional)
+8,L17:769-1,follows,follows,A movement with exactly one center is 盘整 and every trend has at least two centers
+9,L18:26-1,follows,follows,Same definition as L17:769; one center gives 盘整
+10,L18:40-1,outside,outside,Remark that extension is the hard part; asserts nothing about what is a movement or where it ends
+11,L19:237-1,outside,outside,Parsing of the center definition; center formation is memo 022
+12,L19:489-1,outside,outside,Where a daily center is found on the 30-minute chart; center formation and other levels
+13,L21:30-2,conflicts,conflicts,"New center above after a third buy point is said to form an up trend, but after an up trend (D5) both rules make the center a lone 盘整"
+14,L21:36-1,follows,follows,May-sentences: after a 盘整 the next center may lie below and a center may end at any time; both rules allow this; buy-point part outside
+15,L22:634-1,follows,follows,Qualified sense; every movement holds at least one center hence at least three pieces
+16,L23:220-2,follows,follows,After the core is left the next center is apart (trend or extension) or overlapping (larger center per D3); both rules give exactly these
+17,L24:38-1,outside,outside,Third buy point after a 盘整 divergence places a center end not a movement end; center end is ground
+18,L25:118-1,conflicts,conflicts,Holds only under non-same-level dividing (D2); both rules allow a same-level 盘整 center between two same-direction trends
+19,L25:186-2,follows,follows,Both rules type movements from centers only (D1)
+20,L27:20-2,outside,outside,Divergence measured by strength between two movements; outside the frame
+21,L31:68-4,question,question,Editor's note (注) not the author's text
+22,L33:152-1,outside,outside,Definition of center; memo 022 matter
+23,L33:174-1,follows,follows,Same-level 盘整 followed by 盘整 is allowed (overlap opens a new 盘整); the 'larger level' part is another level
+24,L35:16-6,follows,follows,Each center lower than the one before continues a down trend in both rules
+25,L35:20-4,outside,outside,Forming a 30-minute center from 5-minute movements; center formation at another level
+26,L37:134-4,outside,outside,Operating advice in a 盘整 until a third-kind point
+27,L38:38-1,outside,outside,Mechanical operating program; alternation of pieces is given by the ground; rest is advice
+28,L38:38-7,outside,outside,Operating advice on when to stop holding
+29,L41:181-1,follows,follows,Up and down trends contain at least two centers in both rules; center composition part is memo 022
+30,L53:44-2,conflicts,conflicts,"Says a member of the earlier center touching the next center makes it a larger level; both rules drop the terminal member from the outer range, so a terminal that touches can still give 'up' and a trend"
+31,L54:75-3,outside,outside,Operating advice in center oscillation
+32,L59:71-2,fits,fits,Divergence marks the end of a one-way movement; C4-like claim the rules leave open
+33,L77:35-3,outside,outside,Exhaustion gap and the level of the following adjustment; other levels
+34,L83:31-1,outside,outside,Shape and complexity of neighbouring centers in a trend; says nothing on what is a movement or where it ends
+35,L89:65-3,follows,follows,盘整 has one center and a trend two or more with no upper limit
+36,L98:106-1,fits,fits,Chart remark with prices missing about a 30-minute movement ending and the next one going up
+37,L102:352-3,question,question,Editor's note in parentheses criticizing the author's division
+38,L105:87-3,outside,outside,Operating advice in an oscillation
+39,L105:599-2,question,question,Editor's note (娇) not the author's text
+40,L106:38-1,outside,outside,Author quoting his own rotation advice; top divergence used as advice

@@ -1,0 +1,41 @@
+id,verdict,reason
+1,outside,"about what follows a center, not the center"
+2,follows,first three completed pieces make it
+3,question,reader speaks
+4,question,reader speaks
+5,follows,three consecutive lower pieces make one
+6,follows,a new center after the first can happen on a path
+7,follows,return that does not touch the center gives third-kind point
+8,question,reader speaks
+9,question,reader speaks
+10,outside,accuracy of method
+11,outside,announcement
+12,follows,"first three pieces fix it, later ones extend it"
+13,fits,"chart remark, prices missing"
+14,outside,trading advice
+15,outside,"divergence, only names center position"
+16,outside,"expansion between levels, not the center at one level"
+17,question,reader speaks
+18,conflicts,"six more pieces split the center, rule has no limit"
+19,outside,where divergence pulls price
+20,outside,risk handling
+21,question,editor's note
+22,follows,"overlap of three adjacent pieces, our pieces in their place"
+23,outside,trading advice
+24,outside,when a trend can end
+25,follows,third-kind sell point means the center has ended
+26,outside,"recursion over levels, frame is one level"
+27,outside,trading advice
+28,fits,"chart remark, goes on or ends is left open"
+29,follows,center goes on until third-kind point
+30,question,reader speaks
+31,outside,about industries
+32,outside,market tactics
+33,outside,trading advice
+34,conflicts,return stopping at the edge would still give third-kind point
+35,follows,return must not reach the edge for third-kind point
+36,question,reader speaks
+37,outside,support level on an index
+38,outside,choice of Bollinger band level
+39,fits,"third-kind point absent on this chart, prices missing"
+40,outside,"trading chances, larger levels"

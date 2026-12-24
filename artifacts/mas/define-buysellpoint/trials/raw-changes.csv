@@ -1,0 +1,13 @@
+mode,candidate,n,s,e,side,previous,new,old_nseg,new_nseg
+strong/strong,A,2525,9,12,B,N,P,13,13
+strong/strong,B,2525,9,12,B,N,P,13,13
+strong/weak,A,2525,9,14,B,N,P,15,15
+weak/strong,A,745,1,5,S,Y@2699,absent,7,5
+weak/strong,B,745,1,5,S,Y@2699,absent,7,5
+weak/strong,A,4799,24,34,B,Y@3121,Y@3027,36,36
+weak/weak,A,745,3,6,S,Y@2699,absent,8,6
+weak/weak,B,745,3,6,S,Y@2699,absent,8,6
+weak/weak,A,8199,62,65,B,Y@2958,Y@2933,67,67
+weak/weak,B,8199,62,65,B,Y@2958,Y@2933,67,67
+weak/weak,A,8250,62,65,B,Y@2933,Y@2958,67,68
+weak/weak,B,8250,62,65,B,Y@2933,Y@2958,67,68

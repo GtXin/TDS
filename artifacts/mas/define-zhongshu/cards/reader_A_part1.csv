@@ -1,0 +1,224 @@
+source,voice,role,question,text,says
+L17:45,body,definition,1;2,某级别走势类型中，被至少三个连续次级别走势类型所重叠的部分，称为缠中说禅走势中枢,"A center is the part shared by at least three consecutive pieces of the next lower level. (Also L17:47, L17:767, L17:383.)"
+L17:47,body,definition,1,对最后不能分解的级别，其缠中说禅走势中枢就不能用“至少三个连续次级别走势类型所重叠”定义，而定义为至少三个该级别单位K线重叠部分,"At the lowest level, which cannot be split further, the center is the shared part of at least three unit bars instead. (Also L17:977, L29:187, L29:295.)"
+L17:57,body,claim,1,任何图形上的“向上+向下+向上”或“向下+向上+向下”都必然产生某一级别的缠中说禅走势中枢,Any up-down-up or down-up-down necessarily makes a center of some level.
+L17:59,body,theorem,1,任何级别任何完成的走势类型，必然包含一个以上的缠中说禅走势中枢,"Every completed movement contains at least one center. (Also L18:32, L17:775, L19:181, L25:146.)"
+L17:201,reply,claim,1,不是次级别重叠高级别，是次级别之间的重叠,"The overlap is among the lower-level pieces themselves, not between a lower and a higher level. (Also L19:413, L19:415.)"
+L17:239,reply,example,1;3,580991从11月8日到11月28日，三个次级趋势构成的日线中枢,Worked example: in 580991 three lower-level runs from 8 Nov to 28 Nov form one daily center. (Also L17:277.)
+L17:285,reply,example,1;2,三段走势，不正好构成一个重叠吗？区间就在0。677与0。803之间，构成中枢,"Worked example: the three pieces of 580991 overlap between 0.677 and 0.803, and that is the center. (Also L17:387.)"
+L17:299,reply,claim,1,不是几条K线的重叠，是至少三个连续次级别类型走势重叠部分所构成,Above the lowest level a few overlapping bars are not a center; at least three consecutive lower-level pieces are needed. (Also L19:489.)
+L17:373,reply,example,2,A段经过8元到18元，B段经过18元到12元，C段经过12元到24元，你说这ABC三段的重叠部分在什么地方？,"Worked example set as a question: A 8 to 18, B 18 to 12, C 12 to 24; find the shared part. The author leaves the answer to the reader."
+L17:385,reply,definition,1,关键是这几词：三个、连续、次级别、重叠,"The key words of the definition are three, consecutive, lower level, overlap."
+L17:535,reply,claim,3;4,什么叫至少？如果一万年在一个区间里，那还是一个中枢,"""At least three"" sets no upper limit: ten thousand years inside one range is still one center."
+L17:597,reply,example,1,周线见底后根本连一个中枢都没形成，因为都没有形成典型的日线级别连续三类型走势的重叠，那些都只是日线级别的中枢,"Worked example: the index has no weekly center after the low, because no three consecutive daily-level movements overlap."
+L17:641,reply,claim,1,谁告诉你走势中枢一定要两个的，盘整有多少个？,A completed movement need not have two centers; a consolidation has one. (Also L31:252.)
+L17:671,reply,example,3;4,其后是一个未完成的走势类型，暂时只构成一个中枢,Worked example: after 23 Oct 580991 is an unfinished movement that so far holds one center. (Also L17:789.)
+L17:965,reply,claim,1,有了中枢的定义后，就不用考虑什么高、低点了，只要向上构成两个中枢就是上涨,"Once centers are defined, highs and lows are no longer needed to tell a rise; two centers upward make a rise."
+L17:1055,reply,definition,2,"一般以前三个次级别重叠为标准，严格的公式可以这样表示：走势类型A、B、C，分别的高、低点是a1\a2,b1\b2,c1\c2。则，中枢的区间就是（max（a2,b2,c2)，min（a1,b1,c1))","The first three pieces set the standard: with highs a1,b1,c1 and lows a2,b2,c2 the range is from max of the lows to min of the highs."
+L17:1103,reply,claim,1;3,次级别的前三个走势类型都是完成的才构成该级别的中枢,Only when the first three lower-level pieces are all completed is there a center.
+L17:1155,reply,claim,1;4,这将会构成高一级别的中枢。而在本级别中，也将这看成一个中枢。在一个趋势中，中枢之间是绝对不重叠的,"If a second center slightly overlaps the first, a higher-level center forms, and at the present level the two are also seen as one center."
+L17:1165,reply,claim,2,其高低点的形成，是由该次级别某种走势类型完成后转化，产生的第一类买卖点而来。这个高低点，是在走势中枢之外的,The highs and lows of a consolidation lie outside the center range.
+L18:24,body,definition,2,具体的计算以前三个连续次级别的重叠为准,The range is computed from the overlap of the first three consecutive pieces.
+L18:24,body,definition,2,"次级别的连续三个走势类型A、B、C，分别的高、低点是a1\a2,b1\b2,c1\c2。则，中枢的区间就是（max（娇注：a2,b2,c2），min（娇注：a1,b1,c1））","Formula for the range: highest of the three lows to lowest of the three highs (the brackets marked as notes hold the arguments, as L17:1055 shows)."
+L18:24,body,definition,1;3,次级别的前三个走势类型都是完成的才构成该级别的缠中说禅走势中枢,The first three pieces must all be completed for the center to exist.
+L18:28,body,definition,2,趋势中的缠中说禅走势中枢之间必须绝对不存在重叠,Within a trend the centers must not overlap at all.
+L18:40,body,claim,3;4,三个重叠的连续次级别走势类型后，盘整就可以随时完成,After three overlapping pieces the consolidation may be complete at any time.
+L18:40,body,claim,4,但这可以不结束，可以不断延伸下去，不断围绕这缠中说禅中枢上上下下地延伸下去直到无穷都是可以的,It need not end; it may go on moving up and down around the center without limit.
+L18:44,body,claim,4,对于盘整来说，其“延伸”就在于不能产生新的“缠中说禅走势中枢”,A consolidation goes on as long as no new center arises.
+L18:50,body,theorem,3,在趋势中，连接两个同级别“缠中说禅走势中枢”的必然是次级别以下级别(娇注：次级别以及次级别以下级别）的走势类型,What connects two centers of one level in a trend is a movement of the next lower level or below.
+L18:52,body,claim,3,首先，这不必然是趋势，任何走势类型都可能，最极端的就是跳空缺口后形成新的“缠中说禅走势中枢”,"The connection between two centers may be any kind of movement, in the extreme only a price gap."
+L18:54,body,theorem,4,维持“缠中说禅走势中枢”的一个充分必要条件就是任何一个离开该中枢的走势类型都必须是次级别以下的并以次级别以下的走势类型返回,A center is maintained if and only if every movement that leaves it is of lower level and a lower-level movement returns to it.
+L18:54,body,claim,4,无论是离开还是返回，只要是同级别的走势类型，就意味着形成新的“缠中说禅走势中枢”,"If the leaving or returning movement is of the same level as the center, a new center has formed."
+L18:56,body,theorem,4,在盘整中，无论是离开还是返回“缠中说禅走势中枢”的走势类型必然是次级别以下的,In a consolidation every movement leaving or returning to the center is of lower level.
+L18:58,body,claim,2,这个V型尖顶那根K线的极端位置就构成盘整中的高低点，这种情况十分常见,The high or low of a consolidation is usually the extreme of the single lowest-level bar at the turn between leaving and returning.
+L18:64,body,theorem,4,某级别“缠中说禅走势中枢”的破坏，当且仅当一个次级别走势离开该“缠中说禅走势中枢”后，其后的次级别回抽走势不重新回到该“缠中说禅走势中枢”内,A center is broken if and only if a lower-level piece leaves it and the next lower-level piece back does not return into it.
+L19:121,reply,claim,2,关键是前后两个中枢不能有重叠，否则只是构成更大级别的盘整,Two successive centers must not overlap; otherwise there is only a larger consolidation.
+L19:135,reply,claim,4,如果以一个次级别的盘整类型离开中枢，返回当然不可能也是盘整类型，否则就构成一个大级别的盘整类型，这就与原中枢维持的前提矛盾了,"If a consolidation-type piece leaves the center, the returning piece cannot also be a consolidation."
+L19:169,reply,claim,2;3,当然不是所有都在其中，否则怎么会去探讨离开与返回中枢的运动定理？,Not every price during a center lies inside its range; movement leaves the range and returns.
+L19:189,reply,example,1;2,一字线构成的就是最低级别的价值中枢,Edge case: a day traded at one single price is a center of the lowest level.
+L19:279,reply,claim,1,中枢和盘整不是一回事情。当然，因为盘整只有一个中枢，所以很容易搞混,"A center is not the same thing as a consolidation, though a consolidation has just one center."
+L19:349,reply,definition,2;3,中枢是以前三个次级别运动为准的，后面的是走势类型的延伸，在盘整的走势类型延伸中，其运动方式就是围绕这中枢的运动,"The center is fixed by the first three pieces; what follows is extension, moving around that center."
+L19:399,reply,claim,4,盘整可以不断延续下去，不断围绕中枢运动，这叫盘整的延伸,A consolidation may go on and on around its center; this is called extension.
+L19:467,reply,claim,1;3,出现第三个，那前两个肯定完成了，否则也没有第三个出现,"When a third piece appears, the first two are certainly completed."
+L19:467,reply,example,1,如果这第三个不完成，例如在30分钟的级别里，出现一个最低级别的缺口，直接就跳到前两个类型之外去。那根本就不能构成重叠了，中枢只能在其后的走势中形成,"Edge case: if the third piece is unfinished and a gap takes price clear of the first two, there is no overlap and the center can form only later."
+L19:469,reply,example,1,一个股票连续30天一开盘就涨停，30条横线向上，这样，在日线上就不可能形成中枢，最多只在1分钟图上形成30个中枢,"Worked example: thirty limit-up days at one price each make no daily center, at most thirty one-minute centers."
+L19:515,reply,claim,1,下跌+下跌还是 下跌，只能算一个走势类型,"Two falls in a row count as one piece, so three falls cannot make a center."
+L19:515,reply,claim,1,缺口不等于中枢，只是连接中枢的最低级别,"A price gap is not a center, only a connection of the lowest level between centers."
+L19:529,reply,example,1;3,次级别的三个走势还没完全走出来，从纯技术上，还有从这里直接回头，也就是假突破的风险，所以还要等时间来确认中枢形成,A second center whose three lower-level pieces are not fully out is not yet confirmed.
+L19:637,reply,claim,4,中枢形成后的走势不一定要超越中枢的范围，例如收敛三角形的走势，就一定一直在中枢的范围内,"After it forms, movement need not leave the range; a contracting triangle stays inside it."
+L19:689,reply,claim,1,至少要突破5日线才算一个回调，否则就是个飞吻，那不算是一个真正的调整，也不能算一个中枢,A setback that does not break the 5-day average is not a real adjustment and not a center.
+L19:693,reply,claim,1,任何一个回调必然在某级别产生中枢，不谈级别光谈中枢没有任何意义,Every setback makes a center on some level; talking of a center without a level is meaningless.
+L19:779,reply,claim,1,关键是他能不能走出三段次级别的重叠走势，这点你自己就可以判断，是客观的,"Whether a center exists depends only on whether three overlapping lower-level pieces appear, and that is objective."
+L19:781,reply,example,2,还是0。677到0。803，现在一直围绕着波动。不过这不是精确的说法,"Worked example: the 580991 daily center is still 0.677 to 0.803 and price moves around it, though the author calls this imprecise."
+L19:935,reply,claim,2,第三段跑到前两段外是最正常不过的。关键是看三段重叠的部分,The third piece may run beyond the first two; only the part shared by the three matters. (Also L19:1055.)
+L19:1063,reply,claim,1;2,三段是互相连着的，三段必然有重叠，根本没有可能有什么光边界重叠的情况,Edge case: the author says three joined pieces always overlap and that touching only at a boundary cannot happen.
+L19:1063,reply,example,1,上、上、上，但这只构成一个上，不能把这当成三段,"Up, up, up is one piece, not three."
+L19:1209,reply,claim,1,没有什么三个连续的中枢，而是三个连续的次级别走势构成一个中枢,"Three consecutive lower-level pieces, not three consecutive centers, form a center. (Also L41:103, L41:181.)"
+L19:1285,reply,claim,1,在上涨+盘整+下跌中，至少有5个该级别的中枢,"A rise, a consolidation and a fall of one level hold at least five centers of that level and are not one center of it."
+L19:1287,reply,definition,1,中枢必须由三个次级别完成的走势类型构成，这是必须的,A center must consist of three completed lower-level pieces.
+L19:1309,reply,example,4,在30分钟图上，并没形成中枢的离开，因为有重叠,"Worked example (600832): there is no leaving of the center, because there is still overlap."
+L19:1369,reply,example,1;3,该股要不形成，就必须从明天开始，不能回跌了，马上突破，否则就形成日线的中枢,"Whether a center forms is still open: an immediate breakout prevents it, a further fall completes it."
+L20:30,body,definition,2;4,缠中说禅走势中枢由前三个连续次级别走势类型的重叠部分确定，其后的走势有两种情况,"The first three pieces fix the center; afterwards there are two cases, extension or a new center of the same level (L20:32, L20:34)."
+L20:36,body,definition,2,同级别的前后缠中说禅走势中枢是不能有任何重叠的，这包括任何围绕走势中枢产生的任何瞬间波动之间的重叠,In a trend neither the centers nor any momentary fluctuation around them may overlap.
+L20:38,body,claim,2;4,如果三个连续次级别走势类型的重叠区间虽然不和前面的走势中枢有任何重叠，但围绕该中枢产生的波动触及前面走势中枢延续时的某个瞬间波动区间，这时候，就不能认为该走势类型是趋势，而只是产生一个更大级别的缠中说禅走势中枢,"If the ranges are apart but the fluctuations around them touch, there is no trend, only a larger center."
+L20:44,body,claim,4,所有围绕走势中枢产生的前后两个次级波动都必须至少有一个触及走势中枢的区间,"While a center is extending, of every two successive lower-level swings at least one must touch its range."
+L20:44,body,claim,4,否则，就必然产生一个新的三次连续次级走势类型的重叠部分离开原来的走势中枢，这与走势中枢的延续矛盾,"Otherwise a new overlap of three pieces arises away from the old center, which contradicts its continuing."
+L20:46,body,claim,4,一个走势中枢完成前，其波动触及上一个走势中枢或延伸时的某个瞬间波动区间，由此产生更大级别的走势中枢,"If, before a center is completed, its swings touch the previous center or a swing around it, a larger center arises."
+L20:48,body,example,4,只能算是一分钟级别上出现了走势中枢的延伸，无论这个延伸有多长时间，都不可能产生更大级别的走势中枢,"Worked example: a stock locked at limit-up is one extending one-minute center; however long, it never becomes larger."
+L20:48,body,example,1;2,每天就成交一次，每天的价位都一样，这样也只形成一个一分钟的走势中枢,"Edge case: one trade a day, always at the same price, still makes just one one-minute center."
+L20:50,body,claim,4,走势中枢的延伸与不断产生新的走势中枢并相应围绕波动互不重叠而形成趋势，在这两种情况下（娇注：中枢延伸和趋势的情况下），一定不可能形成更大级别的走势中枢,Extension of a center can never by itself form a larger center. (Also L23:216.)
+L20:58,body,theorem,4,更大级别缠中说禅走势中枢产生，当且仅当围绕连续两个同级别缠中说禅走势中枢产生的波动区间产生重叠,A larger center arises if and only if the swing ranges around two successive centers overlap.
+L20:62,body,definition,2,"中枢的区间就是[max（娇注：a2,b2,c2），min（娇注：a1,b1,c1）]。而中枢的形成无非两种，一种是回升形成的，一种是回调形成的","Range formula written as a closed interval; a center forms in one of two ways, by a rise back or by a pullback."
+L20:66,body,definition,2;3,"对于第一种有a1=b1,b2=c2；对第二种有a2=b2,b1=c1。但无论是哪种情况，中枢的公式都可以简化为[max（娇注：a2,c2），min（娇注：a1,c1）]","Rise-back centers run up-down-up, pullback centers down-up-down; in both cases the first and third piece alone give the range."
+L20:66,body,definition,2;3,在中枢的形成与延伸中，由与中枢形成方向一致的次级别走势类型的区间重叠确定,Forming and extension are both decided by the overlap of the pieces that run in the direction of forming (Z pieces).
+L20:66,body,definition,2,"定义四个指标：GG=max(gn),G=min(gn),D=max(dn),DD=min(dn)，n遍历中枢中所有Zn","GG, G, D, DD are the extremes of highs and lows over all Z pieces of the center. (Also L20:126.)"
+L20:68,body,definition,2,"ZG= min(g1、g2),ZD=max(d1、d2)，显然，[ZD，ZG]就是缠中说禅走势中枢的区间","The range is [ZD, ZG], from the first two Z pieces only, so it stays fixed. (Also L20:126.)"
+L20:70,body,theorem,4,走势中枢的延伸等价于任意区间[dn，gn]与[ZD，ZG]有重叠,"A center extends exactly as long as the range of every Z piece overlaps [ZD, ZG]."
+L20:72,body,theorem,2,后GG<前DD，等价于下跌及其延续；后DD>前GG等价于上涨及其延续,Two centers make a trend exactly when their full swing ranges are strictly apart. (Also L20:130.)
+L20:72,body,theorem,2;4,后ZG<前ZD且后GG>=前DD，或后ZD>前ZG且后DD=<前GG，则等价于形成高级别的走势中枢,"If the ranges are apart but the full swings meet, a single equal price included, a larger center forms. (Also L20:130.)"
+L20:74,body,theorem,4,一个次级别走势类型向上离开缠中说禅走势中枢，然后以一个次级别走势类型回试，其低点不跌破ZG，则构成第三类买点,Third buy point: a piece leaves upward and the next piece back has a low that does not fall below ZG.
+L20:74,body,theorem,4,一个次级别走势类型向下离开缠中说禅走势中枢，然后以一个次级别走势类型回抽，其高点不升破ZD，则构成第三类卖点,Third sell point: a piece leaves downward and the next piece back has a high that does not rise above ZD.
+L20:76,body,claim,4,并不是任何回调回抽都是第三类买卖点，必须是第一次,Only the first pullback after leaving counts as the third buy or sell point.
+L20:76,body,claim,4,第三类买卖点后，并不必然是趋势，也有进入更大级别盘整的可能,"After a third point a trend need not follow; a larger consolidation is possible. (Also L21:30, L24:148.)"
+L20:128,body,theorem,4,若有Zn，使得dn>ZG或gn<ZD，则必然产生高级别的走势中枢或趋势及延续,"If some Z piece lies strictly above ZG or strictly below ZD, a larger center or a trend follows, so the extension is over. (L20:70 holds a damaged copy; also L23:220.)"
+L20:206,reply,claim,4,中枢的离开返回是针对围绕中枢的运动说的，这里研究的是中枢自身的变化,"Leaving and returning describe motion around a center; extension, new center and larger center describe change of the center itself."
+L20:392,reply,claim,1,次级别上涨+次级别盘整+次级别下跌，那就已经是次级别上的三段走势了，当然就构成本级别的中枢了,"A lower-level rise, consolidation and fall are three lower-level pieces and so form a center of this level."
+L20:412,reply,claim,4,并不是有中枢就有第三类买点的，因为中枢是可以延伸、还可以扩张的,"A center need not produce a third buy point, since it may extend or expand."
+L21:26,body,claim,4,中枢延续必然要求所有中枢上的走势都必然转折向下,"While a center continues, every movement above it must turn back down."
+L21:36,body,claim,4,中枢形成后随时都可以打破而结束延续,"Once formed, a center can be broken at any time, which ends its continuing."
+L21:40,body,claim,4,在其上产生一个次级别的回抽不触及该中枢,Here the third buy point is described as a pullback that does not touch the center.
+L21:42,body,example,1;3,从1992年到2005年，一个完美的年级别缠中说禅中枢的三段次级别走势完成,Worked example: from 1992 to 2005 the three pieces of a yearly center of the index were completed.
+L21:44,body,example,2,该中枢是中国股市的第一个年中枢，区间在998到1558点,Worked example: the range of that yearly center is 998 to 1558 points.
+L21:46,body,example,4,只要不重新跌回1558点，就将构成中国股市年线级别上的第三类买点,Worked example: the third buy point needs only that the pullback does not fall back to the upper edge 1558.
+L21:174,reply,claim,2,在周线上找次级别也就是日线上三段走势，按中枢的公式去确定，并不存在两个区间总和的问题,"The range of a larger center comes from its own three pieces by the formula, not from joining two smaller ranges."
+L21:510,reply,example,4,目前这样的走势，延伸、扩张、新生都可能,"Once the center has its three pieces, extension, expansion and a new center are all still possible."
+L22:150,reply,claim,3;4,一般中枢的延伸，如果是收敛形态，都会走成三角形,An extending center that contracts takes the shape of a triangle.
+L22:442,reply,claim,4,中枢的级别是逐步加大的，这在调整中十分常见。这就是中枢扩张的意思,A center may grow in level step by step; this is expansion.
+L22:474,reply,claim,1,没有什么上涨中枢的概念。上涨有两个中枢，你说什么是上涨中枢？当然，可以说是回调形成的中枢，也可以说回升形成的中枢，但这都只是为了形象，不是精确的概念,There is no exact notion of a rising center; formed by a pullback or by a rise back is only a figure of speech.
+L22:476,reply,example,1;2,你说的例子，只形成一个1分钟中枢的延续,"Edge case: asked about minute bars 5-5.1, 5.1, 5.1-5.2 that share the single price 5.1, the author accepts a one-minute center, continuing, but not a 5-minute one."
+L22:484,reply,claim,4,中枢有三种运动：延续、扩展、新生,"A center has three kinds of motion: continuing, expanding, new birth. (Also L21:24.)"
+L22:634,reply,claim,1,任何一个走势图形的完成，必须包含三个以上的次级别趋走势类型。这和“任何的走势类型必须至少包含一个该级别的中枢”是等价的,"To be complete a movement must hold at least three lower-level pieces, which is the same as holding one center."
+L23:554,reply,claim,4,只需要一个30分钟级别的回试不回原来日线中枢就可以了。但如果是周线上的，那第三类买点必须是日线级别的回抽,"The pullback that ends a center must be of exactly the next lower level: 30 minutes for a daily, daily for a weekly center."
+L23:658,reply,claim,1;3,回调形成的中枢一定是下、上、下方式的，当然，这里的下、上、下，可以有一段是以盘整的平走替代,"A center formed by a pullback is always down-up-down, but one of the pieces may be a sideways consolidation."
+L23:672,reply,example,4,该股并不构成一个精确的三类买点，因为有所重叠,"Worked example (600196): no exact third buy point, because the pullback still overlaps the center."
+L23:884,reply,example,4,是在周线的中枢里，但在日线的中枢外，而对于日线上的第三类买点，只要一个30分钟级别的回抽不破日线中枢就可以了,"Worked example (600684): the same pullback is inside the weekly but outside the daily center, and only the center of the judged level counts."
+L24:22,body,claim,3,B 的中枢级别比A、C 里的中枢级别都要大，否则A、B、C 就连成一个大的趋势或大的中枢了,"A connecting stretch B between two same-way trends must hold a center larger than theirs, or all join into one trend or one center."
+L24:28,body,example,1;3,11日11 点30 分到15 日10 点35 分构成一个中枢。15 日10 点35 分到16日10 点25 分构成A 段。16 日10 点25 分到17 日10 点10 分，一个标准的三段构成新的中枢,"Worked example (601628, 5-minute): one center 11th 11:30 to 15th 10:35, a leg A to 16th 10:25, then a new three-piece center to 17th 10:10. (Also L24:210.)"
+L24:62,reply,definition,1;3,不是随便三段就是的。这是最基础的东西，不能到现在还搞不清楚。如果是向上的走势，里面的中枢一定是下-上-下的，向下的相反,"Not any three pieces will do: inside an upward run the center is down-up-down, inside a downward run up-down-up."
+L24:118,reply,claim,3,一个趋势，有两个中枢，因此至少就有6段走势，然后加上前面低部回拉的第一段，最后冲刺的一段，还有连接两个中枢的一段，至少有9段走势是明确无误的,"A two-center trend has at least nine pieces: three for each center, plus one before, one between and one after, so these are not members."
+L24:150,reply,claim,4,第三类买点的结束位置不一定是整个回拉的最低位置。因为一个三段回来，C段并不一定创新低,The end of the pullback that makes the third buy point need not be its lowest price.
+L24:152,reply,claim,4,还有三角形5段回拉的，只要最后一次回拉不回到原来的中枢就可以了,A pullback may have five parts; it is enough that the last one does not return into the center.
+L25:118,reply,claim,4,连接两同向趋势的盘整中枢，当然要比那两趋势的中枢级别高，否则就归到其中一个趋势去了,"A center between two same-way trends must be of higher level, or it belongs to one of the trends."
+L25:134,reply,example,4,由于触及最高点，使得存在演化成大中枢的危险，但由于回试如果是两次的，那只要下一次不跌破这个位置，那就会使得中枢的脱离得到确认,Worked example: touching the outer high 2870 leaves the leaving open; a second pullback that holds confirms it.
+L25:146,reply,claim,3,中枢的位置没有什么固定的，哪里都可以，但只要是完整的走势类型，就一定至少有一个中枢,"A center may sit anywhere in a movement, but a complete movement has at least one."
+L25:170,reply,claim,4,第一次很低级别的回抽，只要不跌回中枢里面，而是触及围绕中枢震荡的外围高点，就象这次的2870，那还不能肯定就一定会构成更大级别的中枢,A pullback of very low level that touches only the outer swing high of the old center does not yet decide for a larger center.
+L25:170,reply,claim,4,只有当次级别的，对日线来说，也就是至少是30分钟级别的回拉触及，才算是构成更大级别的中枢,Only a pullback of at least the next lower level that touches the outer swings makes a larger center.
+L25:186,reply,example,3;4,这不构成下跌，只是一个中枢的复杂延伸构成，没有两个中枢,"Worked example (600497): two supposed daily centers with overlapping outer edges are one center in complex extension, not two."
+L25:206,reply,claim,4,从顶上直接打破上升最后一个中枢的情况，一般情况下都会回拉过来形成大的中枢,"When the last center of a rise is broken straight from the top, price usually comes back and a larger center forms."
+L25:218,reply,example,1,在5分钟上也是一段单纯的5分钟的下跌走势，没有三段,"Worked example (601333): a drop in a straight line has no three lower-level pieces, so it is not yet a completed third 30-minute piece."
+L25:220,reply,claim,1,一般，在30分钟上看出一条直线下来的走势，是不会有30分钟中枢的,A straight-line move on the 30-minute chart holds no 30-minute center.
+L25:222,reply,example,1,在30分钟上3段直上直下的走势，不会构成日线的中枢，只能是30分钟的中枢,"Three straight up-and-down moves on the 30-minute chart make a 30-minute center, not a daily one."
+L25:244,reply,claim,1;3,在上升中形成中枢的地方必然对应着调整，当然是从高点开始算起，自然就是下上下的,"In a rise the center begins at the high where the adjustment starts, so its pieces are down-up-down."
+L25:564,reply,claim,1,中枢和盘整根本就是两个不同层次的东西,Center and consolidation are things on two different layers.
+L26:182,reply,example,3,中枢和均线一点关系都没有，727到826是中枢,"Worked example (600497): the center runs from 27 July to 26 August, not only to 4 August; moving averages play no part."
+L27:28,body,example,3,构成第二段，一个典型的三角形，中枢的第二段出现三角形的情况很常见,"Worked example (000002, quarterly): the second piece of a center may itself be a triangle."
+L27:140,reply,example,3,5分钟中枢在昨天就形成了，010935到011410，，010935前面是一段，011410后面是一段,Worked example (600331): the center runs from 1 Feb 09:35 to 14:10; the pieces before and after it are not part of it. (Also L27:360.)
+L27:418,reply,claim,3,走势必完美，这是中枢形成的第三段,"The current fall is the third piece, still forming the center. (Also L27:534.)"
+L27:496,reply,claim,1;2,当然可以，什么情况都可以，只要这三段有重叠就可以,Asked whether B may go beyond the high or low of A: anything is allowed as long as the three pieces overlap.
+L27:502,reply,claim,4,只要走势走出来的，都是可能的组合，这很正常,Any combination of leaving and returning piece that the market produces is possible.
+L28:256,reply,example,3,共形成三个下跌的中枢：第一个1301055到1301345，第二2011105到2021110，第三2051005到2051330,"Worked example: the 5-minute fall from 2980 has three centers, with the start and end time of each. (Also L27:246.)"
+L28:298,reply,claim,1,跳空的级别是无限低的，不构成任何中枢中的一段,A price gap is of endlessly low level and never counts as a piece of a center. (Also L28:534.)
+L28:528,reply,claim,3,连续的涨停只构成1分钟中枢的上移，而缺口是比1分钟还低的级别,A run of limit-up days only moves one-minute centers upward; the gaps between are of still lower level.
+L28:558,reply,example,1;3,今天的951到1008，构成1分钟上的中枢，也是第二个。该中枢的第三段，是很弱的那种,Worked example: 09:51 to 10:08 is a one-minute center although its third piece is very weak. (Also L31:506.)
+L28:634,reply,definition,2,MAX的低点和MIN高点是对的，一般看前面三段，后面的不是围绕震荡产生的延伸，就是扩展,The range is from the highest low to the lowest high of the first three pieces; later pieces are extension or expansion.
+L29:41,body,claim,4,如果反弹连这都触及不了，就等于在下面又至少形成一个新的5分钟中枢,"If the return does not even touch DD, the lowest point of the swings, a new center forms below."
+L29:41,body,claim,4,这种只触及最后一个中枢的DD=min(dn)的反弹，就是背弛后最弱的反弹，这种反弹，将把最后一个中枢变成一个级别上的扩展,"A return that reaches only DD, not the range, turns the last center into a larger one."
+L29:55,body,claim,4,下跌最后一个中枢扩展，是一个未完成的走势类型的延续，还在一个走势类型里,"When the last center expands, the movement is still unfinished and the same."
+L29:101,reply,example,3;4,这个中枢是一个三角形，今天尾盘的杀跌是其第5段。三角形形成后就必然面临突破,Worked example: the center around 2720 is a triangle whose fifth piece is running; pieces after the third belong to the center.
+L29:187,reply,definition,1,如果你把1分钟当最低的，那就是3根K线重合部分就是1分钟的中枢,"If one minute is the lowest level, the shared part of three bars is the one-minute center."
+L29:235,reply,claim,3,你不能把前面的归到后面来。一个趋势完成，最后一段都至少在次级别以下出现背驰。按你那种分法的第一段，是前面一个走势类型的最后一个中枢,A stretch that belongs to the last center of the earlier movement cannot be counted as the first piece of the next center.
+L29:247,reply,claim,4,中枢是否延伸、扩展，有标准的数学公式的，自己好好找找，看当时的图就可以判断,Whether a center extends or expands follows from the formulas and can be judged at the time.
+L29:295,reply,definition,1,中枢其实是一个典型的递归,The center is a recursive notion: a lowest-level rule and a step from each level to the next.
+L29:351,reply,claim,4,中枢形成中的第一次级别走势连中枢都没形成，哪里谈得上该中枢的第三类买点,"While the first piece is running there is no center yet, so it cannot have a third buy point."
+L29:365,reply,claim,4,"后一个盘整的低点不会跌回前面中枢之内，这时候，无论后面怎么走，都至少有一个【dn,gn】不与中枢重叠，就不会是延伸了","If the low of the pullback stays out of the center, one Z range no longer overlaps it and the center does not extend."
+L30:99,reply,claim,4,在一个中枢还延伸的时候，只有一个中枢，不存在中枢1、2的问题,"While a center is still extending there is only one center, so overlapping centers 1 and 2 do not arise."
+L30:119,reply,example,1,如果价位是1分钟10元，下一分5元，然后又是7元，那是什么中枢都不会有，必须震荡稳定下来才有中枢,"Edge case: minute prices of 10, 5, 7 make no center at all."
+L30:157,reply,claim,4,关键是中枢，而不是围绕中枢的瞬间波动,"For the third buy point the range edge ZG counts, not the swing high GG."
+L31:74,reply,example,1;3,124到206是第一段，这次上来是第二段，所以必须有这次下来的第三段,"Worked example: 24 Jan to 6 Feb is the first piece, the rise the second, so a third must follow. The author corrects the level in L31:554."
+L31:196,reply,claim,1,中枢里的ABC三段，站在次级别上看，就是三个完成的走势类型的叠加,"The three pieces A, B, C of a center are three completed movements one level down."
+L31:204,reply,example,3,35那个是前面走势类型的中枢,"Worked example: the first center of the fall starts at 10:55 and not at 10:35, since that earlier stretch belongs to a center of the preceding movement. (Also L31:172.)"
+L31:204,reply,claim,3,一般标记中枢，都说前三段，后面的延伸，可说可不说,A center is usually marked by its first three pieces; the extension may be named or left out.
+L31:204,reply,claim,1;3,B段低点不能跌破A段的？中枢的定义里可没有这个要求,"The definition does not require that the low of B stay above the low of A, so a center need not start at the extreme."
+L31:238,reply,claim,4,像中枢的延伸、扩展等都在盘整里,A consolidation includes the extension and expansion of its center; it is not the center.
+L31:252,reply,claim,3,任何级别盘整怎么完成都只能是一个相应级别的中枢,"However a consolidation ends, it has exactly one center of its level."
+L31:256,reply,claim,1;3,盘整哪里有什么方向，只有趋势才有方向，这是最基本的概念。 中枢就是中枢，哪里有什么盘整中枢、趋势中枢之分？,"Asked which way the first piece runs in a consolidation: a consolidation has no direction, and a center is a center wherever it stands. (Also L31:276.)"
+L31:276,reply,claim,1,走势必完美等价说中枢一定可以形成，先把概念搞清楚，任何级别都不可能永远不形成中枢,That movements complete means that on every level a center must form sooner or later. (Also L31:292.)
+L31:340,reply,example,1,上下都没有1分钟三根以上的重叠，所以不能算是有1分钟的中枢,Worked example: without three or more overlapping one-minute bars there is no one-minute center.
+L31:468,reply,claim,1,没有三段，哪里有重叠？这就意味着永远向一个方向去，而这是不可能的,"Without three pieces there is no overlap, which would mean moving one way for ever."
+L31:514,reply,example,1,C段至少要有一个微微的向上，延续一点时间，才可能算是一个C段,Edge case: in a fall the third piece needs at least a slight rise lasting some time; a steady downward slant is not up-down-up.
+L31:536,reply,claim,2,瞬间的，如果在1分钟上不形成重叠，那不算,Edge case: a momentary price spike that makes no overlap on the one-minute chart does not count for the center.
+L31:554,reply,claim,1,周线中枢，首先要形成一个日线中枢，然后扩张开去，严格说，目前只是第一段里面的第三小段,A weekly center first needs a daily one that expands; the earlier count of three weekly pieces was not strict.
+L31:650,reply,example,3,前三段的级别一定是一样的，按你那种分法，就不一样了。其实后面都是中枢的延伸,The first three pieces must be of one level; what comes after them is extension.
+L31:656,reply,example,3;4,1048到1129，一个明显的上升中调整形成的中枢，三段很明显的，后面是该中枢的延伸。1413是第三类买点，确认中枢的完结,"Worked example: three pieces from 10:48 to 11:29 form the center, then it extends, and the third buy point at 14:13 confirms its end."
+L31:666,reply,claim,1,周线的，要每一段都有日线中枢，这不符合要求,Each piece of a weekly center must itself contain a daily center.
+L31:670,reply,claim,4,第三类买点关键是次级别上去，次级别回调不回中枢里,"Third buy point: one lower-level piece up, and the lower-level pullback does not go back into the center."
+L31:694,reply,claim,1,那就不形成中枢，谁告诉你下上下一定形成中枢的？没重叠哪里有中枢？,"Down-up-down with a long middle piece may have no shared part, and then there is no center."
+L32:28,body,claim,4,注意，c段并不是天经地义一定要有的，就像a也不是天经地义一定要有的。要出现c段，如同要出现b段，都必须有一个针对30分钟的第三类买点出现,Neither an entering nor a leaving piece is necessary; a leaving leg needs a third buy point of the center.
+L32:28,body,claim,4,如果一个5分钟级别的回拉不回到中枢里，就意味着有第三类买点,"If the lower-level pullback does not return into the center, there is a third buy point."
+L32:74,reply,example,4,今天早上就是一个5分钟的中枢，下午出现第三类买点后离开,Worked example: the 5-minute center formed in the morning and was left after a third buy point in the afternoon.
+L32:78,reply,example,2,是围绕中枢波动的最高点GG，中枢的上沿在2894附近,"Worked example: 2915 is GG, the highest swing around the center; its upper edge is near 2894."
+L32:94,reply,example,4,早上已经形成，而下午出现第三类买点，那就确认结束了,"Worked example: the center formed in the morning, and the third buy point in the afternoon confirms that it is over."
+L32:128,reply,claim,4,延伸不能超过9个次级别，否则就变成更大级别的，这根据定义很容易理解,"An extension may not exceed nine lower-level pieces, or the center becomes a larger one."
+L32:128,reply,example,4,如果股价是一条直线没波动的，那不能这样加，例如，直接封涨停的，就只能算最多1分钟级别的，因为要构成大级别的，首先要有波动，没波动就不存在扩展、延伸的问题,Edge case: a flat price without fluctuation must not be counted up to a larger level.
+L32:132,reply,example,4,大盘下午就突破上午的5分钟中枢？为什么，因为有了第三类买点,The center counts as broken because a third buy point has occurred.
+L32:186,reply,claim,1,5分钟的中枢必须有三个1分钟级别走势类型的重合。而1分钟的走势类型，怎么都至少有一个1分钟的中枢，如果你把1分钟当成最低级别的，那至少要有三根K线重合，有些连续的拉抬，直上直下的，就没有K线重合，所以不能看成是中枢,A 5-minute center needs three overlapping one-minute movements; straight moves without overlapping bars hold no center.
+L32:226,reply,example,2,一段是从5元到2元，一段是1元到4元，你说重叠的区间是什么？三段的道理是一样的,"Worked example set as a question: 5 to 2 and 1 to 4; find the shared range, and treat three pieces the same way."
+L33:16,body,claim,4,9段以上的1分钟次级别走势，每3段构成一个5分钟的中枢，这样也就可以解释成这是一个30分钟的中枢,Nine or more pieces can also be read as three smaller centers and so as one larger center.
+L33:16,body,claim,4,中枢的延伸不能超过5段，也就是一旦出现6段的延伸，加上形成中枢本身那三段，就构成更大级别的中枢了,To remove the double reading extension is limited to five pieces; six more on top of the first three make a larger center.
+L33:24,body,claim,3,把a看成是围绕A这个中枢的一个波动，虽然A其实是后出现的，但不影响这种看法的意义,"The entering piece may be read as a swing around the center that comes after it, and the leaving piece likewise."
+L33:28,body,claim,4,对中枢来说，并没要求所有的离开都必须按照上下上下的次序，一次向上的离开后再一次向上的离开，完全是被允许的,Leavings need not alternate up and down; two upward leavings in a row are allowed.
+L33:32,body,example,2;3,02271306到02271337，中枢的区间是2877到2894点，中枢波动的高点也就是b的起跌点是2915点,"Worked example: the center from 13:06 to 13:37 has the range 2877 to 2894, and the swing high 2915, where the leaving leg starts, is outside the range."
+L33:36,body,claim,4,次级别回抽一旦不重新回到中枢里，就意味着第三类买点出现了,"As soon as the lower-level pullback does not return into the center, the third buy point is there."
+L33:360,reply,example,1;3,这只能算第一段，如果这位置要真的构成周线中枢，那至少要在这里盘到4月以后。而现在，完全可以直接突破上去，这样就不构成周线的中枢了,"With only the first piece there, a direct breakout would mean that no weekly center forms."
+L34:30,reply,example,4,没有重新跌回2958原30分钟中枢，就构成完美的第三类买点,Worked example: a pullback that does not fall back to the old center at 2958 is a perfect third buy point.
+L34:30,reply,example,4,现在依然存在重新跌回这5分钟中枢，从而扩展成新的30分钟中枢的可能,Even after that third buy point price may still return and a new larger center may form.
+L34:96,reply,example,1;4,5分钟中枢，昨天尾盘就形成，后面的拉以及今早的跳都是围绕的震荡,Worked example: the center formed at the close; the rise and the drop after it are swings around it.
+L35:14,body,claim,1,没有走势类型，中枢也无法定义；而没有中枢，走势也无法分出类型,Center and movement define each other; levels turn the circle into a recursion.
+L35:16,body,definition,1;2,连续三笔相同价位的交易，就构成最低级别的中枢,"Strictly, three successive trades at one and the same price form the lowest-level center, so its range is a single price."
+L35:16,body,definition,4,只要也只有出现依次第N个中枢不再高于、即等于或低于第N-1个的状态，才可说这最低级别的上涨结束,A lowest-level rise ends exactly when the next center is no longer higher than the one before; equal counts as ended.
+L35:18,body,definition,1;2,三个最低级别走势类型所分别经过的价格区间有交集，那么就形成了高一级别的缠中说禅中枢,"If the price ranges covered by three successive pieces intersect, a center of the next level is formed."
+L35:40,reply,example,3,该中枢从7日13点多的2911算起,Worked example: the new larger center is counted from 2911 on the 7th. (Also L35:46.)
+L35:42,reply,example,4,只要5分钟的回试不跌破2911的中枢上沿，那么就要形成第三类买点,"Worked example: if the pullback does not break the upper edge 2911, a third buy point forms."
+L35:46,reply,example,4,由于没在2911之上，所以还不能算是第三类买点,Worked example: a pullback that stops near 2911 but not above it is not yet a third buy point.
+L36:24,body,claim,4,m30<9，否则就会变成周的中枢了,"The number of lower-level pieces in the swings around a center stays below nine, or the center becomes a larger one."
+L36:34,reply,example,2,目前依然是那2905-2947的30分钟中枢震荡,Worked example: the 30-minute center in force has the range 2905 to 2947.
+L36:72,reply,claim,3,就把开盘到跳空缺口上涨，和有缺口的情况是一样的,For a new listing the jump at the opening is treated like a gap upward before the first center.
+L36:92,reply,claim,4,只要次级别离开次级别回抽不回到中枢的都算,"Any leaving followed by a pullback that stays out counts as a third buy point, also after earlier leavings that did return."
+L37:18,body,claim,3,如果A的级别比B大，就有a+A+b+B+c=a+A+（娇注：b+B+c），a与（娇注：b+B+c）就是围绕中枢A的一些小级别波动,"If A is larger than B, all that follows A is only small movement around A."
+L37:20,body,claim,4,c至少包含对B的一个第三类买卖点，否则，就可以看成是B中枢的小级别波动,The leg after the last center must contain a third point of it; otherwise that leg is still a swing around the center.
+L37:98,reply,claim,3,哪里存在公用的问题？,Two neighbouring centers do not share a piece.
+L37:98,reply,claim,3,归到前面括号的在同一式子里就不能归到后面的括号,A piece assigned to one group cannot be assigned to the next as well.
+L37:110,reply,claim,4,只要能分解出两段次级别走势就可以,"To break a center it is enough that a leaving and a returning lower-level piece can be told apart, whatever their type."
+L37:134,reply,claim,4,像盘整延伸的问题，根本就无须去预测，只要走出第三类买卖点，自然就结束,How long it extends need not be predicted; it is over once a third point has occurred.
+L37:166,reply,claim,2,中枢算的是重叠部分，既然这样，一个偶然的波动就不会算到中枢里了,"Edge case: the center counts the shared part only, so a chance spike is not part of it."
+L37:166,reply,claim,2,围绕中枢的波动，在理论上是可以任意价位的，但这不构成任何实质影响,Swings around a center may reach any price and this has no real effect.
+L38:24,body,definition,1;4,在这种同级别的分解中，是不需要中枢延伸或扩展的概念的，对30分钟来说，只要5分钟级别的三段上下上或下上下类型有价格区间的重合就构成中枢,"In same-level decomposition there is no extension: any three overlapping pieces, up-down-up or down-up-down, make a center. (Also L38:28, L41:257.)"
+L38:24,body,claim,3;4,延伸成）6段，那么就当成两个30分钟盘整类型的连接,"In that decomposition six pieces are two consolidations in a row, not one extended center. (Also L42:112.)"
+L38:24,body,claim,4,永远只针对一个正在完成着的同级别中枢，一旦该中枢完成，就继续关注下一个同级别中枢,"Here a center is completed when its three pieces are there, and attention passes to the next one."
+L38:102,reply,claim,4,能回到中枢就不是第三类买点了，第二次没回，那才是第三类买点,"If the first pullback returned into the center it was no third buy point; the second one, which did not return, is."
+L38:114,reply,claim,4,如果跌回中枢里，连回抽都算不上，还是围绕中枢的震荡。第一次回抽不到中枢，这是第三类买卖点,A pullback into the center is still a swing around it; the first one that stays out is the third point.
+L38:114,reply,claim,4,第三类买卖点，和中枢延伸的结束是一回事情,The third buy or sell point and the end of the extension of the center are one and the same.
+L38:134,reply,claim,4,次次级别的第二次回抽才是次级别回抽的完结,"The pullback is finished only when its own inner pieces are complete, so a first inner touch does not settle it."
+L38:170,reply,claim,3,当然不是，必须是前面走势类型的结束点,Not every high or low may start a piece; it must be the end point of the preceding movement.
+L39:32,body,claim,1,如果A2升破a的高点而A3不跌回a的高点，这样可以把a+ A1+A2+A3当成一个a`,"After a rise a, if A2 passes its high and A3 does not fall back to it, there is no center and all four count as one piece."
+L39:32,body,claim,1;3,这里可以一般性地考虑A3跌破a的高点情况，这样，A1、A2、A3必然构成30分钟中枢,"If A3 does fall below the high of a, then A1, A2, A3 form a center; the entering piece a is not part of it."
+L40:17,body,claim,1;3,Ai+1、Ai+2、Ai+3就是30分钟的中枢,"When Ai+3 falls below the high of Ai, the center consists of the three pieces after Ai."
+L41:103,reply,claim,1,三个5分钟中枢如果在同一趋势里，只是一个5分钟级别走势，不存在构成30分钟中枢的可能,Three centers inside one trend are one movement and cannot form a larger center.
+L41:181,reply,claim,1,构成中枢的次级别走势类型显然都是完成的,The pieces that form a center are plainly all completed.
+L41:317,reply,definition,4,一个中枢的完成，是和第三类买卖点相关的。如果一个中枢延伸，就证明没完成,A center is completed by the third buy or sell point; as long as it extends it is not completed.
+L42:106,reply,claim,4,趋势看背驰，盘整看第三类买卖点,"To see whether a piece has ended: divergence for a trend, the third point for a consolidation. (Also L42:190.)"
+L42:160,reply,claim,4,那就要扩展成更大的中枢，如果是趋势中的同级别中枢，之间是不会有任何重叠的,"If the swings of a new center overlap the old one, both grow into a larger center."
+L43:42,body,definition,1,一个某级别的走势类型中，不可能出现比该级别更大的中枢,A movement of some level can never contain a center of a higher level.
+L43:46,body,claim,4,如果C和B没有任何重叠，那就意味着原来的a+A+b+B+c并不是一个完成了的30分钟走势类型，该走势类型将延伸为a+A+b+B+c+C,"If a new center C has no overlap with B, the movement goes on with one more center; if it overlaps, a larger center forms."
+L43:172,reply,claim,4,2个30分钟中枢B\C如果有区间重合部分，必然扩展成一个日线级别的中枢，并不是说（娇注：B+c+C）就是形成了一个日线中枢,"Two centers with a shared range must grow into a larger one, but that larger one is not yet formed."
+L43:172,reply,claim,1;3,有了结合律，方向都不是最重要的,"Given the free regrouping of pieces, the direction of the three pieces is not what matters most."

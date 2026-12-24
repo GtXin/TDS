@@ -1,0 +1,85 @@
+{
+  "scope": "WX049 rehearsal only, A",
+  "authors": 81,
+  "pairs": {
+    "outside / outside": 79,
+    "fits / fits": 2
+  },
+  "disagree": 0,
+  "actions": 0,
+  "inherited_any": 0,
+  "calibration": [
+    {
+      "role": "left",
+      "phase": "intro",
+      "scope": "seal",
+      "pass_page": true,
+      "matches": 10,
+      "required_found": 2
+    },
+    {
+      "role": "left",
+      "phase": "midpoint",
+      "scope": "seal",
+      "pass_page": true,
+      "matches": 10,
+      "required_found": 2
+    },
+    {
+      "role": "left",
+      "phase": "packet",
+      "scope": "seal",
+      "authors": 91,
+      "controls": 10,
+      "real_authors": 81,
+      "parts": {
+        "1": {
+          "matches": 10,
+          "total": 10,
+          "passed": true
+        }
+      },
+      "all_complete_parts_passed": true
+    },
+    {
+      "role": "right",
+      "phase": "intro",
+      "scope": "seal",
+      "pass_page": true,
+      "matches": 10,
+      "required_found": 2
+    },
+    {
+      "role": "right",
+      "phase": "midpoint",
+      "scope": "seal",
+      "pass_page": true,
+      "matches": 10,
+      "required_found": 2
+    },
+    {
+      "role": "right",
+      "phase": "packet",
+      "scope": "seal",
+      "authors": 91,
+      "controls": 10,
+      "real_authors": 81,
+      "parts": {
+        "1": {
+          "matches": 10,
+          "total": 10,
+          "passed": true
+        }
+      },
+      "all_complete_parts_passed": true
+    }
+  ],
+  "inputs": {
+    "left-intro.csv": "c515f5ac70278b0c439b4279bed14a9c9627a68a746fd9fbbaf4fdd17397432a",
+    "left-midpoint.csv": "5260c884122a53dc667a34ec0b6ae1fb53647bb850a6e8a9a6f36330bbc341af",
+    "left.csv": "3a6387984d6ca5cc78de15251cc956cb8600e38432f3c488c3fff3a71dfcace2",
+    "right-intro.csv": "fdd223768508e75ade884d23d877a502a788cf8a2004ff67f6401ffbad111ce6",
+    "right-midpoint.csv": "5405e9ee6545e467f3e626cc3810d8cce16bee18054c93de98ef62e8a6540375",
+    "right.csv": "52f785b3e5be724efdceee92027661cf925b2420d5e106798c004137d6dc48a6"
+  }
+}
