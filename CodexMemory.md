@@ -1,8 +1,9 @@
 # TDS project memory
-Updated: 2026-12-19
+Updated: 2026-12-23
 ## Purpose
 Bring KWX and WX together for a three-day Chan theory feasibility sprint, establishing a reusable algorithm foundation with a Python backend and static website.
 ## Confirmed decisions
+- 2026-12-23 [Memo040](docs/memo/memoWX_040_definitionAboutDefinition.md) rewrites memo039 at the user's request (tech-writing workflow, Nakamoto voice); memo039 unchanged. Status **not ready**: after three review rounds two of three reviewers were satisfied; the last open point (end of a center above level 1) was repaired but not reviewed again. Proposed, not accepted. Corrections to memo039: the upgrade fails by a circle, not by an endless chain; L54:169 and L54:41 accept a one-price center, so memo038 G5 “原文没有规定” is wrong (memo038 not edited); L42:106 gives the author's own completion criterion. Five open questions on 升级 are in its section 005. To confirm: whether the user decided to leave memo022 without a piece limit (only memo039 says so). [Chinese edition](docs/memo/memoWX_040_definitionAboutDefinition_CN.md) follows the English, which governs. [Task](mas/tasks/20261223-memo040-definition-rewrite.md).
 - 2026-12-23 [Memo039](docs/memo/memoWX_039_definitionAboutDefinition.md) drafts a standard for definitions at the user's request (English, sections 000–005 set by the user). Proposed, not yet accepted: a good definition is grounded, sharp, conservative, faithful and testable; 升级 is an event defined after the centers of both levels, not part of the center; 走势 “完成” must be defined first. Earlier memos unchanged. Next: user review.
 - 2026-12-18 [Memo023](docs/memo/memoWX_023_Chan_zoushi.md) Appendix A reorganised in memo022 format (“出处：file，lines。[n]”, lesson order) and extended from 14 to 19 original passages (added lessons 21, 29, 39, 40, 99 and two compiler figures). Main sections 000–005 still empty; Appendix B text unchanged except citation renumbering ([14]–[21]→[19]–[26]).
 - 2026-12-19 Memo023 002–005写成（版本零）：共享扫描器`src/chanlab/algo/_zoushi_scan.py`按外围分组022中枢；外围成员默认`X[s:e]`待用户确认（022成员口径下39对全重叠），真实四组无上涨走势；证据`artifacts/mas/memo023-zs/`。
