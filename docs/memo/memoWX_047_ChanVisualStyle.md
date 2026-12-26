@@ -2,6 +2,8 @@
 
 ## 000 — Background
 
+**[Claude Code](../../mas/tasks/20261223-memo047-visual-style.md)** wrote and illustrated this memo. Subagents researched the games and reviewed the draft.
+
 A Chan chart carries more structure than a plain candle chart, and most tools draw that structure with thin lines and orange boxes that look alike at every level. The user asked for a deep study of two game styles, miHoYo's anime worlds and Media Molecule's LittleBigPlanet 小小大星球, and for thoughts on how their skins and their thinking could show stock data in Chan terms. We read what the studios and their critics have said on record, and we drew sixteen pictures of our own, fourteen of them on real data, to test each idea.
 
 The memo is a proposal for discussion. Nothing in it is implemented in the website or in `src/chanlab/algo/`, and no game asset is copied: every picture is drawn by our script, and every colour is our own approximation. Labels inside the pictures are in Chinese. The data are 15-minute bars of DCE soybean meal, the continuous contract KQ.m@m, from 2024-10-28 to 2026-08-19, with strokes 笔 and segments 线段 from the memo031 run [1, 2]. Centers 中枢 come from the memo022 scanner [3]. The divergence 背驰 windows and the buy point 买卖点 candidates in the pictures are chosen by hand for the drawing, since the project's rules for both are still open [4, 5].

@@ -45,8 +45,9 @@ WX and KWX use separate three-digit sequences. Keep assigned numbers stable.
 | WX 039 | [A Definition about the Definition](memoWX_039_definitionAboutDefinition.md) ([PDF](memoWX_039_definitionAboutDefinition.pdf)) |
 | WX 040 | [A Definition about the Definition, rewrite of WX 039](memoWX_040_definitionAboutDefinition.md) ([PDF](memoWX_040_definitionAboutDefinition.pdf)); [Chinese edition](memoWX_040_definitionAboutDefinition_CN.md) ([PDF](memoWX_040_definitionAboutDefinition_CN.pdf)) |
 | WX 041 | [How to Define a Concept in Chan Theory](memoWX_041_howToDefineAConcept.md) ([PDF](memoWX_041_howToDefineAConcept.pdf)) |
+| WX 042 | [Chan_zhongshu — 按memo041方法得到的另一份定义](memoWX_042_Chan_zhongshu.md) |
 | WX 043 | [Chan_zhongshu — 按memo041重审中枢（提案）](memoWX_043_Chan_zhongshu.md) |
-| WX 044 | [Chan_zoushi — 按memo041取得本级走势类型的定义（提案）](memoWX_044_Chan_zoushi.md) |
+| WX 044 | [Chan_zoushi — 按memo041取得本级走势类型的定义（提案）](memoWX_044_Chan_zoushi.md) ([PDF](memoWX_044_Chan_zoushi.pdf)) |
 | WX 045 | [Chan_beichi — 按memo041定义背驰（提案）](memoWX_045_Chan_beichi.md) |
 | WX 046 | [Chan_buysellpoint — 按memo041定义买卖点（提案）](memoWX_046_Chan_buysellpoint.md) |
 | WX 047 | [Chan Charts in Game Styles: miHoYo and LittleBigPlanet as Skins for Structure](memoWX_047_ChanVisualStyle.md) ([PDF](memoWX_047_ChanVisualStyle.pdf)) |

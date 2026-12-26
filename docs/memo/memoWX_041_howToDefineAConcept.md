@@ -2,6 +2,8 @@
 
 ## 000 — Scope
 
+**[Claude Code](../../mas/tasks/20261223-memo041-define-concept.md)** wrote the procedure. Subagents tested reviewer agreement and checked logic and usability.
+
 A fixed procedure would allow a concept of Chan theory 缠论 to be defined once and then checked by anyone who doubts it. Memo 040 says what a good definition is, which is grounded, sharp, conservative, faithful and testable [1]. We propose eight steps to get one. They read every sentence of the lessons, try rival definitions against those sentences and against price data, and cut every part that does no work. The result is one signed page. This is a proposal. The text has passed review, but only small parts of the procedure have been tried.
 
 A full run takes at least fifteen people or agents. Sid and KWX are the referee, who writes the frame, settles open cases and conflicts, and signs. It needs at least four full readings of the lessons at about 1.01 million characters each, six as soon as one repair is made, and up to 110,000 verdicts in the first round. Three decisions are needed before it starts:

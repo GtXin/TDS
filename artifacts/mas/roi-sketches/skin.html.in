@@ -1,0 +1,253 @@
+<div id="tds-roi">
+  <div class="viz-carousel viz-dotted-background" aria-label="Three ways to play a historical strategy">
+    <section data-variant="Blind jump" aria-label="Blind jump">
+      <div class="game cosmos">
+        <header>
+          <div><div class="kicker">AAPL &nbsp; / &nbsp; 5 sessions per jump</div><h2>Blind jump</h2></div>
+          <div class="emblem" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="m17 3 3 10 11 4-11 3-3 11-4-11-10-3 10-4ZM25 6h5m-2.5-2.5v5"/></svg></div>
+        </header>
+        <div class="pickers">
+          <label>Strategy<select id="ro-bstrat" aria-label="Blind jump strategy"></select></label>
+          <label>Entry filter<select id="ro-bgate" aria-label="Blind jump filter"></select></label>
+        </div>
+        <div class="casebar"><strong id="ro-case"></strong><span id="ro-index"></span></div>
+        <div class="proof">
+          <div><span id="ro-probe"></span><strong id="ro-rule"></strong><canvas id="ro-closes" role="img"></canvas></div>
+          <div><span id="ro-check"></span><strong id="ro-block"></strong><canvas id="ro-feature" role="img"></canvas></div>
+        </div>
+        <div class="scene fork"><canvas id="ro-night" role="img" aria-label="Purl stands between the rule and the filter. Both outcomes are hidden until a choice."></canvas></div>
+        <div class="jump-actions" id="ro-actions">
+          <button type="button" class="jump" id="ro-take">Jump left <small>Base rule · Hold stock</small></button>
+          <button type="button" class="jump" id="ro-wait">Jump right <small>Filter · Hold cash</small></button>
+        </div>
+        <div class="round" id="ro-round" aria-live="polite" hidden>
+          <div><strong id="ro-result"></strong><small id="ro-settle"></small></div>
+          <button type="button" id="ro-next" class="solid">Next fork</button>
+        </div>
+        <div class="blindnote" id="ro-puzzle-note"></div>
+        <div class="run" role="group" aria-label="Cumulative net return on the forks played">
+          <div>Your net ROI<strong id="ro-user"></strong></div>
+          <div>Always stock<strong id="ro-base"></strong></div>
+          <div>Always cash<strong>0.00%</strong></div>
+        </div>
+        <div class="foot"><div>$100 start · Next open · No dividends</div><label>Per side<select class="fee" id="ro-bcost" aria-label="Jump cost per side"></select></label></div>
+      </div>
+    </section>
+    <section data-variant="Ghost race" aria-label="Ghost race" hidden>
+      <div class="game fabric">
+        <header>
+          <div><div class="kicker">AAPL &nbsp; / &nbsp; Historical replay</div><h2>Ghost race</h2></div>
+          <div class="emblem" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M6 27 11 6M11 7Q16 4 21 9L29 9 24 15 26 21Q23 23 17 18L9 17Z"/><path d="m14 11 4 2m2 1 2 1"/></svg></div>
+        </header>
+        <div class="pickers race-controls">
+          <label>Strategy<select id="ro-strat" aria-label="Race strategy"></select></label>
+          <label>Entry filter<select id="ro-gate" aria-label="Race entry filter"></select></label>
+          <label>Ghost<select id="ro-rival" aria-label="Race opponent"></select></label>
+          <label>Level<select id="ro-world" aria-label="Market period"></select></label>
+        </div>
+        <div class="ruleline" id="ro-logic"></div>
+        <div class="scene">
+          <canvas id="ro-canvas" role="img" aria-label="Paths trace cumulative net ROI at each open, with a shared time axis."></canvas>
+        </div>
+        <div class="tide">
+          <label><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M1 5q3-5 7 0t7 0t7 0t5 0M1 12q3-5 7 0t7 0t7 0t5 0"/></svg>Tide
+            <select id="ro-tide" aria-label="Tide as a percentage below the filtered account peak"></select>
+            <span id="ro-peak">below peak</span>
+          </label>
+          <button type="button" id="ro-cross"></button>
+        </div>
+        <div class="transport">
+          <button type="button" class="solid" id="ro-play">Replay</button>
+          <div class="scrub"><input type="range" id="ro-time" aria-label="Opening date in the replay" min="0" max="60" value="60" step="1"></div>
+          <button type="button" id="ro-split">First split</button>
+        </div>
+        <div class="readout"><div id="ro-at"></div><div id="ro-until"></div></div>
+        <div class="score" role="table" aria-label="Simulated results through the selected open">
+          <div class="sline key" role="row"><span role="columnheader">Route</span><span role="columnheader">Net ROI</span><span role="columnheader" class="dd" aria-label="Max drawdown from peak at opens">Max drop</span><span role="columnheader">Entries</span></div>
+          <div class="sline" role="row"><span role="rowheader"><i class="sw principal"></i><span id="ro-alabel">Filtered</span></span><strong id="ro-a" role="cell"></strong><span id="ro-a-d" role="cell"></span><span id="ro-a-b" role="cell"></span></div>
+          <div class="sline" role="row"><span role="rowheader"><i class="sw rival"></i><span id="ro-blabel">Base rule</span></span><strong id="ro-b" role="cell"></strong><span id="ro-b-d" role="cell"></span><span id="ro-b-b" role="cell"></span></div>
+          <div class="sline context" role="row"><span role="rowheader">Buy &amp; hold</span><strong id="ro-h" role="cell"></strong><span id="ro-h-d" role="cell"></span><span id="ro-h-b" role="cell"></span></div>
+        </div>
+        <div class="effect" aria-live="polite" id="ro-edge"></div>
+        <div class="foot"><div>$100 start · Next open · No dividends</div><label>Per side<select class="fee" id="ro-cost" aria-label="Race cost per side"></select></label></div>
+      </div>
+    </section>
+    <section data-variant="World map" aria-label="World map" hidden>
+      <div class="game atlas">
+        <header>
+          <div><div class="kicker">AAPL &nbsp; / &nbsp; Eight levels of 60 sessions</div><h2>World map</h2></div>
+          <div class="emblem" aria-hidden="true"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="12"/><path d="m25 9-5 11-11 5 5-11Z M17 3V1M17 33v-2M1 17h2m28 0h2"/></svg></div>
+        </header>
+        <div class="pickers">
+          <label>Entry filter<select id="ro-mgate" aria-label="World map entry filter"></select></label>
+          <label>Show<select id="ro-measure" aria-label="World map measure"><option value="0">Filter effect</option><option value="1">Net ROI</option><option value="2">Max drawdown</option></select></label>
+        </div>
+        <div class="mapkey" id="ro-mapkey"></div>
+        <div class="mapgrid" id="ro-map" role="group" aria-label="Select a level and strategy">
+          <div class="cellhead">Level · Hold %</div><div class="cellhead">Trend</div><div class="cellhead">Dip</div><div class="cellhead">Breakout</div>
+        </div>
+        <div class="report" aria-live="polite">
+          <div class="report-top"><strong id="ro-mtitle"></strong><span id="ro-mrange"></span></div>
+          <div id="ro-numbers"></div>
+          <div id="ro-stability"></div>
+        </div>
+        <div class="foot"><div>$100 per level · Next open · No dividends</div><label>Per side<select class="fee" id="ro-mcost" aria-label="World cost per side"></select></label></div>
+      </div>
+    </section>
+  </div>
+  <style>
+  #tds-roi{container-type:inline-size}
+  #tds-roi .game{
+    --ink:light-dark(#203a42,#eff8ed);--sub:light-dark(#52666b,#b3cbd0);
+    --paper:light-dark(#faf6e9,#162e37);--line:light-dark(#d5d6c8,#365762);
+    --well:light-dark(#fffdf7,#203f49);--wash:light-dark(#edeedd,#264752);
+    --action:light-dark(#164d54,#f2ca77);--actionInk:light-dark(#fff9e5,#182b36);
+    --accent:light-dark(#a04b1b,#f8c375);--ok:light-dark(#0b5846,#82f6d3);
+    --down:light-dark(#8a292f,#ffbbb3);--select:light-dark(#34576a,#f9ce74);
+    --shadow:light-dark(#193b4021,#06121959);--pattern:light-dark(#7c664718,#a4d8fc0e);
+    --title: "Avenir Next","Trebuchet MS",system-ui,sans-serif;
+    --body: -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font: 14px/1.35 var(--body); color:var(--ink); background:var(--paper);
+    box-sizing:border-box;padding:17px 20px 12px;position:relative;overflow:hidden;
+    border-radius:18px;border:1px solid var(--line);isolation:isolate;
+    display:flex;flex-direction:column;gap:9px;min-height:777px;
+    font-variant-numeric:tabular-nums;letter-spacing:0
+  }
+  #tds-roi .game *{box-sizing:border-box;min-width:0}
+  #tds-roi .game [hidden]{display:none!important}
+  #tds-roi .game:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:repeating-linear-gradient(115deg,transparent 0 3px,var(--pattern) 3px 3.6px);opacity:.38}
+  #tds-roi .cosmos{--ink:light-dark(#252d55,#f7f3ff);--sub:light-dark(#585e7e,#c5c6e9);--paper:light-dark(#f1f0fb,#151e39);--well:light-dark(#fcfbff,#232f50);--line:light-dark(#ced2ea,#39476a);--wash:light-dark(#e4e5f7,#253455);--action:light-dark(#443a7f,#f5dba4);--actionInk:light-dark(#fff,#182037);--accent:light-dark(#79502a,#ffd481)}
+  #tds-roi .atlas{--paper:light-dark(#f5f4eb,#132d32);--accent:light-dark(#426858,#e8d291);--wash:light-dark(#e9eee7,#294647)}
+  #tds-roi .game header,#tds-roi .casebar,#tds-roi .foot,#tds-roi .round,#tds-roi .report-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  #tds-roi .game h2{font:800 28px/1.07 var(--title);color:var(--ink);margin:4px 0 0;letter-spacing:-.9px}
+  #tds-roi .kicker{font-size:10.5px;font-weight:750;text-transform:uppercase;color:var(--sub);letter-spacing:1.6px}
+  #tds-roi .emblem{width:43px;height:43px;display:grid;place-items:center;color:var(--accent);background:var(--wash);border-radius:50%;border:1px dashed currentColor;transform:rotate(-7deg)}
+  #tds-roi .emblem svg{width:29px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  #tds-roi .pickers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #tds-roi .race-controls{grid-template-columns:1fr 1.08fr 1fr 1.31fr}
+  #tds-roi .pickers label,#tds-roi .foot label{color:var(--sub);font-size:12px;font-weight:600}
+  #tds-roi .game button,#tds-roi .game select{font:600 14px/1.25 var(--body);letter-spacing:0;min-height:36px;background:var(--well);border:1px solid var(--line);color:var(--ink);padding:6px 10px;border-radius:9px;cursor:pointer}
+  #tds-roi .game button{box-shadow:0 2px 0 var(--shadow)}
+  #tds-roi .game button:not(:disabled):active{transform:translateY(1px);box-shadow:none}
+  #tds-roi .game button:not(:disabled):hover,#tds-roi .game select:hover{border-color:var(--select)}
+  #tds-roi .game button:disabled{opacity:.52;cursor:default}
+  #tds-roi .game button.solid{background:var(--action);color:var(--actionInk);border-color:transparent}
+  #tds-roi .game select{display:block;width:100%;padding-inline:8px 3px;margin-top:3px}
+  #tds-roi .game .foot{margin-top:auto;border-top:1px dashed var(--line);padding-top:8px;font-size:12px;color:var(--sub)}
+  #tds-roi .foot label{display:flex;align-items:center;gap:6px}
+  #tds-roi .foot .fee{width:auto;min-height:30px;font-size:13px;margin:0;padding:3px 5px}
+  #tds-roi .scene{overflow:hidden;position:relative;border-radius:14px;flex:1;min-height:240px;isolation:isolate}
+  #tds-roi .scene canvas{display:block;position:absolute;inset:0;width:100%;height:100%}
+  #tds-roi .transport{display:flex;gap:10px;align-items:center}
+  #tds-roi .tide,#tds-roi .tide label{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--sub)}
+  #tds-roi .tide{justify-content:space-between}
+  #tds-roi .tide svg{width:22px;fill:none;stroke:light-dark(#1b6d85,#7edff2);stroke-linecap:round;stroke-width:2.5}
+  #tds-roi .game .tide select,#tds-roi .game .tide button{width:auto;margin:0;min-height:29px;font-size:12px;padding:4px 7px}
+  #tds-roi .game .tide button:disabled{opacity:1;background:none;border:0;color:var(--sub);box-shadow:none}
+  #tds-roi .transport .scrub{flex:1;display:grid}
+  #tds-roi .transport input{width:100%;margin:0;accent-color:var(--action);min-height:28px;cursor:ew-resize}
+  #tds-roi .ruleline,#tds-roi .mapkey,#tds-roi .blindnote{font-size:13px;color:var(--sub)}
+  #tds-roi .readout{min-height:36px;font-size:13px;color:var(--ink);text-align:center}
+  #tds-roi #ro-until{color:var(--sub);font-size:12px}
+  #tds-roi .score{display:grid;gap:4px}
+  #tds-roi .sline{display:grid;grid-template-columns:1.5fr 1fr 1fr .8fr;gap:5px;align-items:baseline;text-align:right}
+  #tds-roi .sline>span:first-child{text-align:left}
+  #tds-roi .context{color:var(--sub);font-size:13px}
+  #tds-roi .sline strong{font-size:16px;letter-spacing:-.3px}
+  #tds-roi .sline.key{color:var(--sub);font-size:12px;font-weight:600;padding-bottom:3px;border-bottom:1px solid var(--line)}
+  #tds-roi .sw{display:inline-block;vertical-align:middle;width:19px;margin-right:7px;transform:translateY(-1px)}
+  #tds-roi .principal{border-top:4px solid light-dark(#c05419,#ffa758);border-radius:4px}
+  #tds-roi .rival{border-top:3px dashed light-dark(#166179,#7ee8f7)}
+  #tds-roi .effect{font:700 15px/1.3 var(--title);letter-spacing:-.1px;background:var(--wash);padding:9px 11px;border-radius:9px}
+  #tds-roi .casebar{font-size:13px;color:var(--sub);padding:3px 0}
+  #tds-roi .casebar strong{color:var(--ink);font-size:15px}
+  #tds-roi .proof,#tds-roi .jump-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  #tds-roi .run{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;color:var(--sub);font-size:12px;text-align:center;background:var(--wash);padding:8px 2px;border-radius:10px}
+  #tds-roi .run strong{display:block;font-size:18px;letter-spacing:-.5px;color:var(--ink)}
+  #tds-roi .run>div+div{border-left:1px solid var(--line)}
+  #tds-roi .run>div:first-child{font-weight:700;color:var(--ink)}
+  #tds-roi .game button.jump:first-child{background:light-dark(#fff7df,#413550);border-color:light-dark(#dbb578,#ac8562)}
+  #tds-roi .game button.jump:last-child{background:light-dark(#e4f8fd,#153c54);border-color:light-dark(#95c3d4,#437894)}
+  #tds-roi .game button.jump:hover{border-color:var(--ink)}
+  #tds-roi .game .jump:disabled{opacity:1}
+  #tds-roi .proof>div{display:grid;gap:3px;align-content:start;padding:10px 12px;border-radius:10px;background:var(--wash)}
+  #tds-roi .proof canvas{display:block;width:100%;height:38px;margin-top:auto}
+  #tds-roi .fork #ro-night{touch-action:manipulation}
+  #tds-roi .proof span{font-size:12px;color:var(--sub)}
+  #tds-roi .proof strong{font-size:15px}
+  #tds-roi .scene.fork{min-height:246px;max-height:320px}
+  #tds-roi .game .jump{font:700 16px var(--title);padding:10px}
+  #tds-roi .game .jump small,#tds-roi .round small{font:400 13px/1.35 var(--body);color:var(--sub);display:block;margin-top:3px}
+  #tds-roi .round{padding:10px;border-radius:12px;background:var(--wash)}
+  #tds-roi .round strong{font-size:15px}
+  #tds-roi .mapgrid{display:grid;grid-template-columns:1.55fr repeat(3,1fr);gap:5px;align-items:stretch;flex:1}
+  #tds-roi .mapgrid .cellhead{color:var(--sub);font-size:12px;font-weight:600;text-align:center;align-self:center;margin:3px 0}
+  #tds-roi .mapgrid .cellhead:first-child{text-align:left}
+  #tds-roi .game .mapcell{border:0;box-shadow:none;border-radius:7px;font-size:14px;padding:6px 2px;min-height:38px}
+  #tds-roi .game .mapcell[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--select)}
+  #tds-roi .game .mapcell:hover{text-decoration:underline}
+  #tds-roi .period{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:650}
+  #tds-roi .period canvas{flex-shrink:0;width:35px;height:35px}
+  #tds-roi .report{background:var(--wash);padding:12px;border-radius:11px;display:grid;gap:5px;font-size:13px}
+  #tds-roi .report-top strong{font:700 16px var(--title)}
+  #tds-roi .report-top span,#tds-roi #ro-stability{color:var(--sub)}
+  #tds-roi #ro-numbers{font-weight:600}
+  @media(pointer:coarse){
+    #tds-roi .game button,#tds-roi .game select,#tds-roi .game .mapcell,#tds-roi .foot .fee,#tds-roi .transport input{min-height:44px}
+    #tds-roi .game select,#tds-roi .foot .fee{font-size:16px}
+  }
+  @container(max-width:612px){
+    #tds-roi .game{padding:13px 12px 10px;gap:9px;min-height:855px}
+    #tds-roi .race-controls{grid-template-columns:1fr 1fr}
+    #tds-roi .game h2{font-size:25px}
+    #tds-roi .mapgrid{grid-template-columns:1.23fr repeat(3,1fr);gap:4px}
+    #tds-roi .period{font-size:12px;gap:5px}
+    #tds-roi .period canvas{width:27px;height:27px}
+    #tds-roi .scene{min-height:222px}
+    #tds-roi .sline{font-size:13px;grid-template-columns:1.28fr 1fr 1fr .7fr}
+    #tds-roi .proof>div{padding:8px}
+    #tds-roi .proof strong,#tds-roi .game .mapcell,#tds-roi .sline strong{font-size:13px}
+    #tds-roi .readout{min-height:53px;text-align:left}
+  }
+  @container(max-width:390px){
+    #tds-roi .game{padding:11px 9px 9px;gap:8px}
+    #tds-roi .period canvas{display:none}
+    #tds-roi .emblem{display:none}
+    #tds-roi .transport{gap:6px}
+    #tds-roi .game button,#tds-roi .game .mapcell{font-size:12px}
+    #tds-roi .sw{width:13px;margin-right:5px}
+    #tds-roi .sline{font-size:12px;gap:3px}
+    #tds-roi .sline.key,#tds-roi .mapgrid .cellhead{font-size:11px}
+    #tds-roi .game .foot{font-size:11.5px}
+    #tds-roi .game .foot>div{max-width:145px}
+    #tds-roi .proof{gap:6px}
+    #tds-roi .game .jump{font-size:14px}
+    #tds-roi .run{font-size:11px}
+    #tds-roi .run strong{font-size:16px}
+    #tds-roi .proof span{font-size:11px}
+    #tds-roi .game .jump small{font-size:12px}
+    #tds-roi .game select{padding-inline:5px 1px}
+    #tds-roi .game .pickers label{overflow-wrap:anywhere}
+    #tds-roi .tide svg{display:none}
+    #tds-roi .tide,#tds-roi .tide label{font-size:11.5px;gap:4px}
+    #tds-roi .game .tide select,#tds-roi .game .tide button{padding-inline:4px;font-size:12px}
+  }
+  @media(pointer:coarse){
+    #tds-roi .game{min-height:908px}
+    #tds-roi .game .tide button,#tds-roi .game .tide select{min-height:44px}
+    #tds-roi .game .tide select{font-size:16px}
+  }
+  </style>
+</div>
+<script>
+(()=>{
+  "use strict";
+  const host=document.getElementById("tds-roi");
+  const by=id=>host.querySelector("#ro-"+id);
+  const apple=__APPLE__;
+  /* MATH */
+  const lab=historicalLab(apple);
+  /* ART */
+  /* CONTROLS */
+})();
+</script>

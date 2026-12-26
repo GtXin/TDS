@@ -4,6 +4,8 @@
 
 ## 000 — Background
 
+**[Codex](../../mas/tasks/20261224-memo051-bellbound.md)** built Bellbound. Its agents checked the data and wrote, illustrated and reviewed this memo.
+
 In Bellbound the player guides Purl, a fox courier, from Friday’s closing price to Monday’s in one jump [1].
 
 WX047 proposed borrowing miHoYo’s colour coding and LittleBigPlanet’s stitched felt without moving the marks on a Chan chart [2]. In Fieldwork the player checks which prices three moves share as each day is added [3]. In Bellbound the chart is the course.

@@ -1,0 +1,38 @@
+All checks passed!
+3 files already formatted
+Node syntax checks passed
+506 rows, 482 prefixes, 35957 bytes
+First and last decision input ['2015-03-23', 127.120003, 127.849998, 126.519997, 127.209999, 37709700, -1, 22] ['2017-02-15', 135.520004, 136.270004, 134.619995, 135.509995, 35501600, 1, 493]
+Last visible fractal 0 0
+Last visible fractal 1 251
+Last visible fractal -1 231
+Assembled 109573 bytes
+Deterministic rebuild
+d81e347d0b4323f7de28f328fc30283a3df7983ff6d8eac5759e4c7595a8b727  artifacts/mas/roi-sketches/apple.json
+26e06f595743bde065a92fabf560b84d92bdc42bbb44c0965d0b4ce99d86a2f4  artifacts/mas/roi-sketches/strategy-playground.html
+{"status": "passed", "chartPayloads": "not-checked", "coverage": {"staticCharts": 0, "stateCharts": 0, "stateFiles": 0}, "rendering": "not-checked", "dynamicUpdates": "not-checked", "notes": []}
+506 source rows, 482 fractal prefixes and 480 prior-close checks matched.
+312 account paths, 19,032 open marks and 648 paired races matched.
+2004 divergence intervals matched, including fees on both sides.
+1521 five-interval returns matched at three fee settings.
+42 short runs and 3282 player paths checked.
+Trend volume differences at 10 bps per side, 4 higher, 4 lower.
+Level 3 volume (base %, filtered %, effect pp)
+Trend -5.61 +1.03 +6.64
+Dip +6.11 +6.11 +0.00
+Breakout -3.38 +1.87 +5.26
+Level 5 volume (base %, filtered %, effect pp)
+Trend +4.85 +3.06 -1.79
+Dip -12.53 -12.53 +0.00
+Breakout +8.39 +4.50 -3.89
+Level 8 volume (base %, filtered %, effect pp)
+Trend +21.34 +20.87 -0.47
+Dip +0.00 +0.00 +0.00
+Breakout +16.31 +19.52 +3.20
+Component tests passed 736 light
+Component tests passed 320 dark
+Component tests passed 736 dark
+Component tests passed 320 light
+Jump and replay frame tests passed
+180 decision displays reached and settled at narrow width
+Carousel runtime, state retention and linked strategy selection passed
