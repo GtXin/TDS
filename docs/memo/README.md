@@ -55,6 +55,7 @@ WX and KWX use separate three-digit sequences. Keep assigned numbers stable.
 | WX 049 | [Chan_zoushi — 走势的类型与分界（提案）](memoWX_049_Chan_zoushi.md) ([PDF](memoWX_049_Chan_zoushi.pdf)) |
 | WX 050 | [Chan_buysellpoint — 买卖点的位置与依据（提案）](memoWX_050_Chan_buysellpoint.md) ([PDF](memoWX_050_Chan_buysellpoint.pdf)) |
 | WX 051 | [Bellbound — A Stock Chart as a Platform Game](memoWX_051_Bellbound.md) ([PDF](memoWX_051_Bellbound.pdf)) |
+| WX 052 | [Model Prediction from Past Features](memoWX_052_modelPrediction.md) |
 | KWX 001 | [cc project folder structure](memoKWX_001_文件夹结构.md) |
 | KWX 002 | [Guide to WX001–018](memoKWX_002_memoWX001-018导读.md) |
 | KWX 003 | [TDS synchronization and Chinese localization](memoKWX_003_sync_en2cn.md) |

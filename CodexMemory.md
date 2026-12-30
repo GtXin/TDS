@@ -105,6 +105,8 @@ Bring KWX and WX together for a three-day Chan theory feasibility sprint, establ
 - [Memo 005](docs/memo/memoWX_005_informationWorkflow.md) covers research and evidence; [memo 006](docs/memo/memoWX_006_memoWritingGuide.md) is the authoritative writing guide.
 - [logXW.md](logXW.md) records repository events; every repository update must also be logged.
 ## Current status
+WX052 (model prediction from past features) is written one section at a time with Sid. Section 000 is a proposal awaiting review, and the prediction target is not decided. No model exists. See the [task](mas/tasks/20261230-memo052-model-prediction.md).
+
 The current TDS_CN KWX013 (买卖点) and KWX014 (区间套) memos are published with their three embedded original illustrations. See the [publication record](mas/tasks/20261124-publish-kwx013-014.md).
 
 KWX010 (中枢) and KWX012 (背驰) are published from the current TDS_CN source with their two original illustrations. See the [publication record](mas/tasks/20261120-publish-kwx010-012.md).
