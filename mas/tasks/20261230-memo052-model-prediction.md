@@ -14,5 +14,5 @@
 
 - **Outcome:** Section 000 drafted as a proposal. No model, feature table or test exists.
 - **Evidence:** Counts and returns read from `artifacts/mas/memo037-chan-backtest/results/results.json`.
-- **Blockers:** Sid has not chosen the prediction target. The draft proposes which of two equally distant prices is reached first after a completed stroke.
+- **Blockers:** None. On 2026-12-30 Sid described the memo as optimizing the strategy. The scope now proposes a model that takes or skips memo 037 signals. Sid has not confirmed this reading.
 - **Next action:** Sid reviews section 000, then section 001 is drafted.
